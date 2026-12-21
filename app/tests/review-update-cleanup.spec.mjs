@@ -241,6 +241,17 @@ test('healthy real-worker update reloads both tabs exactly once and retains stud
   } finally { await Promise.all(pages.map(tab => tab.close())); await server.close() }
 })
 
+async function failWorkspaceWrites(tab) {
+  return tab.evaluate(() => {
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (key, value) {
+      if (key === 'paldawn:workspace:v1') throw new DOMException('Fictional workspace failure', 'QuotaExceededError')
+      return setItem.call(this, key, value)
+    }
+    return localStorage.getItem('paldawn:workspace:v1')
+  })
+}
+
 test('unsaved sibling note vetoes a real-worker update without reload or draft loss', async ({ page, context }) => {
   const server = await serveBuild()
   const { errors, external } = await observeUpdates(context, server.url)
@@ -251,14 +262,7 @@ test('unsaved sibling note vetoes a real-worker update without reload or draft l
     await saveStudy(page, 'Fictional durable note before the sibling draft')
     await sibling.getByRole('button', { name: 'My study', exact: true }).click()
     await expect(sibling.getByLabel('Private note for Approach')).toHaveValue('Fictional durable note before the sibling draft')
-    const durableWorkspace = await sibling.evaluate(() => {
-      const setItem = Storage.prototype.setItem
-      Storage.prototype.setItem = function (key, value) {
-        if (key === 'paldawn:workspace:v1') throw new DOMException('Fictional workspace failure', 'QuotaExceededError')
-        return setItem.call(this, key, value)
-      }
-      return localStorage.getItem('paldawn:workspace:v1')
-    })
+    const durableWorkspace = await failWorkspaceWrites(sibling)
     await sibling.getByLabel('Private note for Approach').fill('Fictional memory-only sibling draft remains open')
     await expect(sibling.getByText('Browser storage is unavailable.', { exact: true })).toBeVisible()
     await (await offerUpdate(page, server)).click()
@@ -294,6 +298,56 @@ async function replay(tab, requestId, outcomes) {
   }, { requestId, outcomes })
 }
 
+test('a late tab can recover an unsaved note before closing after a committed update', async ({ page, context }) => {
+  const server = await serveBuild('joining')
+  const { errors, external } = await observeUpdates(context, server.url)
+  const pages = [page, await context.newPage()]
+  try {
+    await Promise.all(pages.map(tab => tab.goto(server.url)))
+    await Promise.all(pages.map(waitForController))
+    const saved = 'Fictional saved study before the update'
+    await saveStudy(page, saved)
+    await (await offerUpdate(page, server)).click()
+    await server.cleanupStarted
+    const late = await context.newPage()
+    pages.push(late)
+    await late.goto(server.url)
+    await late.getByRole('button', { name: 'My study', exact: true }).click()
+    const note = late.getByLabel('Private note for Approach')
+    await expect(note).toHaveValue(saved)
+    const workspace = await failWorkspaceWrites(late)
+    const draft = 'Fictional unsaved note in the late tab'
+    await note.fill(draft)
+    await expect(late.getByText('Browser storage is unavailable.', { exact: true })).toBeVisible()
+    server.finishCleanup()
+    const recover = late.getByRole('button', { name: 'Return to copy my work' })
+    await expect(recover).toBeVisible()
+    await expect(late.getByRole('alertdialog')).toContainText('Keep this tab open')
+    for (const tab of pages.slice(0, 2)) {
+      await expect(tab.getByRole('alertdialog', { name: recoveryTitle })).toBeVisible()
+      await expect(tab.getByRole('button', { name: 'Return to copy my work' })).toHaveCount(0)
+      await expect(tab.locator('#root')).toHaveJSProperty('inert', true)
+    }
+    await recover.press('Enter')
+    await expect(late.getByRole('alertdialog')).toHaveCount(0)
+    await expect(note).toBeEditable()
+    await expect(note).toHaveValue(draft)
+    await note.selectText()
+    expect(await note.evaluate(el => el.value.slice(el.selectionStart, el.selectionEnd))).toBe(draft)
+    const id = await late.evaluate(() => window.cleanupBlocked.requestId)
+    await replay(late, id, ['COMMITTED', 'ACTIVATED'])
+    await expect(note).toHaveValue(draft)
+    expect(await late.evaluate(() => sessionStorage.getItem('cleanup-loads'))).toBe('1')
+    expect(await late.evaluate(() => localStorage.getItem('paldawn:workspace:v1'))).toBe(workspace)
+    expect(errors).toEqual([])
+    expect(external).toEqual([])
+  } finally {
+    server.finishCleanup()
+    await Promise.all(pages.map(tab => tab.close()))
+    await server.close()
+  }
+})
+
 for (const change of ['joining', 'leaving']) {
   test(`changed tabs (${change}) require recovery without a reload`, async ({ page, context }) => {
     const server = await serveBuild(change)
@@ -318,7 +372,8 @@ for (const change of ['joining', 'leaving']) {
       }
       server.finishCleanup()
       for (const tab of pages) {
-        const recovery = tab.getByRole('alertdialog', { name: recoveryTitle })
+        const name = change === 'joining' && tab === pages[2] ? 'Copy unsaved work before closing this tab' : recoveryTitle
+        const recovery = tab.getByRole('alertdialog', { name })
         await expect(recovery).toBeFocused()
         expect(await tab.evaluate(() => window.cleanupBlocked.reason)).toBe('changed')
         expect(await tab.evaluate(() => sessionStorage.getItem('cleanup-loads'))).toBe('1')

@@ -21,6 +21,8 @@ let activeUpdateRequestId: string | null = null
 let committedUpdateRequestId: string | null = null
 let preparedRequestId: string | null = null
 let recoveryShown = false
+let joinedAfterPreparation = false
+let previousFocus: HTMLElement | null = null
 let activationWatchdog: number | null = null
 
 interface BeforeInstallPromptEvent extends Event {
@@ -70,6 +72,8 @@ const setUpdateHandoff = (active: boolean): void => {
 const blockUpdateHandoffKeyboardInput = (event: KeyboardEvent): void => {
   if (document.documentElement.dataset.pwaUpdateHandoff !== 'true') return
   event.stopImmediatePropagation()
+  // Keep the recovery action reachable without dispatching shortcuts to the app.
+  if (joinedAfterPreparation && recoveryShown && ['Tab', 'Enter', ' '].includes(event.key)) return
   if (!event.metaKey && !event.ctrlKey && !event.altKey) event.preventDefault()
 }
 
@@ -94,10 +98,27 @@ const showCommittedUpdateRecovery = (requestId: string): void => {
 
     const title = document.createElement('h2')
     title.id = `${COMMITTED_RECOVERY_NOTICE_ID}-title`
-    title.textContent = 'Close and reopen PalDawn to finish the update'
+    title.textContent = joinedAfterPreparation
+      ? 'Copy unsaved work before closing this tab'
+      : 'Close and reopen PalDawn to finish the update'
     const explanation = document.createElement('p')
-    explanation.textContent = 'The update committed, but it could not finish safely. This page is frozen to protect local work. Close every PalDawn tab, then reopen PalDawn so all tabs use one version.'
+    explanation.textContent = joinedAfterPreparation
+      ? 'Keep this tab open. It joined during the update, so PalDawn could not check that your work was saved. Copy any unsaved notes before closing all tabs and reopening PalDawn.'
+      : 'The update committed, but it could not finish safely. This page is frozen to protect local work. Copy any unsaved work in other tabs first. Close every PalDawn tab, then reopen PalDawn.'
     notice.append(title, explanation)
+    if (joinedAfterPreparation) {
+      const recover = document.createElement('button')
+      recover.type = 'button'
+      recover.textContent = 'Return to copy my work'
+      recover.addEventListener('click', () => {
+        // This tab never agreed to reload. Keep the terminal guard against late messages.
+        notice?.remove()
+        setUpdateHandoff(false)
+        previousFocus?.focus()
+        previousFocus = null
+      }, { once: true })
+      notice.append(recover)
+    }
     document.body.append(notice)
   }
   window.dispatchEvent(new CustomEvent<PwaUpdateBlockedDetail>('paldawn:update-blocked', {
@@ -234,6 +255,10 @@ export function registerPwa(): void {
     if (data.type === UPDATE_COMMITTED_MESSAGE) {
       if (committedUpdateRequestId) return
       if (activeUpdateRequestId && activeUpdateRequestId !== requestId) return
+      joinedAfterPreparation = !activeUpdateRequestId && preparedRequestId !== requestId
+      if (joinedAfterPreparation && document.activeElement instanceof HTMLElement) {
+        previousFocus = document.activeElement
+      }
       clearActivationWatchdog()
       committedUpdateRequestId = requestId
       activeUpdateRequestId = requestId

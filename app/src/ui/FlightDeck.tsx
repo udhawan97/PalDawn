@@ -2097,7 +2097,7 @@ export function FlightDeck({
                 ? 'Saving local changes in every open PalDawn tab before updating…'
                 : updateBlocked
                 ? updateBlocked.reason === 'committed-changed'
-                  ? 'The update committed, but it could not finish safely. This page is frozen; close every PalDawn tab, then reopen PalDawn.'
+                  ? 'The update could not finish safely. Copy any unsaved work before closing all PalDawn tabs and reopening the app.'
                   : updateBlocked.reason === 'activation-timeout'
                   ? 'Update did not finish, so PalDawn did not reload this tab. Your local work remains open; retry when every PalDawn tab is ready.'
                   : updateBlocked.reason === 'changed'
