@@ -322,6 +322,8 @@ test('a late tab can recover an unsaved note before closing after a committed up
     server.finishCleanup()
     const recover = late.getByRole('button', { name: 'Return to copy my work' })
     await expect(recover).toBeVisible()
+    // Older clients freeze on any COMMITTED message and have no copy action.
+    expect(await late.evaluate(() => window.cleanupCommittedBytes)).toBeUndefined()
     await expect(late.getByRole('alertdialog')).toContainText('Keep this tab open')
     for (const tab of pages.slice(0, 2)) {
       await expect(tab.getByRole('alertdialog', { name: recoveryTitle })).toBeVisible()

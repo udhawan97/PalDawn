@@ -218,7 +218,9 @@ async function runActivationOutcomeTests() {
         reason: ['join-during-delete', 'reload-changed', 'wrong-tabs'].includes(fault) ? 'changed' : 'failed',
       }
       assert.deepEqual(own.filter(event => ['PALDAWN_UPDATE_BLOCKED', 'PALDAWN_UPDATE_ACTIVATED'].includes(event.type)), [terminal], fault)
-      assert.equal(own.at(-2).type, 'PALDAWN_UPDATE_COMMITTED', fault)
+      const joined = received === messages[2]
+      assert.equal(own.at(-2).type, joined ? 'PALDAWN_UPDATE_JOINED' : 'PALDAWN_UPDATE_COMMITTED', fault)
+      if (joined) assert.ok(!own.some(event => event.type === 'PALDAWN_UPDATE_COMMITTED'), fault)
       assert.deepEqual(own.at(-1), terminal, fault)
       assert.ok(received.every(event => event.requestId === requestId || (fault === 'reload-busy' && event.reason === 'busy')), fault)
     }
@@ -516,9 +518,15 @@ export async function runPwaLifecycleTests() {
     { type: 'PALDAWN_UPDATE_BLOCKED', requestId: 'request-activation-changed', reason: 'changed' },
     { type: 'PALDAWN_UPDATE_BLOCKED', requestId: 'request-activation-changed', reason: 'changed' },
   ], 'activation must fail closed when the persisted prepared client set changes')
-  assert.ok([...clientMessages, changedClientMessages].every((messages) => messages.some((message) =>
+  assert.ok(clientMessages.every((messages) => messages.some((message) =>
     message.type === 'PALDAWN_UPDATE_COMMITTED' && message.requestId === 'request-activation-changed')),
-  'every client in a post-commit mismatch must learn that retry is no longer safe before it is blocked')
+  'prepared clients must remain frozen when membership changes')
+  assert.deepEqual(changedClientMessages.slice(-2), [
+    { type: 'PALDAWN_UPDATE_JOINED', requestId: 'request-activation-changed' },
+    { type: 'PALDAWN_UPDATE_BLOCKED', requestId: 'request-activation-changed', reason: 'changed' },
+  ])
+  assert.ok(!changedClientMessages.some(message => message.type === 'PALDAWN_UPDATE_COMMITTED'),
+    'a cached older tab would freeze an unsaved note on COMMITTED')
 
   currentClients = clients
   clientMessages.forEach((messages) => messages.splice(0))

@@ -7,6 +7,7 @@ const UPDATE_PREPARED_MESSAGE = 'PALDAWN_UPDATE_PREPARED'
 const UPDATE_CANCEL_MESSAGE = 'PALDAWN_CANCEL_UPDATE'
 const UPDATE_RELOAD_MESSAGE = 'PALDAWN_REQUEST_RELOAD'
 const UPDATE_COMMITTED_MESSAGE = 'PALDAWN_UPDATE_COMMITTED'
+const UPDATE_JOINED_MESSAGE = 'PALDAWN_UPDATE_JOINED'
 const UPDATE_ACTIVATED_MESSAGE = 'PALDAWN_UPDATE_ACTIVATED'
 const UPDATE_BLOCKED_MESSAGE = 'PALDAWN_UPDATE_BLOCKED'
 const LEGACY_UPDATE_MESSAGE = 'SKIP_WAITING'
@@ -16,6 +17,7 @@ let pendingPreparation = null
 let activeUpdateAttemptId = null
 let committedRequestId = null
 let committedClients = []
+let restoredClientIds = []
 const cancelledRequests = new Set()
 const SHELL = [
   './',
@@ -81,6 +83,7 @@ async function activateWorker() {
       return
     }
 
+    if (!committedClients.length) restoredClientIds = updateRequest.clientIds
     const beforeClaim = await scopedWindows()
     participants = mergeClients(participants, beforeClaim)
     notifyCommitted(requestId, participants)
@@ -112,6 +115,7 @@ async function activateWorker() {
   } finally {
     committedRequestId = null
     committedClients = []
+    restoredClientIds = []
   }
 }
 
@@ -178,7 +182,13 @@ const broadcast = (clients, message) => {
 }
 
 const notifyCommitted = (requestId, clients) => {
-  broadcast(clients, { type: UPDATE_COMMITTED_MESSAGE, requestId })
+  // Older clients freeze on COMMITTED even if they never prepared. Never
+  // expand the prepared set from a later scan of open windows.
+  const prepared = new Set(committedClients.length
+    ? committedClients.map(client => client.id)
+    : restoredClientIds)
+  broadcast(clients.filter(client => prepared.has(client.id)), { type: UPDATE_COMMITTED_MESSAGE, requestId })
+  broadcast(clients.filter(client => !prepared.has(client.id)), { type: UPDATE_JOINED_MESSAGE, requestId })
 }
 
 const notifyBlocked = async (requestId, reason, clients = null) => {
@@ -270,6 +280,7 @@ const handleCancelRequest = async (event) => {
       const marker = markerResponse ? await markerResponse.json() : null
       if (marker && marker.requestId === requestId && validClientIds(marker.clientIds)) {
         committedRequestId = requestId
+        restoredClientIds = marker.clientIds
         notifyCommitted(requestId, [event.source])
         return
       }
@@ -374,12 +385,14 @@ const handleReloadRequest = async (event) => {
       return
     }
     committedRequestId = requestId
+    committedClients = beforeReload
     notifyCommitted(requestId, beforeReload)
     await finishCommitted(requestId, beforeReload, await caches.open(CACHE_NAME), false)
   } catch {
     await notifyBlocked(requestId, 'failed', prepared?.windows ?? [event.source])
   } finally {
     committedRequestId = null
+    committedClients = []
     activeUpdateAttemptId = null
     cancelledRequests.delete(requestId)
   }

@@ -8,6 +8,7 @@ const UPDATE_PREPARED_MESSAGE = 'PALDAWN_UPDATE_PREPARED'
 const UPDATE_CANCEL_MESSAGE = 'PALDAWN_CANCEL_UPDATE'
 const UPDATE_RELOAD_MESSAGE = 'PALDAWN_REQUEST_RELOAD'
 const UPDATE_COMMITTED_MESSAGE = 'PALDAWN_UPDATE_COMMITTED'
+const UPDATE_JOINED_MESSAGE = 'PALDAWN_UPDATE_JOINED'
 const UPDATE_ACTIVATED_MESSAGE = 'PALDAWN_UPDATE_ACTIVATED'
 const UPDATE_BLOCKED_MESSAGE = 'PALDAWN_UPDATE_BLOCKED'
 const UPDATE_RELOAD_SESSION_KEY = 'paldawn:pwa-update-reload:v1'
@@ -252,7 +253,8 @@ export function registerPwa(): void {
       void prepareUpdate(event.source, requestId)
       return
     }
-    if (data.type === UPDATE_COMMITTED_MESSAGE) {
+    // A separate message leaves older, unprepared clients free to copy local edits.
+    if (data.type === UPDATE_COMMITTED_MESSAGE || data.type === UPDATE_JOINED_MESSAGE) {
       if (committedUpdateRequestId) return
       if (activeUpdateRequestId && activeUpdateRequestId !== requestId) return
       joinedAfterPreparation = !activeUpdateRequestId && preparedRequestId !== requestId
