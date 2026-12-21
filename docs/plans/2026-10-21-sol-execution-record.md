@@ -339,3 +339,46 @@ VoiceOver, physical touch, native downloads and installed-PWA restart remain
 open holds. No release tag, version bump or publication of the synthetic fixture.
 The temporary graphics preview and task-owned Safari tab were closed; Safari
 control was released. Unrelated branches and worktrees are preserved.
+
+## Update recovery on PR #3
+
+CAPO run HOIDVr started 2026-12-21 15:12 UTC in the isolated checkout
+`capo-2026-12-21.HOIDVr/p` on the existing
+`stay-calm-its-codex/dev-review-recovery-fixes` branch.
+The [PR #3 handoff](https://github.com/udhawan97/PalDawn/pull/3#issuecomment-7900184803)
+and queue showed no competing owner. The coordinator resumed this repair
+on `889e602b515a45298d31cf7e3be0a734e6d2b815` against main
+`e608d836366e63bcc0e430d352449f6325a027ab` (v0.6.2). Draft for validation.
+Both four-role planning rounds finished before editing.
+
+The old worker could commit an update and then lose the marker or fail
+to claim its tabs. Two prepared tabs waited indefinitely in the reproduction.
+A failed marker deletion could also report success too early.
+[Source candidate](https://github.com/udhawan97/PalDawn/commit/645db665afff8d50d2c2f4a4903f76526c6ee92b)
+keeps the prepared set, verifies it through cleanup and reports recovery on
+failure. Updated clients also recover if the final message never arrives.
+An old client cannot gain this timeout until it updates. No study migration.
+The lock and license inventory include Vite 8.2.6 and the prior cross-spawn fix.
+
+- The two-tab probe now reports a blocked update on marker and claim
+  failures and one activation per healthy tab. Both npm audits returned
+  zero findings after the lock update. Unit/build, licenses, provenance,
+  anatomy preparation, tests and build, 20 anatomy browser checks and the
+  Chromium PWA lifecycle passed. Twelve mixed-client cases passed with
+  v0.6.2 and the previous draft against the updated worker.
+- The first `/PalDawn/` run passed 111 of 112. WebKit could still see a
+  closed client. The test now waits for the worker to observe departure.
+  Join/leave passed 12 repeated cases and the affected suite passed 112 of
+  112. The root browser suite started before that test-only adjustment.
+  Four Chromium cases timed out during concurrent work. The earlier
+  [WebKit timeout](https://github.com/udhawan97/PalDawn/actions/runs/50050079688)
+  passed locally in isolation. That result alone cannot clear CI.
+- See [PR #3](https://github.com/udhawan97/PalDawn/pull/3) for the final
+  head, full browser and graphics runs, implementation council receipt and
+  current claim. At this checkpoint these gates and an independent PR
+  approval are pending. No merge, Pages deployment or release. Native,
+  clinical and asset holds remain unchanged. Revert the scoped recovery
+  commit on the draft if needed, retaining dependency fixes.
+
+Next, verify the failing browser cases on the final draft with the original
+timeout and reconcile its full CI before requesting review.

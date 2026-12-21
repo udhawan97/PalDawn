@@ -1,7 +1,7 @@
 {
   "app/package.json": {
-    "mtime": 1793300870.524785,
-    "ast_hash": "f5505d24e9ea1fab48da7c2ed602e944",
+    "mtime": 1797866278.7862887,
+    "ast_hash": "bb236e2e8c6324ed12baecaa6633d512",
     "semantic_hash": ""
   },
   "app/scripts/license-inventory.mjs": {
@@ -35,8 +35,8 @@
     "semantic_hash": "320c821fd038cc4496453e90afeb01ce"
   },
   "app/third-party-license-inventory.json": {
-    "mtime": 1793302188.2928877,
-    "ast_hash": "ee4a9290a5360af3ba03b4907995e66f",
+    "mtime": 1797866791.0149438,
+    "ast_hash": "bf25c2a7c6b2a3aefe58b9a72dc9ea70",
     "semantic_hash": ""
   },
   "app/tsconfig.app.json": {
@@ -455,8 +455,8 @@
     "semantic_hash": ""
   },
   "app/public/sw.js": {
-    "mtime": 1793301382.3435755,
-    "ast_hash": "5df7d49927819c5396023d8c5cfae6fa",
+    "mtime": 1797866735.3312283,
+    "ast_hash": "1eff4538877e2e06b7e417e328b0f82e",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-plus.mjs": {
@@ -480,8 +480,8 @@
     "semantic_hash": ""
   },
   "app/src/platform/pwa.ts": {
-    "mtime": 1793301382.344086,
-    "ast_hash": "eae15158719b99fbe1102bfadbcc75d7",
+    "mtime": 1797866735.0913982,
+    "ast_hash": "c7d73ba88e462d79a0def1cbaf8715e8",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS.md": {
@@ -790,8 +790,8 @@
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-lifecycle.mjs": {
-    "mtime": 1793301095.3138108,
-    "ast_hash": "71d70528f35a774431bb49799fbbcfb6",
+    "mtime": 1797866735.6024911,
+    "ast_hash": "c375eff4a4ce81c84fa07332d46383ca",
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-browser-lifecycle.mjs": {
@@ -1305,9 +1305,9 @@
     "semantic_hash": "dbf8e7c00835761148d1f38e9318a006"
   },
   "docs/plans/2026-10-21-sol-execution-record.md": {
-    "mtime": 1793300870.6080942,
-    "ast_hash": "fdebf979874236b9a2054186ce1fb4e1",
-    "semantic_hash": "fdebf979874236b9a2054186ce1fb4e1"
+    "mtime": 1797866275.6809223,
+    "ast_hash": "04d6995a64cc405ce89484adb71246c3",
+    "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-next-phases-review.md": {
     "mtime": 1793300870.608554,
@@ -1405,8 +1405,8 @@
     "semantic_hash": ""
   },
   "app/tests/review-update-cleanup.spec.mjs": {
-    "mtime": 1793309413.1122358,
-    "ast_hash": "3778fe920b47808fa47dd46c8e76216b",
+    "mtime": 1797867403.415433,
+    "ast_hash": "37a86627a43a0183480a5e4fcec79342",
     "semantic_hash": ""
   },
   "app/tests/review-workspace-selection.spec.mjs": {

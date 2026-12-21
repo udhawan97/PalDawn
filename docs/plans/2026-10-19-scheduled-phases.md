@@ -423,6 +423,7 @@ or people as part of the handoff without explicit authorization.
 | P1 | Integrated; native/performance holds remain | Preserve synthetic-only scope and council receipt |
 | P2 | Integrated through PR #2; engineering accepted | Read PR #2's current main CI/Pages receipt before resuming |
 | P3 | Engineering implemented in v0.6.2 source candidate; asset/clinical adoption blocked | Verify exact-head release gates; preserve pending review and missing geometry/views in the object dossier |
+| [Update recovery](2026-10-21-sol-execution-record.md#update-recovery-on-pr-3) | Draft [#3](https://github.com/udhawan97/PalDawn/pull/3) at app tree `f80561b2b0896093f1055a3ee70a8ed37d00b41c` | Reconcile full browser results and required review before integration |
 | P4 | Waiting on P2/P3 | Compose candidate only after prerequisites |
 | P5 | Waiting on P4; human/device gates open | Measure and verify before publication |
 
