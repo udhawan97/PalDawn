@@ -1,16 +1,16 @@
 # Graph Report - p  (2026-12-21)
 
 ## Corpus Check
-- 257 files · ~404,866 words
+- 257 files · ~405,573 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1649 nodes · 2716 edges · 147 communities (119 shown, 28 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 110 edges (avg confidence: 0.86)
+- 1649 nodes · 2718 edges · 144 communities (117 shown, 27 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 112 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `645db665`
+- Built from commit: `ea09507d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -112,7 +112,6 @@
 - Atlas Wayfinder authored-route discovery
 - Deterministic variable-radius single-vessel GPU flow
 - PalDawn v0.6.1 — Study Recovery
-- build-heart.mjs
 - review-update-cleanup.spec.mjs
 - Active scene plus declared transition-neighbor loader
 - Pull Request Quality Gate
@@ -125,10 +124,8 @@
 - Seven-shot heart/chest review-preparation dossier
 - scene.spec.mjs
 - value
-- mesh-builder.mjs
 - review-session-recovery.spec.mjs
 - Anatomy Lab research desk and reading plan
-- pack.spec.mjs
 - review-workspace-selection.spec.mjs
 - Retained scene and explicit retry after corrupt/missing/timed-out work
 - v0.6.0 Clear Routes navigation and reference bridge
@@ -170,7 +167,7 @@
 - **Source release retains independent adoption and target-surface gates** — docs_releases_v0_6_2_source_release, docs_releases_v0_6_2_publication_gate, docs_junction_scene_workbench_release_holds, readme_distribution_boundary [INFERRED 0.95]
 - **Coverage, provenance and stage packs prepare future cardiovascular candidate** — docs_graphics_rebuild_asset_coverage_ledger, docs_graphics_rebuild_deterministic_asset_pipeline, docs_plans_2026_10_19_scheduled_phases_p3_scene_pack_integrity, docs_plans_2026_10_19_scheduled_phases_p4_candidate_journey [INFERRED 0.95]
 
-## Communities (147 total, 28 thin omitted)
+## Communities (144 total, 27 thin omitted)
 
 ### Community 0 - "PalDawn Project Plan"
 Cohesion: 0.06
@@ -353,8 +350,8 @@ Cohesion: 0.18
 Nodes (5): APP_ROOT, FailingStorage, installBrowserStubs(), MemoryStorage, withModules()
 
 ### Community 57 - "verify-heart.mjs"
-Cohesion: 0.15
-Nodes (10): allBounds, heartBounds, manifest, meshes, output, publicFiles, root, source (+2 more)
+Cohesion: 0.10
+Nodes (21): manifest, meshes, output, root, source, spec, buildMeshes(), encodeGLB() (+13 more)
 
 ### Community 58 - "FlightDeck.tsx"
 Cohesion: 0.09
@@ -492,13 +489,9 @@ Nodes (5): R3 vessel interior, contained blood and exterior continuity, Independ
 Cohesion: 0.40
 Nodes (5): PalDawn v0.6.1 — Study Recovery, v0.6.1 action and feedback repairs, v0.6.1 distribution and review limits, v0.6.1 export, cache and license boundaries, v0.6.1 local work preservation
 
-### Community 119 - "build-heart.mjs"
-Cohesion: 0.22
-Nodes (7): manifest, meshes, output, root, source, spec, encodeGLB()
-
 ### Community 120 - "review-update-cleanup.spec.mjs"
-Cohesion: 0.20
-Nodes (5): dist, observeUpdates(), types, verifyReopen(), waitForController()
+Cohesion: 0.22
+Nodes (4): dist, types, verifyReopen(), waitForController()
 
 ### Community 121 - "Active scene plus declared transition-neighbor loader"
 Cohesion: 0.15
@@ -520,6 +513,10 @@ Nodes (11): Geometry conventions, Original heart form study, Reproduce, Review a
 Cohesion: 0.07
 Nodes (43): createPackFixtures(), sha(), PACK_CATALOG, EMPTY, PackWorkbench(), SCENES, abortError(), ActivePackScene (+35 more)
 
+### Community 128 - "review-bookmark-conflict.spec.mjs"
+Cohesion: 0.20
+Nodes (3): button(), durable(), expectRecoveryActionFits()
+
 ### Community 129 - "Seven-shot heart/chest review-preparation dossier"
 Cohesion: 0.11
 Nodes (26): Art and shader provenance before import, MIT code and CC BY-SA content/model licensing zones, Object-level asset coverage ledger and clay turntables, Blocked Z-Anatomy heart/coronary adoption, Editable source to validated compressed GLB pack pipeline, R1 hero form, exact rights and review ownership, R2 recognizable static anatomy viewer and camera fit, NHLBI content references and BodyParts3D lineage limits (+18 more)
@@ -529,20 +526,12 @@ Cohesion: 0.70
 Nodes (4): assertFits(), ready(), scene(), seek()
 
 ### Community 131 - "value"
-Cohesion: 0.29
-Nodes (5): installBufferCounter(), install(), installSession(), expandedTextViewports, value()
-
-### Community 132 - "mesh-builder.mjs"
-Cohesion: 0.80
-Nodes (4): buildMeshes(), gridGeometry(), shellPoint(), tubeGeometry()
+Cohesion: 0.18
+Nodes (8): installBufferCounter(), ready(), scene(), install(), installSession(), failWorkspaceWrites(), expandedTextViewports, value()
 
 ### Community 134 - "Anatomy Lab research desk and reading plan"
 Cohesion: 0.29
 Nodes (7): v0.1.0 First Light synthetic voyage, Separate Anatomy JSON restoration and source-ID persistence, Local work backup and coordinated update recovery, Anatomy Lab research desk and reading plan, First Light private learner workspace, Local-only study state and external-source network boundary, Male/female reference coverage and attribution
-
-### Community 135 - "pack.spec.mjs"
-Cohesion: 0.40
-Nodes (4): button(), ready(), scene(), expectRecoveryActionFits()
 
 ### Community 139 - "Retained scene and explicit retry after corrupt/missing/timed-out work"
 Cohesion: 0.47
@@ -551,17 +540,17 @@ Nodes (6): WebKit timeout-reason and loss-during-loading accounting regressions,
 ## Knowledge Gaps
 - **642 isolated node(s):** `VIEWS`, `totalTriangles`, `MaterialMode`, `VIEWS`, `View` (+637 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **28 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **27 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `value()` connect `value` to `AnatomyStudy.tsx`, `test-pwa-browser-lifecycle.mjs`, `verify-junction.mjs`, `verify-heart.mjs`, `scenePack.ts`?**
-  _High betweenness centrality (0.108) - this node is a cross-community bridge._
+  _High betweenness centrality (0.111) - this node is a cross-community bridge._
 - **Why does `ResearchDesk()` connect `AnatomyStudy.tsx` to `value`?**
-  _High betweenness centrality (0.066) - this node is a cross-community bridge._
-- **Why does `encodeGLB()` connect `build-heart.mjs` to `verify-heart.mjs`, `localData.ts`, `mesh-builder.mjs`?**
-  _High betweenness centrality (0.041) - this node is a cross-community bridge._
+  _High betweenness centrality (0.065) - this node is a cross-community bridge._
+- **Why does `encodeGLB()` connect `verify-heart.mjs` to `localData.ts`?**
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `VIEWS`, `totalTriangles`, `MaterialMode` to the rest of the system?**
   _642 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PalDawn Project Plan` be split into smaller, more focused modules?**

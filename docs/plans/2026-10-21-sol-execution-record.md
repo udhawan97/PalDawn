@@ -356,8 +356,9 @@ to claim its tabs. Two prepared tabs waited indefinitely in the reproduction.
 A failed marker deletion could also report success too early.
 [Source candidate](https://github.com/udhawan97/PalDawn/commit/645db665afff8d50d2c2f4a4903f76526c6ee92b)
 keeps the prepared set, verifies it through cleanup and reports recovery on
-failure. Updated clients also recover if the final message never arrives.
-An old client cannot gain this timeout until it updates. No study migration.
+failure. Updated clients recover 20 seconds after receiving the commit
+message if the final message never arrives. Older clients lack that fallback
+if the worker restarts and loses the request identity. No study migration.
 The lock and license inventory include Vite 8.2.6 and the prior cross-spawn fix.
 
 - The two-tab probe now reports a blocked update on marker and claim
@@ -373,12 +374,26 @@ The lock and license inventory include Vite 8.2.6 and the prior cross-spawn fix.
   Four Chromium cases timed out during concurrent work. The earlier
   [WebKit timeout](https://github.com/udhawan97/PalDawn/actions/runs/50050079688)
   passed locally in isolation. That result alone cannot clear CI.
-- See [PR #3](https://github.com/udhawan97/PalDawn/pull/3) for the final
-  head, full browser and graphics runs, implementation council receipt and
-  current claim. At this checkpoint these gates and an independent PR
-  approval are pending. No merge, Pages deployment or release. Native,
-  clinical and asset holds remain unchanged. Revert the scoped recovery
-  commit on the draft if needed, retaining dependency fixes.
+- The first local root run passed 438 of 442. All four Chromium cases
+  passed in focused runs, including the two-tab reset alone. Graphics
+  passed 78 of 78. In a disposable two-tab Safari test, both tabs showed
+  recovery after marker loss. The fictional note and checkpoint survived
+  reopening. [Hosted WebKit](https://github.com/udhawan97/PalDawn/actions/runs/50838203741/job/156903042267)
+  still timed out during the return click, with 19 of 20 passing.
+  Two local WebKit traces showed 1.26 and 1.27 seconds for the click.
+  The hosted job retained no timing trace. The cause remains open.
+- The first implementation review found a risk when another tab opens
+  during activation and cannot save a note. Both browsers reproduced it.
+  [Revised source](https://github.com/udhawan97/PalDawn/commit/ea09507d5c4fc625ad6dc52e293875660d5cedd2)
+  lets that tab return to copy the note. Prepared tabs stay frozen.
+  The six focused join and leave cases passed before a wording correction.
+  The revised build, unit checks, PWA lifecycle and license checks passed.
+- See [PR #3](https://github.com/udhawan97/PalDawn/pull/3) for exact head,
+  final browser runs, council decision and ownership. Verification and an
+  independent PR approval are pending at this checkpoint. No merge, Pages
+  deployment or release. Native, clinical and asset holds remain unchanged.
+  If needed, revert the recovery commits in reverse order on the draft,
+  retaining dependency fixes.
 
-Next, verify the failing browser cases on the final draft with the original
-timeout and reconcile its full CI before requesting review.
+Next, isolate the hosted WebKit timeout with action timings on the same
+Linux image. Keep the original 60-second budget and return-path assertions.
