@@ -385,9 +385,29 @@ The lock and license inventory include Vite 8.2.6 and the prior cross-spawn fix.
 - The first implementation review found a risk when another tab opens
   during activation and cannot save a note. Both browsers reproduced it.
   [Revised source](https://github.com/udhawan97/PalDawn/commit/ea09507d5c4fc625ad6dc52e293875660d5cedd2)
-  lets that tab return to copy the note. Prepared tabs stay frozen.
+  lets a tab running the revised client return to copy the note.
+  Prepared tabs stay frozen.
   The six focused join and leave cases passed before a wording correction.
   The revised build, unit checks, PWA lifecycle and license checks passed.
+- On [f1db723](https://github.com/udhawan97/PalDawn/commit/f1db723020a88e6c72d2c5827073d532ab1821bc),
+  local browser tests passed 444/444 and the Pages-path update suite passed
+  30/30. [Hosted CI](https://github.com/udhawan97/PalDawn/actions/runs/50842065335)
+  passed 442/444 app and 19/20 anatomy tests. WebKit lost its execution
+  context during sibling reset and maximum backup replacement. The return
+  click timed out again. In a disposable timing probe, reset polling began
+  before the new page loaded. Registering a load listener before confirmation
+  and waiting before reading passed six local trials. Linux remains unverified.
+- The second implementation review found that a cached v0.6.2 tab cannot
+  offer the new copy action. To reproduce, pause skipWaiting, open a third
+  tab using the cached shell with navigation offline, simulate a failed
+  storage write and edit a note. Resume activation. Chromium and WebKit
+  both froze the late tab and told the user to close it.
+  [The correction](https://github.com/udhawan97/PalDawn/commit/49df94b986be2aae0bced515c33c0a2eb3806855)
+  reserves the commit message for prepared IDs. A separate joined message
+  lets updated tabs offer recovery. Older tabs ignore it and stay editable.
+  Both mixed-version cases passed with selectable text, unchanged storage
+  and both prepared tabs still protected. Build, unit, provenance, Chromium
+  PWA lifecycle and license checks passed. This is a new app tree.
 - See [PR #3](https://github.com/udhawan97/PalDawn/pull/3) for exact head,
   final browser runs, council decision and ownership. Verification and an
   independent PR approval are pending at this checkpoint. No merge, Pages
@@ -395,5 +415,6 @@ The lock and license inventory include Vite 8.2.6 and the prior cross-spawn fix.
   If needed, revert the recovery commits in reverse order on the draft,
   retaining dependency fixes.
 
-Next, isolate the hosted WebKit timeout with action timings on the same
-Linux image. Keep the original 60-second budget and return-path assertions.
+Next, capture timings and traces on the same Linux WebKit image for the
+reset, replacement and anatomy return cases that still fail on the current
+head. Keep the timeouts, storage assertions and return-path checks intact.

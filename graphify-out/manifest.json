@@ -455,8 +455,8 @@
     "semantic_hash": ""
   },
   "app/public/sw.js": {
-    "mtime": 1797866735.3312283,
-    "ast_hash": "1eff4538877e2e06b7e417e328b0f82e",
+    "mtime": 1797871038.6715212,
+    "ast_hash": "8e2465df643eb398137ad2e2148e3e81",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-plus.mjs": {
@@ -480,8 +480,8 @@
     "semantic_hash": ""
   },
   "app/src/platform/pwa.ts": {
-    "mtime": 1797869157.179115,
-    "ast_hash": "eb5e4514b4010417c14de9aa38053920",
+    "mtime": 1797871038.6718526,
+    "ast_hash": "08214c5e9a361f67e1f9b009403fcf19",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS.md": {
@@ -790,8 +790,8 @@
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-lifecycle.mjs": {
-    "mtime": 1797866735.6024911,
-    "ast_hash": "c375eff4a4ce81c84fa07332d46383ca",
+    "mtime": 1797871011.8350987,
+    "ast_hash": "131d469055a71cb44fca6b4dde4c8876",
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-browser-lifecycle.mjs": {
@@ -1300,13 +1300,13 @@
     "semantic_hash": ""
   },
   "docs/plans/2026-10-19-scheduled-phases.md": {
-    "mtime": 1797868061.8212707,
-    "ast_hash": "99f8fc6d01ae3135abe79597317f09e9",
+    "mtime": 1797871144.4700234,
+    "ast_hash": "f3e14e8d394832cbbae26533cb47cb32",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-execution-record.md": {
-    "mtime": 1797868062.320617,
-    "ast_hash": "99fa169a03e98693b298f3fd51c969ff",
+    "mtime": 1797871144.4711723,
+    "ast_hash": "a222971a59b09f6eaa91a5d7beaf34ef",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-next-phases-review.md": {
@@ -1405,8 +1405,8 @@
     "semantic_hash": ""
   },
   "app/tests/review-update-cleanup.spec.mjs": {
-    "mtime": 1797869104.4451282,
-    "ast_hash": "44e2c2ddbe0822bce4d6e4d507d5901a",
+    "mtime": 1797871011.8355525,
+    "ast_hash": "ef939836282db204fb1977a95771684d",
     "semantic_hash": ""
   },
   "app/tests/review-workspace-selection.spec.mjs": {
