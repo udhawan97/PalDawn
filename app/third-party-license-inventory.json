@@ -48,7 +48,7 @@
     },
     {
       "name": "@oxc-project/types",
-      "version": "0.144.0",
+      "version": "0.156.0",
       "license": "MIT",
       "verdict": "allow"
     },
@@ -78,7 +78,7 @@
     },
     {
       "name": "@rolldown/binding-darwin-arm64",
-      "version": "1.2.4",
+      "version": "1.2.19",
       "license": "MIT",
       "verdict": "allow"
     },
@@ -204,7 +204,7 @@
     },
     {
       "name": "cross-spawn",
-      "version": "7.0.6",
+      "version": "7.1.2",
       "license": "MIT",
       "verdict": "allow"
     },
@@ -420,7 +420,7 @@
     },
     {
       "name": "rolldown",
-      "version": "1.2.4",
+      "version": "1.2.19",
       "license": "MIT",
       "verdict": "allow"
     },
@@ -444,7 +444,7 @@
     },
     {
       "name": "source-map-js",
-      "version": "1.2.1",
+      "version": "1.3.0",
       "license": "BSD-3-Clause",
       "verdict": "allow"
     },
@@ -546,7 +546,7 @@
     },
     {
       "name": "vite",
-      "version": "8.2.1",
+      "version": "8.2.6",
       "license": "MIT",
       "verdict": "allow"
     },
