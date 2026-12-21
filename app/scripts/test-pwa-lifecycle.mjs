@@ -117,7 +117,116 @@ async function runCommittedCacheCleanupFailureTests() {
   }
 }
 
+// Run the real request and activation listeners in one worker, or restart it
+// with only the persisted marker. A fulfilled activate promise alone proves nothing.
+async function runActivationOutcomeTests() {
+  for (const fault of [
+    'missing', 'malformed', 'wrong-id', 'wrong-tabs', 'open', 'read', 'claim',
+    'enumerate-1', 'enumerate-2', 'enumerate-3', 'enumerate-4', 'join-during-delete',
+    'marker-delete', 'marker-gone', 'closed-peer', 'skip-and-delete', 'restart',
+    'reload-cleanup', 'reload-changed', 'reload-busy',
+  ]) {
+    const requestId = 'prepared'
+    const scope = 'https://example.test/PalDawn/'
+    const listeners = {}
+    const dispatch = (type, event = {}) => {
+      let work
+      listeners[type]({ ...event, waitUntil: promise => { work = promise } })
+      return work
+    }
+    const request = (type, id = requestId) => dispatch('message', {
+      source: clients[0], data: { type, requestId: id },
+    })
+    const messages = [[], [], []]
+    let activating = false, marker, scans = 0, count = 2
+    const clients = messages.map((received, index) => ({
+      id: 'tab-' + index, url: scope + index,
+      postMessage(message) {
+        if (activating && fault === 'closed-peer' && index === 0) throw new Error('client detached')
+        received.push({ ...message })
+        if (message.type === 'PALDAWN_PREPARE_UPDATE') {
+          dispatch('message', { source: this, data: { type: 'PALDAWN_UPDATE_PREPARED', requestId, ready: true } })
+        }
+      },
+    }))
+    const fail = name => {
+      if (activating && fault === name) throw new Error(name)
+    }
+    const cache = {
+      put: async (_, response) => { marker = await response.json() },
+      match: async () => {
+        fail('read')
+        if (fault === 'missing') return undefined
+        if (fault === 'malformed') return new Response('{')
+        if (fault === 'wrong-id') marker.requestId = 'unrelated'
+        if (fault === 'wrong-tabs') { count = 3; marker.clientIds.push(clients[2].id) }
+        return new Response(JSON.stringify(marker))
+      },
+      delete: async () => {
+        fail('marker-delete')
+        fail('skip-and-delete')
+        if (fault === 'join-during-delete') count = 3
+        if (fault === 'marker-gone' || !marker) return false
+        marker = null
+        return true
+      },
+    }
+    const loadWorker = () => vm.runInNewContext(serviceWorkerSource, {
+      URL, Request, Response, setTimeout, clearTimeout,
+      caches: {
+        open: async () => { fail('open'); return cache },
+        keys: async () => {
+          if (fault === 'reload-cleanup' || fault === 'closed-peer') throw new Error('cleanup')
+          if (fault === 'reload-changed') count = 3
+          if (fault === 'reload-busy') {
+            await request('PALDAWN_REQUEST_RELOAD', 'overlap')
+            await request('PALDAWN_REQUEST_UPDATE', 'overlap')
+          }
+          return []
+        },
+      },
+      self: {
+        addEventListener: (name, callback) => { listeners[name] = callback },
+        location: { origin: 'https://example.test' }, registration: { scope },
+        skipWaiting: async () => { activating = true; fail('skip-and-delete') },
+        clients: {
+          claim: async () => fail('claim'),
+          matchAll: async () => {
+            if (activating) fail('enumerate-' + (++scans))
+            return clients.slice(0, count)
+          },
+        },
+      },
+    }, { filename: 'sw.js' })
+    loadWorker()
+    if (fault.startsWith('reload-')) {
+      await request('PALDAWN_REQUEST_RELOAD')
+    } else {
+      await request('PALDAWN_REQUEST_UPDATE')
+      assert.ok(activating, fault)
+      if (fault === 'restart') loadWorker()
+      if (fault !== 'skip-and-delete') await dispatch('activate')
+    }
+    if (fault === 'reload-busy') {
+      assert.deepEqual(messages[0].filter(event => event.requestId === 'overlap').map(event => event.reason), ['busy', 'busy'])
+    }
+    for (const received of messages.slice(fault === 'closed-peer' ? 1 : 0, count)) {
+      const own = received.filter(event => event.requestId === requestId)
+      const success = fault === 'restart' || fault === 'reload-busy'
+      const terminal = success ? { type: 'PALDAWN_UPDATE_ACTIVATED', requestId } : {
+        type: 'PALDAWN_UPDATE_BLOCKED', requestId,
+        reason: ['join-during-delete', 'reload-changed', 'wrong-tabs'].includes(fault) ? 'changed' : 'failed',
+      }
+      assert.deepEqual(own.filter(event => ['PALDAWN_UPDATE_BLOCKED', 'PALDAWN_UPDATE_ACTIVATED'].includes(event.type)), [terminal], fault)
+      assert.equal(own.at(-2).type, 'PALDAWN_UPDATE_COMMITTED', fault)
+      assert.deepEqual(own.at(-1), terminal, fault)
+      assert.ok(received.every(event => event.requestId === requestId || (fault === 'reload-busy' && event.reason === 'busy')), fault)
+    }
+  }
+}
+
 export async function runPwaLifecycleTests() {
+  await runActivationOutcomeTests()
   await runFetchCacheFailureTests()
   await runCommittedCacheCleanupFailureTests()
   const listeners = new Map()

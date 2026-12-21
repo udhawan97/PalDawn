@@ -19,11 +19,54 @@ async function serveBuild(failure = null) {
   expect(worker.split(boundary)).toHaveLength(2)
   const candidateBuildId = createHash('sha256').update(worker).update(failure ?? 'healthy').digest('hex').slice(0, 12)
   let candidateWorker = worker.replace(/const BUILD_ID = '[a-f0-9]{12}'/, `const BUILD_ID = '${candidateBuildId}'`)
-  if (failure) candidateWorker = candidateWorker.replace(boundary, `${boundary}\n      caches.${failure} = async () => { throw new Error('Injected committed cache cleanup failure') }`)
+  const activation = "self.addEventListener('activate', (event) => {"
+  const inject = {
+    keys: "caches.keys = async () => { throw new Error('list') }",
+    delete: "caches.delete = async () => { throw new Error('remove') }",
+    open: "caches.open = async () => { throw new Error('open') }",
+    read: "Cache.prototype.match = async () => { throw new Error('match') }",
+    missing: "Cache.prototype.match = async function (url) { await this.delete(url); return undefined }",
+    malformed: "Cache.prototype.match = async () => new Response('{')",
+    claim: "self.clients.claim = async () => { throw new Error('claim') }",
+    'marker-delete': "Cache.prototype.delete = async () => { throw new Error('marker delete') }",
+    leaving: `const remove = Cache.prototype.delete
+      Cache.prototype.delete = async function (url) {
+        const result = await remove.call(this, url)
+        await fetch(new URL('./hold-cleanup', self.registration.scope))
+        // Closing a WebKit page can resolve before clients.matchAll drops its window.
+        // Release the fixture only when the worker can observe the actual departure.
+        const started = Date.now()
+        while ((await scopedWindows()).length === 3 && Date.now() - started < 5_000) {
+          await new Promise(done => setTimeout(done, 25))
+        }
+        return result
+      }`,
+  }
+  if (failure === 'joining') {
+    // New navigations can wait on activate. Pause the committed handoff just before it.
+    candidateWorker += `
+      const skip = self.skipWaiting.bind(self)
+      self.skipWaiting = async () => {
+        await fetch(new URL('./hold-cleanup', self.registration.scope))
+        return skip()
+      }`
+  } else if (failure) {
+    expect(inject[failure]).toBeTruthy()
+    expect(candidateWorker.split(activation)).toHaveLength(2)
+    candidateWorker = candidateWorker.replace(activation, `${activation}\n  ${inject[failure]}`)
+  }
+  const cleanupStarted = Promise.withResolvers()
+  const cleanupDone = Promise.withResolvers()
   let updateOffered = false
   const server = createServer(async (request, response) => {
     try {
       const path = new URL(request.url, 'http://127.0.0.1').pathname
+      if (['joining', 'leaving'].includes(failure) && path === base + 'hold-cleanup') {
+        cleanupStarted.resolve()
+        await cleanupDone.promise
+        response.writeHead(204).end()
+        return
+      }
       if (!path.startsWith(base)) { response.writeHead(404).end(); return }
       const file = resolve(dist, decodeURIComponent(path.slice(base.length)) || 'index.html')
       if (!file.startsWith(`${dist}${sep}`)) { response.writeHead(400).end(); return }
@@ -37,6 +80,7 @@ async function serveBuild(failure = null) {
   const url = `http://127.0.0.1:${server.address().port}${base}`
   return {
     url, candidateBuildId,
+    cleanupStarted: cleanupStarted.promise, finishCleanup: cleanupDone.resolve,
     offerUpdate: () => { updateOffered = true },
     close: async () => { server.closeAllConnections(); await new Promise(done => server.close(done)) },
   }
@@ -95,7 +139,19 @@ async function offerUpdate(page, server) {
   return page.getByRole('button', { name: 'Update and reload open tabs', exact: true })
 }
 
-for (const failure of ['keys', 'delete']) {
+async function verifyReopen(context, server, pages, note, workspace) {
+  await Promise.all(pages.map(tab => tab.close()))
+  const reopened = await context.newPage()
+  await reopened.goto(server.url)
+  await waitForController(reopened)
+  await reopened.getByRole('button', { name: 'My study', exact: true }).click()
+  await expect(reopened.getByLabel('Private note for Approach')).toHaveValue(note)
+  await expect(reopened.getByRole('button', { name: 'Personal checkpoint complete', exact: true })).toHaveAttribute('aria-pressed', 'true')
+  expect(await reopened.evaluate(() => localStorage.getItem('paldawn:workspace:v1'))).toEqual(workspace)
+  await reopened.close()
+}
+
+for (const failure of ['missing', 'read', 'open', 'claim', 'malformed', 'keys', 'delete', 'marker-delete']) {
   test(`committed ${failure} failure preserves two real worker clients with recovery`, async ({ page, context }) => {
     const server = await serveBuild(failure)
     const { errors, external } = await observeUpdates(context, server.url)
@@ -104,7 +160,9 @@ for (const failure of ['keys', 'delete']) {
     try {
       await Promise.all(pages.map(tab => tab.goto(server.url)))
       await Promise.all(pages.map(waitForController))
-      await saveStudy(page, 'Fictional note survives committed cleanup failure')
+      const note = 'Fictional note survives committed cleanup failure'
+      await saveStudy(page, note)
+      const workspace = await page.evaluate(() => localStorage.getItem('paldawn:workspace:v1'))
       await (await offerUpdate(page, server)).click()
 
       for (const tab of pages) {
@@ -129,8 +187,9 @@ for (const failure of ['keys', 'delete']) {
         names: await caches.keys(),
         marker: Boolean(await (await caches.open(`paldawn-foundation-${id}`)).match(new URL('.paldawn-update-request', location.href))),
       }), server.candidateBuildId)
-      expect(cachesAfter.names).toHaveLength(2)
-      expect(cachesAfter.marker).toBe(true)
+      expect(cachesAfter.names).toHaveLength(failure === 'marker-delete' ? 1 : 2)
+      expect(cachesAfter.marker).toBe(failure !== 'missing')
+      await verifyReopen(context, server, pages, note, workspace)
       expect(errors).toEqual([])
       expect(external).toEqual([])
     } finally {
@@ -166,6 +225,9 @@ test('healthy real-worker update reloads both tabs exactly once and retains stud
       expect(receipt.request).toBeTruthy()
       expect(JSON.stringify(receipt.committed)).toContain('Fictional saved note survives a healthy update')
       expect(receipt.bytes).toEqual(receipt.committed)
+      await replay(tab, receipt.request, ['COMMITTED', 'ACTIVATED'])
+      expect(await tab.locator('#root').evaluate(element => element.inert)).toBe(false)
+      await expect(tab.getByRole('alertdialog', { name: recoveryTitle })).toHaveCount(0)
       await tab.getByRole('button', { name: 'My study', exact: true }).click()
       await expect(tab.getByLabel('Private note for Approach')).toHaveValue('Fictional saved note survives a healthy update')
       await expect(tab.getByRole('button', { name: 'Personal checkpoint complete', exact: true })).toHaveAttribute('aria-pressed', 'true')
@@ -219,4 +281,131 @@ test('unsaved sibling note vetoes a real-worker update without reload or draft l
     expect(errors).toEqual([])
     expect(external).toEqual([])
   } finally { await Promise.all(pages.map(tab => tab.close())); await server.close() }
+})
+
+async function replay(tab, requestId, outcomes) {
+  await tab.evaluate(({ requestId, outcomes }) => {
+    for (const outcome of outcomes) {
+      navigator.serviceWorker.dispatchEvent(new MessageEvent('message', {
+        data: { type: 'PALDAWN_UPDATE_' + outcome, requestId },
+        source: navigator.serviceWorker.controller,
+      }))
+    }
+  }, { requestId, outcomes })
+}
+
+for (const change of ['joining', 'leaving']) {
+  test(`changed tabs (${change}) require recovery without a reload`, async ({ page, context }) => {
+    const server = await serveBuild(change)
+    const { errors, external } = await observeUpdates(context, server.url)
+    const pages = [page, await context.newPage()]
+    try {
+      if (change === 'leaving') pages.push(await context.newPage())
+      await Promise.all(pages.map(tab => tab.goto(server.url)))
+      await Promise.all(pages.map(waitForController))
+      const note = 'Fictional saved note predating the new tab'
+      await saveStudy(page, note)
+      const workspace = await page.evaluate(() => localStorage.getItem('paldawn:workspace:v1'))
+      await (await offerUpdate(page, server)).click()
+      await server.cleanupStarted
+      if (change === 'joining') {
+        const joining = await context.newPage()
+        pages.push(joining)
+        await joining.goto(server.url)
+        await joining.getByRole('button', { name: 'My study', exact: true }).waitFor()
+      } else {
+        await pages.pop().close()
+      }
+      server.finishCleanup()
+      for (const tab of pages) {
+        const recovery = tab.getByRole('alertdialog', { name: recoveryTitle })
+        await expect(recovery).toBeFocused()
+        expect(await tab.evaluate(() => window.cleanupBlocked.reason)).toBe('changed')
+        expect(await tab.evaluate(() => sessionStorage.getItem('cleanup-loads'))).toBe('1')
+      }
+      await verifyReopen(context, server, pages, note, workspace)
+      expect(errors).toEqual([])
+      expect(external).toEqual([])
+    } finally {
+      server.finishCleanup()
+      await Promise.all(pages.map(tab => tab.close()))
+      await server.close()
+    }
+  })
+}
+
+test('a lost activation reaches recovery despite duplicate commits and ignores late success', async ({ page, context }) => {
+  const server = await serveBuild()
+  const { errors, external } = await observeUpdates(context, server.url)
+  await context.addInitScript(expectedOrigin => {
+    if (location.origin !== expectedOrigin) return
+    const send = ServiceWorker.prototype.postMessage
+    ServiceWorker.prototype.postMessage = function (message, ...args) {
+      if (message?.type === 'PALDAWN_CANCEL_UPDATE') window.cancelSent = true
+      return send.call(this, message, ...args)
+    }
+    navigator.serviceWorker.addEventListener('message', event => {
+      if (event.data?.type === 'PALDAWN_UPDATE_ACTIVATED' && event.isTrusted) {
+        window.droppedActivation = event.data.requestId
+        event.stopImmediatePropagation()
+      }
+    }, true)
+  }, new URL(server.url).origin)
+  const pages = [page, await context.newPage()]
+  try {
+    await Promise.all(pages.map(tab => tab.goto(server.url)))
+    await Promise.all(pages.map(waitForController))
+    const note = 'Fictional saved note before lost activation'
+    await saveStudy(page, note)
+    const workspace = await page.evaluate(() => localStorage.getItem('paldawn:workspace:v1'))
+    await (await offerUpdate(page, server)).click()
+    await Promise.all(pages.map(tab => tab.waitForFunction(() => window.droppedActivation)))
+    const id = await page.evaluate(() => window.droppedActivation)
+    await page.waitForTimeout(16_000)
+    for (const tab of pages) {
+      await expect(tab.getByRole('alertdialog', { name: recoveryTitle })).toHaveCount(0)
+      await replay(tab, 'foreign', ['COMMITTED', 'ACTIVATED'])
+      await replay(tab, id, ['COMMITTED'])
+    }
+    for (const tab of pages) {
+      const recovery = tab.getByRole('alertdialog', { name: recoveryTitle })
+      await expect(recovery).toBeFocused({ timeout: 9_000 })
+      await replay(tab, id, ['COMMITTED', 'ACTIVATED'])
+      await expect(recovery).toBeFocused()
+      expect(await tab.evaluate(() => document.getElementById('root').inert && !window.cancelSent)).toBe(true)
+      expect(await tab.evaluate(() => sessionStorage.getItem('cleanup-loads'))).toBe('1')
+    }
+    await verifyReopen(context, server, pages, note, workspace)
+    expect(errors).toEqual([])
+    expect(external).toEqual([])
+  } finally {
+    await Promise.all(pages.map(tab => tab.close()))
+    await server.close()
+  }
+})
+
+test('a timed-out preparation cannot reload over later edits', async ({ page, context }) => {
+  const server = await serveBuild()
+  const { errors, external } = await observeUpdates(context, server.url)
+  try {
+    await page.goto(server.url)
+    await waitForController(page)
+    await page.getByRole('button', { name: 'My study', exact: true }).waitFor()
+    const id = 'no-worker-result'
+    await page.evaluate(requestId => {
+      navigator.serviceWorker.dispatchEvent(new MessageEvent('message', {
+        data: { type: 'PALDAWN_PREPARE_UPDATE', requestId },
+        source: navigator.serviceWorker.controller,
+      }))
+    }, id)
+    await expect(page.locator('#root')).toHaveJSProperty('inert', true)
+    await expect(page.locator('#root')).toHaveJSProperty('inert', false, { timeout: 10_000 })
+    await saveStudy(page, 'Fictional edits after timeout')
+    await replay(page, id, ['COMMITTED', 'ACTIVATED'])
+    await page.getByRole('button', { name: 'My study', exact: true }).click()
+    await expect(page.getByLabel('Private note for Approach')).toHaveValue('Fictional edits after timeout')
+    expect(await page.evaluate(() => sessionStorage.getItem('cleanup-loads'))).toBe('1')
+    expect(errors).toEqual([])
+    expect(external).toEqual([])
+  } finally { await server.close() }
 })

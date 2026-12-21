@@ -13,11 +13,14 @@ const UPDATE_BLOCKED_MESSAGE = 'PALDAWN_UPDATE_BLOCKED'
 const UPDATE_RELOAD_SESSION_KEY = 'paldawn:pwa-update-reload:v1'
 const COMMITTED_RECOVERY_NOTICE_ID = 'pwa-committed-recovery'
 const ACTIVATION_WATCHDOG_MS = 6_000
+const COMMITTED_WATCHDOG_MS = 20_000
 
 const updatePreparations = new Set<() => boolean | Promise<boolean>>()
 const abandonedUpdateRequests = new Set<string>()
 let activeUpdateRequestId: string | null = null
 let committedUpdateRequestId: string | null = null
+let preparedRequestId: string | null = null
+let recoveryShown = false
 let activationWatchdog: number | null = null
 
 interface BeforeInstallPromptEvent extends Event {
@@ -71,6 +74,8 @@ const blockUpdateHandoffKeyboardInput = (event: KeyboardEvent): void => {
 }
 
 const showCommittedUpdateRecovery = (requestId: string): void => {
+  if (recoveryShown || refreshing) return
+  recoveryShown = true
   clearActivationWatchdog()
   activeUpdateRequestId = requestId
   committedUpdateRequestId = requestId
@@ -109,6 +114,7 @@ const clearActivationWatchdog = (): void => {
 const dispatchUpdateBlocked = (requestId: string, reason: PwaUpdateBlockReason): void => {
   clearActivationWatchdog()
   activeUpdateRequestId = null
+  preparedRequestId = null
   committedUpdateRequestId = null
   setUpdateHandoff(false)
   window.dispatchEvent(new CustomEvent<PwaUpdateBlockedDetail>('paldawn:update-blocked', {
@@ -150,7 +156,9 @@ const prepareUpdate = async (worker: ServiceWorker, requestId: string): Promise<
       ready = false
     }
   }
+  if (activeUpdateRequestId !== requestId || committedUpdateRequestId) return
   try {
+    if (ready) preparedRequestId = requestId
     worker.postMessage({ type: UPDATE_PREPARED_MESSAGE, requestId, ready })
     if (activeUpdateRequestId === requestId) watchForActivation(worker, requestId)
   } catch {
@@ -166,10 +174,17 @@ const updateRequestId = (): string => {
   }
 }
 
-const consumeUpdateReload = (requestId: string): boolean => {
-  if (refreshing) return false
+const alreadyReloaded = (requestId: string): boolean => {
   try {
-    if (window.sessionStorage.getItem(UPDATE_RELOAD_SESSION_KEY) === requestId) return false
+    return window.sessionStorage.getItem(UPDATE_RELOAD_SESSION_KEY) === requestId
+  } catch {
+    return false
+  }
+}
+
+const consumeUpdateReload = (requestId: string): boolean => {
+  if (refreshing || alreadyReloaded(requestId)) return false
+  try {
     window.sessionStorage.setItem(UPDATE_RELOAD_SESSION_KEY, requestId)
   } catch {
     // The activation broadcast is one-shot; in-memory protection still prevents duplicates.
@@ -198,9 +213,9 @@ export function registerPwa(): void {
     const requestId = data.requestId
     if (!validRequestId(requestId)) return
     if (!isScopedServiceWorker(event.source)) return
+    if (refreshing || recoveryShown || abandonedUpdateRequests.has(requestId) || alreadyReloaded(requestId)) return
 
     if (data.type === UPDATE_PREPARE_MESSAGE) {
-      if (abandonedUpdateRequests.has(requestId)) return
       if (committedUpdateRequestId) {
         event.source.postMessage({
           type: UPDATE_PREPARED_MESSAGE,
@@ -217,11 +232,16 @@ export function registerPwa(): void {
       return
     }
     if (data.type === UPDATE_COMMITTED_MESSAGE) {
-      abandonedUpdateRequests.delete(requestId)
+      if (committedUpdateRequestId) return
+      if (activeUpdateRequestId && activeUpdateRequestId !== requestId) return
       clearActivationWatchdog()
       committedUpdateRequestId = requestId
       activeUpdateRequestId = requestId
       setUpdateHandoff(true)
+      // Commit is irreversible. A silent worker must never unlock or strand this tab.
+      activationWatchdog = window.setTimeout(() => {
+        if (committedUpdateRequestId === requestId) showCommittedUpdateRecovery(requestId)
+      }, COMMITTED_WATCHDOG_MS)
       window.dispatchEvent(new CustomEvent('paldawn:update-preparing', { detail: { requestId } }))
       return
     }
@@ -232,25 +252,17 @@ export function registerPwa(): void {
         showCommittedUpdateRecovery(requestId)
         return
       }
-      if (activeUpdateRequestId && activeUpdateRequestId !== requestId) return
-      if (activeUpdateRequestId !== requestId && !abandonedUpdateRequests.has(requestId)) return
-      abandonedUpdateRequests.delete(requestId)
+      if (activeUpdateRequestId !== requestId) return
       dispatchUpdateBlocked(requestId, reason)
       return
     }
     if (data.type === UPDATE_ACTIVATED_MESSAGE) {
       if (event.source !== navigator.serviceWorker.controller) return
-      if (
-        committedUpdateRequestId !== requestId &&
-        activeUpdateRequestId !== requestId &&
-        !abandonedUpdateRequests.has(requestId)
-      ) return
-      abandonedUpdateRequests.delete(requestId)
-      clearActivationWatchdog()
-      committedUpdateRequestId = requestId
-      activeUpdateRequestId = requestId
-      setUpdateHandoff(true)
+      // A newly opened or timed-out tab may have edits the worker never prepared.
+      if (activeUpdateRequestId !== requestId || preparedRequestId !== requestId) return
       if (!consumeUpdateReload(requestId)) return
+      clearActivationWatchdog()
+      setUpdateHandoff(true)
       window.location.reload()
     }
   })
@@ -298,6 +310,7 @@ export async function requestPwaInstall(): Promise<'accepted' | 'dismissed' | 'i
 }
 
 export function activatePwaUpdate(): void {
+  if (committedUpdateRequestId || refreshing) return
   const waiting = registration?.waiting
   const requestId = updateRequestId()
   const worker = waiting ?? navigator.serviceWorker.controller

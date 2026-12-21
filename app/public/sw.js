@@ -15,6 +15,7 @@ const PREPARE_TIMEOUT_MS = 4_000
 let pendingPreparation = null
 let activeUpdateAttemptId = null
 let committedRequestId = null
+let committedClients = []
 const cancelledRequests = new Set()
 const SHELL = [
   './',
@@ -45,77 +46,74 @@ self.addEventListener('install', (event) => {
 })
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil((async () => {
+  event.waitUntil(activateWorker())
+})
+
+async function activateWorker() {
+  // The in-memory participants can receive a failure even if the marker vanished.
+  // Only the durable marker, checked against that snapshot, can authorize a reload.
+  let participants = committedClients
+  let requestId = committedRequestId
+  try {
     const cache = await caches.open(CACHE_NAME)
-    const updateRequestResponse = await cache.match(UPDATE_REQUEST_URL)
+    const response = await cache.match(UPDATE_REQUEST_URL)
     let updateRequest = null
-    if (updateRequestResponse) {
+    if (response) {
       try {
-        const candidate = await updateRequestResponse.json()
-        if (validRequestId(candidate.requestId) && validClientIds(candidate.clientIds)) updateRequest = candidate
+        const candidate = await response.json()
+        if (validRequestId(candidate?.requestId) && validClientIds(candidate.clientIds)) updateRequest = candidate
       } catch {
-        // An invalid marker must not turn a first install into a reload loop.
+        // A malformed marker by itself is not evidence of an update.
       }
     }
 
-    if (updateRequest) {
-      committedRequestId = updateRequest.requestId
-      const beforeClaim = await scopedWindows()
-      notifyCommitted(updateRequest.requestId, beforeClaim)
-      if (!sameClientIds(beforeClaim, updateRequest.clientIds)) {
-        await self.clients.claim()
-        notifyCommitted(updateRequest.requestId, beforeClaim)
-        await notifyBlocked(updateRequest.requestId, 'changed', beforeClaim)
-        committedRequestId = null
-        await cache.delete(UPDATE_REQUEST_URL)
-        return
-      }
-
+    if (!requestId && !updateRequest) {
+      await deleteStalePalDawnCaches()
       await self.clients.claim()
-      const beforeCleanup = await scopedWindows()
-      if (!sameClientIds(beforeCleanup, updateRequest.clientIds)) {
-        const blockedClients = mergeClients(beforeClaim, beforeCleanup)
-        notifyCommitted(updateRequest.requestId, blockedClients)
-        await notifyBlocked(updateRequest.requestId, 'changed', blockedClients)
-        committedRequestId = null
-        await cache.delete(UPDATE_REQUEST_URL)
-        return
-      }
-
-      notifyCommitted(updateRequest.requestId, beforeCleanup)
-      // PALDAWN_ACTIVATION_CACHE_COMMIT: browser acceptance delays this boundary.
-      const beforeCacheCleanup = await scopedWindows()
-      if (!sameClientIds(beforeCacheCleanup, updateRequest.clientIds)) {
-        const blockedClients = mergeClients(beforeClaim, beforeCleanup, beforeCacheCleanup)
-        notifyCommitted(updateRequest.requestId, blockedClients)
-        await notifyBlocked(updateRequest.requestId, 'changed', blockedClients)
-        committedRequestId = null
-        await cache.delete(UPDATE_REQUEST_URL)
-        return
-      }
-      notifyCommitted(updateRequest.requestId, beforeCacheCleanup)
-      try {
-        await deleteStalePalDawnCaches()
-      } catch {
-        // Commit cannot be undone; preserve the lock and explain how to reopen safely.
-        await notifyBlocked(updateRequest.requestId, 'failed', beforeCacheCleanup)
-        return
-      }
-      for (const client of beforeCacheCleanup) {
-        client.postMessage({ type: UPDATE_ACTIVATED_MESSAGE, requestId: updateRequest.requestId })
-      }
-      committedRequestId = null
-      await cache.delete(UPDATE_REQUEST_URL)
+      if (response) await cache.delete(UPDATE_REQUEST_URL)
       return
     }
 
-    await deleteStalePalDawnCaches()
-    await self.clients.claim()
-    if (updateRequestResponse) {
-      await cache.delete(UPDATE_REQUEST_URL)
+    requestId ??= updateRequest.requestId
+    committedRequestId = requestId
+    if (!updateRequest || updateRequest.requestId !== requestId) {
+      await blockCommitted(requestId, 'failed', participants)
+      return
     }
-  })())
-})
+
+    const beforeClaim = await scopedWindows()
+    participants = mergeClients(participants, beforeClaim)
+    notifyCommitted(requestId, participants)
+    await self.clients.claim()
+    const beforeCleanup = await scopedWindows()
+    participants = mergeClients(participants, beforeCleanup)
+    if ((committedClients.length && !sameClientIds(committedClients, updateRequest.clientIds)) ||
+        !sameClientIds(beforeClaim, updateRequest.clientIds) ||
+        !sameClientIds(beforeCleanup, updateRequest.clientIds)) {
+      await blockCommitted(requestId, 'changed', participants)
+      await cache.delete(UPDATE_REQUEST_URL).catch(() => {})
+      return
+    }
+
+    // PALDAWN_ACTIVATION_CACHE_COMMIT: browser acceptance delays this boundary.
+    const beforeCacheCleanup = await scopedWindows()
+    participants = mergeClients(participants, beforeCacheCleanup)
+    if (!sameClientIds(beforeCacheCleanup, updateRequest.clientIds)) {
+      await blockCommitted(requestId, 'changed', participants)
+      await cache.delete(UPDATE_REQUEST_URL).catch(() => {})
+      return
+    }
+    await finishCommitted(requestId, participants, cache, true)
+  } catch (error) {
+    if (!requestId) throw error
+    // A restarted worker may have a marker but no client references yet.
+    if (!participants.length) participants = await scopedWindows().catch(() => [])
+    await blockCommitted(requestId, 'failed', participants)
+  } finally {
+    committedRequestId = null
+    committedClients = []
+  }
+}
 
 const validRequestId = (value) =>
   typeof value === 'string' && value.length > 0 && value.length <= 128
@@ -169,17 +167,43 @@ const deleteStalePalDawnCaches = async () => {
   await Promise.all(stalePalDawnCaches.map((name) => caches.delete(name)))
 }
 
-const notifyCommitted = (requestId, clients) => {
+const broadcast = (clients, message) => {
   for (const client of clients) {
-    client.postMessage({ type: UPDATE_COMMITTED_MESSAGE, requestId })
+    try {
+      client.postMessage(message)
+    } catch {
+      // A client may have closed. The other prepared tabs still need their outcome.
+    }
   }
 }
 
+const notifyCommitted = (requestId, clients) => {
+  broadcast(clients, { type: UPDATE_COMMITTED_MESSAGE, requestId })
+}
+
 const notifyBlocked = async (requestId, reason, clients = null) => {
-  const windows = clients ?? await scopedWindows()
-  for (const client of windows) {
-    client.postMessage({ type: UPDATE_BLOCKED_MESSAGE, requestId, reason })
+  broadcast(clients ?? await scopedWindows(), { type: UPDATE_BLOCKED_MESSAGE, requestId, reason })
+}
+
+const blockCommitted = async (requestId, reason, clients) => {
+  notifyCommitted(requestId, clients)
+  await notifyBlocked(requestId, reason, clients)
+}
+
+// No asynchronous work between the final membership check and the reload signal.
+const finishCommitted = async (requestId, prepared, cache, markerRequired) => {
+  await deleteStalePalDawnCaches()
+  const removed = await cache.delete(UPDATE_REQUEST_URL)
+  if (markerRequired && !removed) {
+    await blockCommitted(requestId, 'failed', prepared)
+    return
   }
+  const current = await scopedWindows()
+  if (!sameClientIds(current, prepared.map(client => client.id))) {
+    await blockCommitted(requestId, 'changed', mergeClients(prepared, current))
+    return
+  }
+  broadcast(current, { type: UPDATE_ACTIVATED_MESSAGE, requestId })
 }
 
 const prepareClients = async (requestId) => {
@@ -270,12 +294,9 @@ const handleUpdateRequest = async (event) => {
   const requestId = event.data?.requestId
   if (!validRequestId(requestId) || !scopedClient(event.source)) return
 
-  if (committedRequestId) {
-    notifyCommitted(committedRequestId, [event.source])
-    return
-  }
-  if (activeUpdateAttemptId && activeUpdateAttemptId !== requestId) {
-    await notifyBlocked(requestId, 'busy', [event.source])
+  if (committedRequestId || activeUpdateAttemptId) {
+    if (requestId === committedRequestId) notifyCommitted(requestId, [event.source])
+    else if (requestId !== activeUpdateAttemptId) await notifyBlocked(requestId, 'busy', [event.source])
     return
   }
   activeUpdateAttemptId = requestId
@@ -313,13 +334,15 @@ const handleUpdateRequest = async (event) => {
       return
     }
     committedRequestId = requestId
+    committedClients = beforeActivation
     const activation = self.skipWaiting()
     notifyCommitted(requestId, beforeActivation)
     await activation
   } catch {
     committedRequestId = null
-    if (cache) await cache.delete(UPDATE_REQUEST_URL)
+    committedClients = []
     await notifyBlocked(requestId, 'failed', prepared?.windows ?? [event.source])
+    if (cache) await cache.delete(UPDATE_REQUEST_URL).catch(() => {})
   } finally {
     activeUpdateAttemptId = null
     cancelledRequests.delete(requestId)
@@ -330,14 +353,20 @@ const handleReloadRequest = async (event) => {
   const requestId = event.data?.requestId
   if (!validRequestId(requestId) || !scopedClient(event.source)) return
 
-  const prepared = await prepareClients(requestId)
-  if (!prepared.ready) {
-    cancelledRequests.delete(requestId)
-    await notifyBlocked(requestId, prepared.reason, prepared.windows)
+  if (committedRequestId || activeUpdateAttemptId) {
+    if (requestId !== committedRequestId && requestId !== activeUpdateAttemptId) {
+      await notifyBlocked(requestId, 'busy', [event.source])
+    }
     return
   }
-
+  activeUpdateAttemptId = requestId
+  let prepared
   try {
+    prepared = await prepareClients(requestId)
+    if (!prepared.ready) {
+      await notifyBlocked(requestId, prepared.reason, prepared.windows)
+      return
+    }
     const beforeReload = await scopedWindows()
     const reloadFailure = preparedClientFailure(requestId, prepared, beforeReload)
     if (reloadFailure) {
@@ -346,17 +375,12 @@ const handleReloadRequest = async (event) => {
     }
     committedRequestId = requestId
     notifyCommitted(requestId, beforeReload)
-    for (const client of beforeReload) {
-      client.postMessage({ type: UPDATE_ACTIVATED_MESSAGE, requestId })
-    }
-    committedRequestId = null
-    const cache = await caches.open(CACHE_NAME)
-    await cache.delete(UPDATE_REQUEST_URL)
-    await deleteStalePalDawnCaches()
+    await finishCommitted(requestId, beforeReload, await caches.open(CACHE_NAME), false)
   } catch {
-    committedRequestId = null
-    await notifyBlocked(requestId, 'failed', prepared.windows)
+    await notifyBlocked(requestId, 'failed', prepared?.windows ?? [event.source])
   } finally {
+    committedRequestId = null
+    activeUpdateAttemptId = null
     cancelledRequests.delete(requestId)
   }
 }
