@@ -173,8 +173,11 @@ test('a committed reset replaces dirty bookmarks instead of reviving their old g
   const token = await page.evaluate(() => window.bookmarkPageToken)
   await sibling.getByRole('button', { name: 'Settings', exact: true }).click()
   await sibling.getByRole('button', { name: 'Reset local data', exact: true }).click()
-  await sibling.getByRole('button', { name: 'Confirm reset', exact: true }).click()
-  await expect.poll(() => page.evaluate(() => window.bookmarkPageToken)).not.toBe(token)
+  await Promise.all([
+    page.waitForEvent('load'),
+    sibling.getByRole('button', { name: 'Confirm reset', exact: true }).click(),
+  ])
+  expect(await page.evaluate(() => window.bookmarkPageToken)).not.toBe(token)
   expect(await durable(page)).toBeNull()
   await expect(notice(page)).toHaveCount(0)
   await page.getByRole('button', { name: 'Enter step mode', exact: true }).click()

@@ -86,9 +86,31 @@ for (const kind of ['maximum', 'near-old-limit']) {
     await page.locator('#local-data-import').setInputFiles({ name: 'complete.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(input)) })
     await expect(page.getByRole('heading', { name: 'Replacement preview' })).toBeVisible()
     await expect(page.locator('.import-preview')).toContainText('150 Atlas notes')
-    await page.getByRole('button', { name: 'Confirm replace local data' }).click()
-    await page.waitForLoadState('load')
-    await expect.poll(() => page.evaluate((key) => JSON.parse(localStorage.getItem(key)).records, atlasKey)).toEqual(input.atlasStudy.records)
+    const confirm = page.getByRole('button', { name: 'Confirm replace local data' })
+    const replaceAndVerify = async () => {
+      const previous = await page.evaluate(() => {
+        window.confirmingImport = true
+        return localStorage.getItem('paldawn:reset:v1')
+      })
+      await Promise.all([page.waitForEvent('load'), confirm.click()])
+      // The reimport has identical records, so only a new commit proves it took effect.
+      const result = await page.evaluate(key => {
+        const receipt = JSON.parse(localStorage.getItem('paldawn:reset-pending:v1'))
+        return {
+          sameDocument: window.confirmingImport === true,
+          token: localStorage.getItem('paldawn:reset:v1'),
+          receipt: { kind: receipt.kind, token: receipt.token },
+          atlas: JSON.parse(localStorage.getItem(key)),
+        }
+      }, atlasKey)
+      expect(result.sameDocument).toBe(false)
+      expect(result.token).toBeTruthy()
+      expect(result.token).not.toBe(previous)
+      expect(result.receipt).toEqual({ kind: 'import', token: result.token })
+      expect(result.atlas.resetToken).toBe(result.token)
+      expect(result.atlas.records).toEqual(input.atlasStudy.records)
+    }
+    await replaceAndVerify()
     await page.reload()
     await page.getByRole('button', { name: 'Settings', exact: true }).click()
     // Capture the actual Blob passed to the download boundary. Native download
@@ -103,9 +125,23 @@ for (const kind of ['maximum', 'near-old-limit']) {
     expect(JSON.parse(exported).atlasStudy.records).toEqual(input.atlasStudy.records)
     await page.locator('#local-data-import').setInputFiles({ name: 'round-trip.json', mimeType: 'application/json', buffer: Buffer.from(exported) })
     await expect(page.getByRole('heading', { name: 'Replacement preview' })).toBeVisible()
-    await page.getByRole('button', { name: 'Confirm replace local data' }).click()
-    await page.waitForLoadState('load')
-    await expect.poll(() => page.evaluate((key) => JSON.parse(localStorage.getItem(key)).records, atlasKey)).toEqual(input.atlasStudy.records)
+    const before = await page.evaluate(() => {
+      const setItem = Storage.prototype.setItem
+      Storage.prototype.setItem = function (key, value) {
+        if (key === 'paldawn:reset:v1') {
+          Storage.prototype.setItem = setItem
+          window.commitFailed = true
+          throw new DOMException('Injected commit failure', 'QuotaExceededError')
+        }
+        return setItem.call(this, key, value)
+      }
+      return { ...localStorage }
+    })
+    await confirm.click()
+    await expect(page.getByText(/could not verify the local-data replacement/)).toBeVisible()
+    expect(await page.evaluate(() => window.commitFailed)).toBe(true)
+    expect(await page.evaluate(() => ({ ...localStorage }))).toEqual(before)
+    await replaceAndVerify()
   })
 }
 
