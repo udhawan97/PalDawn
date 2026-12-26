@@ -423,7 +423,7 @@ or people as part of the handoff without explicit authorization.
 | P1 | Integrated; native/performance holds remain | Preserve synthetic-only scope and council receipt |
 | P2 | Integrated through PR #2; engineering accepted | Read PR #2's current main CI/Pages receipt before resuming |
 | P3 | Engineering implemented in v0.6.2 source candidate; asset/clinical adoption blocked | Verify exact-head release gates; preserve pending review and missing geometry/views in the object dossier |
-| [Update recovery](2026-10-21-sol-execution-record.md#update-recovery-on-pr-3) | Draft [#3](https://github.com/udhawan97/PalDawn/pull/3) at app tree `45368ed155cd2451dc19893f7e5103e1e69b5fbc` | Trace the Linux WebKit failures before integration. Keep the independent review gate. |
+| [Update recovery](2026-10-21-sol-execution-record.md#update-recovery-on-pr-3) | Draft [#3](https://github.com/udhawan97/PalDawn/pull/3) at app tree `e7488481ce8aa8dd5bcd1766a7a7bdd4db071639` | Verify Linux WebKit replacement and return timings on this tree. Keep the independent review gate. |
 | P4 | Waiting on P2/P3 | Compose candidate only after prerequisites |
 | P5 | Waiting on P4; human/device gates open | Measure and verify before publication |
 

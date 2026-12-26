@@ -1110,8 +1110,8 @@
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1793300870.5527413,
-    "ast_hash": "286ac541580010a0c948b9e56d4b93b3",
+    "mtime": 1798267589.8041794,
+    "ast_hash": "4f2436f8d1ce0efbf7dfc29caaca044d",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {
@@ -1200,8 +1200,8 @@
     "semantic_hash": ""
   },
   "app/tests/review-recovery-modal.spec.mjs": {
-    "mtime": 1793300870.557612,
-    "ast_hash": "4ad95e9d6c49fc47a9bf6a948120da25",
+    "mtime": 1798267540.433914,
+    "ast_hash": "a9b2ed0b4ae72963973b632bf52b5c81",
     "semantic_hash": ""
   },
   "app/scripts/license-policy.mjs": {
@@ -1300,13 +1300,13 @@
     "semantic_hash": ""
   },
   "docs/plans/2026-10-19-scheduled-phases.md": {
-    "mtime": 1797871144.4700234,
-    "ast_hash": "f3e14e8d394832cbbae26533cb47cb32",
+    "mtime": 1798267863.9883654,
+    "ast_hash": "1007a85e686518e03d69dc272c5ecb3a",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-execution-record.md": {
-    "mtime": 1797871144.4711723,
-    "ast_hash": "a222971a59b09f6eaa91a5d7beaf34ef",
+    "mtime": 1798267863.7608588,
+    "ast_hash": "8c0c11cad467159d3bc5af1cc707692f",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-next-phases-review.md": {
@@ -1395,8 +1395,8 @@
     "semantic_hash": "7615b1499dd1196181a5e0ab48f5e12c"
   },
   "app/tests/review-bookmark-conflict.spec.mjs": {
-    "mtime": 1793302973.9523017,
-    "ast_hash": "7f4c3465fcb9891bfcf00bf4f3277ac3",
+    "mtime": 1798267540.434261,
+    "ast_hash": "32a173927b7ca6e6c0e314f9416c5d21",
     "semantic_hash": ""
   },
   "app/tests/review-modal-shortcuts.spec.mjs": {

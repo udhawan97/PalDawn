@@ -7491,8 +7491,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageat",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 16,
+      "community_name": "journey.ts",
       "norm_label": "stageat()"
     },
     {
@@ -11124,6 +11124,17 @@
       "community": 106,
       "community_name": "review-recovery-modal.spec.mjs",
       "norm_label": "review-recovery-modal.spec.mjs"
+    },
+    {
+      "label": ".setItem()",
+      "file_type": "code",
+      "source_file": "app/tests/review-recovery-modal.spec.mjs",
+      "source_location": "L130",
+      "_origin": "ast",
+      "id": "app_tests_review_recovery_modal_spec_storage_setitem",
+      "community": 152,
+      "community_name": ".setItem",
+      "norm_label": ".setitem()"
     },
     {
       "label": "review-session-recovery.spec.mjs",
@@ -16773,7 +16784,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p1 mesh and analytic gpu parity evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_gpu_parity"
     },
@@ -16787,7 +16798,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p2 camera and readiness evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p2_camera_and_readiness"
     },
@@ -16801,7 +16812,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0\u2013p2 source integration receipt",
       "id": "docs_plans_2026_10_21_sol_execution_record_source_integration_receipt"
     },
@@ -16885,7 +16896,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0 baseline environment and acceptance evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p0_baseline_evidence"
     },
@@ -16899,7 +16910,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p1.1 dense-index and branch-boundary validation",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_branch_validation"
     },
@@ -16927,7 +16938,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "frozen-candidate p0/p1/p2 implementation council receipts",
       "id": "docs_plans_2026_10_21_sol_execution_record_council_receipts"
     },
@@ -17096,8 +17107,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "canvas-aware padded camera fitting",
       "id": "docs_junction_scene_workbench_camera_fitting"
     },
@@ -17154,7 +17165,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "exact-main ci and pages publication gate",
       "id": "docs_releases_v0_6_2_publication_gate"
     },
@@ -17182,7 +17193,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p1 open-junction and seeded-flow acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p1_junction_acceptance"
     },
@@ -17196,7 +17207,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p2 deterministic frame, lifecycle and framing acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p2_scene_acceptance"
     },
@@ -17673,8 +17684,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "shared branch graph for lumen, camera and full-extent flow",
       "id": "docs_graphics_rebuild_branch_spatial_truth"
     },
@@ -17883,8 +17894,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "camerafit.ts projected bounds and actual canvas aspect",
       "id": "docs_junction_scene_workbench_camerafit"
     },
@@ -17912,7 +17923,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0 reproducible synthetic baseline and resumable run record",
       "id": "docs_plans_2026_10_19_scheduled_phases_p0_baseline_and_record"
     },
@@ -17982,7 +17993,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "exact served candidate, pinned browsers and separate test surfaces",
       "id": "docs_plans_2026_10_19_scheduled_phases_verification_identity"
     },
@@ -17996,7 +18007,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "two-round evidence/coverage/risk/outcome council gate",
       "id": "docs_plans_2026_10_19_scheduled_phases_council_gate"
     },
@@ -18010,7 +18021,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "existing weekly capo cadence and one-packet run budget",
       "id": "docs_plans_2026_10_19_scheduled_phases_capo_scheduling"
     },
@@ -18024,7 +18035,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "serialized packet ownership and durable handoff",
       "id": "docs_plans_2026_10_19_scheduled_phases_packet_ownership"
     },
@@ -18079,8 +18090,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 121,
-      "community_name": "Active scene plus declared transition-neighbor loader",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "fixture=deferred synthetic readiness test",
       "id": "docs_junction_scene_workbench_deferred_readiness_fixture"
     },
@@ -18291,8 +18302,8 @@
       "author": null,
       "contributor": null,
       "rationale": "The 524288-byte ceiling covers retained raw manifests, resident CPU/GPU geometry and outstanding stream/decode reservations; it is conservative tracked payload accounting, not measured browser RAM, allocator, canvas or driver/VRAM.",
-      "community": 23,
-      "community_name": "Proposed v0.6.2 source release",
+      "community": 151,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "524288-byte tracked aggregate payload budget",
       "id": "docs_scene_pack_workbench_tracked_payload_budget"
     },
@@ -18305,8 +18316,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 23,
-      "community_name": "Proposed v0.6.2 source release",
+      "community": 151,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "retained bytes and cpu/gpu stream/decode reservations",
       "id": "docs_scene_pack_workbench_outstanding_work_accounting"
     },
@@ -18361,8 +18372,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 151,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "retained scene and explicit retry after corrupt/missing/timed-out work",
       "id": "docs_scene_pack_workbench_retained_scene_recovery"
     },
@@ -18389,8 +18400,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 151,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "webgl-loss destruction, settled accounting and fresh-canvas retry",
       "id": "docs_scene_pack_workbench_webgl_loss_cleanup"
     },
@@ -18417,8 +18428,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 151,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "two-engine pixel, keyboard, viewport and recovery checks",
       "id": "docs_scene_pack_workbench_browser_verification"
     },
@@ -18473,8 +18484,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 151,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "webkit timeout-reason and loss-during-loading accounting regressions",
       "id": "docs_plans_2026_10_22_p3_execution_recovery_regressions"
     },
@@ -18488,7 +18499,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "hosted ci, pages, tag and release establish publication separately",
       "id": "docs_plans_2026_10_22_p3_execution_publication_identity"
     },
@@ -49694,5 +49705,5 @@
       "source_file": "docs/plans/2026-10-19-scheduled-phases.md"
     }
   ],
-  "built_at_commit": "49df94b986be2aae0bced515c33c0a2eb3806855"
+  "built_at_commit": "64e5257cc7947240433b1518940e34505242336c"
 }

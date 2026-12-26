@@ -418,3 +418,36 @@ The lock and license inventory include Vite 8.2.6 and the prior cross-spawn fix.
 Next, capture timings and traces on the same Linux WebKit image for the
 reset, replacement and anatomy return cases that still fail on the current
 head. Keep the timeouts, storage assertions and return-path checks intact.
+
+### Backup replacement and reset checks · December 26, 2026
+
+CAPO wiOjFW resumed the released claim on draft [#3](https://github.com/udhawan97/PalDawn/pull/3)
+at `64e5257cc7947240433b1518940e34505242336c`, against main
+`e608d836366e63bcc0e430d352449f6325a027ab`. Two planning rounds covered
+evidence, coverage, risk and outcome. The review clarified that an import
+keeps its transaction receipt after success. A matching token marks it committed.
+
+- [The previous app run](https://github.com/udhawan97/PalDawn/actions/runs/50848972238/job/156940638174)
+  lost the page context during the second import. A separate local control
+  failed the final storage write for both backup sizes. Chromium and WebKit
+  still passed the old records comparison in all four cases after exact rollback.
+- [Test revision](https://github.com/udhawan97/PalDawn/commit/56a02cb64dbb6c714484fc34d654d334f2bfa83c)
+  has app tree `e7488481ce8aa8dd5bcd1766a7a7bdd4db071639`. The tests now
+  listen before confirming, verify the next document and compare the new
+  commit token with the receipt and all 150 Atlas records. A failed final
+  write must leave the original page open and all storage unchanged. The
+  same preview must then succeed on retry. The peer reset test also waits
+  for its next load before reading the new document.
+- Local `npm test` and provenance checks passed. All 84 related Playwright
+  cases passed at the root. The six focused cases also passed under
+  `/PalDawn/`. All 20 development Anatomy
+  browser cases passed using the locally verified, review-pending assets.
+  The [hosted timeout](https://github.com/udhawan97/PalDawn/actions/runs/50848972238/job/156940637554)
+  did not recur locally. CI now records elapsed time through the full
+  reference-switch and return sequence. The deadline and checks are unchanged.
+
+Next, verify the draft's exact Linux CI results, starting with the return
+timings if WebKit fails again. The PR remains the handoff for final checks
+and ownership. Independent approval is required before integration. No
+clinical, device, native download, deployment or release acceptance is implied.
+To roll back these tests, revert the test revision and refresh the graph.
