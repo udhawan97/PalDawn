@@ -234,6 +234,12 @@ test('a condition structure opens the matching Anatomy reference and returns to 
   if (process.platform === 'linux') {
     test.setTimeout(120_000)
     page.setDefaultTimeout(60_000)
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    // Select Standard detail before the first mesh batch starts high-detail shadow passes.
+    await page.route('**/anatomy/models/atlas.json', async route => {
+      await page.getByRole('button', { name: 'Standard detail', exact: true }).waitFor()
+      await route.continue()
+    }, { times: 1 })
   }
   const inventory = page.locator('.study-stage-top')
   const expectAtlas = process.platform === 'linux' ? expect.configure({ timeout: 60_000 }) : expect
@@ -243,6 +249,7 @@ test('a condition structure opens the matching Anatomy reference and returns to 
   await expect(page.getByRole('heading', { name: 'Lower respiratory infection' })).toBeVisible()
 
   await page.getByRole('button', { name: 'Explore lungs in Anatomy Lab ↗' }).click()
+  if (process.platform === 'linux') await page.getByRole('button', { name: 'High detail', exact: true }).click()
   await expectAtlas(inventory).toContainText(/[1-9].* MESHES \/ MALE/)
   await expectAtlas(page.getByRole('heading', { name: 'right lung', exact: true })).toBeVisible()
   await expectAtlas(page.getByText(/FMA7309/)).toBeVisible()

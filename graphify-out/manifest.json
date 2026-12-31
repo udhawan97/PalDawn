@@ -1105,8 +1105,8 @@
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1798714631.4700496,
-    "ast_hash": "a95d09c6f7468832eafcba0b19663e8f",
+    "mtime": 1798719117.6406164,
+    "ast_hash": "1d1a3d77e48cfeb0501719fc152879e7",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {
