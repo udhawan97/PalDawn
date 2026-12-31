@@ -278,6 +278,32 @@ test('a condition structure opens the matching Anatomy reference and returns to 
   await expect(page.getByRole('button', { name: /Explore immune system in Anatomy Lab/ })).toHaveCount(0)
 })
 
+test('returning from Text study waits for the new High detail frame', async ({ page }) => {
+  const canvas = page.locator('.study-stage canvas')
+  const tour = page.getByRole('button', { name: 'Guided tour', exact: true })
+  const recall = page.getByRole('button', { name: 'Identify a structure', exact: true })
+  const loading = page.getByRole('status').filter({ hasText: 'Loading reference anatomy' })
+  await page.goto('./?study=anatomy&reference=female')
+  await canvas.waitFor({ state: 'visible' })
+  await expect(page.getByRole('button', { name: 'High detail', exact: true })).toHaveAttribute('aria-pressed', 'true')
+  await page.getByRole('button', { name: 'Text study', exact: true }).click()
+
+  // Keep the first progress callback from hiding stale readiness from the previous frame.
+  const { promise, resolve } = Promise.withResolvers()
+  await page.route('**/anatomy/models/female-*.bin*', async route => { await promise; await route.continue() })
+  try {
+    await page.getByRole('button', { name: 'Enable 3D', exact: true }).click()
+    await expect(loading).toHaveText('Loading reference anatomy · 0%')
+    await expect(canvas).toBeHidden()
+    await expect(tour).toBeDisabled()
+    await expect(recall).toBeDisabled()
+  } finally { resolve() }
+  await canvas.waitFor({ state: 'visible' })
+  await expect(loading).toHaveCount(0)
+  await expect(tour).toBeEnabled()
+  await expect(recall).toBeEnabled()
+})
+
 test('candidate Explore body has one history entry and Back returns to pathways', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: /Follow a disease pathway/ }).click()

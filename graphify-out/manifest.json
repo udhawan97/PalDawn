@@ -950,8 +950,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/AnatomyStudy.tsx": {
-    "mtime": 1793300870.5380642,
-    "ast_hash": "fb16660a106125299cc65b1097d1d20c",
+    "mtime": 1798723166.397328,
+    "ast_hash": "a2d745a3c9dfe6b6523dea248da85039",
     "semantic_hash": ""
   },
   "app/src/anatomy/agent-tools.ts": {
@@ -1105,8 +1105,8 @@
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1798722192.6893618,
-    "ast_hash": "f95861dec5467b085913d3b966532d04",
+    "mtime": 1798723166.428046,
+    "ast_hash": "6a990b6d9a7b2536f8deca4980bf1277",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {
