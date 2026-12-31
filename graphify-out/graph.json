@@ -968,8 +968,8 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_encodeglb",
-      "community": 150,
-      "community_name": ".key",
+      "community": 57,
+      "community_name": "build-heart.mjs",
       "norm_label": "encodeglb()"
     },
     {
@@ -4807,8 +4807,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_scripts_test_foundation_runtime_memorystorage_key",
-      "community": 150,
-      "community_name": ".key",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": ".key()"
     },
     {
@@ -6270,8 +6270,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomystudysession",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "anatomystudysession"
     },
     {
@@ -6446,8 +6446,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlasevidence.ts"
     },
     {
@@ -6457,8 +6457,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlas_evidence_status",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlas_evidence_status"
     },
     {
@@ -6468,8 +6468,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlassourcecoverage",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlassourcecoverage"
     },
     {
@@ -6479,8 +6479,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlasevidenceledger",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlasevidenceledger"
     },
     {
@@ -6490,8 +6490,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlasevidencelibraryentry",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlasevidencelibraryentry"
     },
     {
@@ -6501,8 +6501,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_buildatlasevidenceledger",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "buildatlasevidenceledger()"
     },
     {
@@ -6611,8 +6611,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_data_atlasstudyindex_atlasstudyindexentry",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "atlasstudyindexentry"
     },
     {
@@ -7084,8 +7084,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseasesource",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "diseasesource"
     },
     {
@@ -7106,8 +7106,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseasedefinition",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "diseasedefinition"
     },
     {
@@ -7403,8 +7403,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasstepurl",
-      "community": 108,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 22,
+      "community_name": "atlas.ts",
       "norm_label": "atlasstepurl()"
     },
     {
@@ -7513,8 +7513,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageidfromhash",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageidfromhash()"
     },
     {
@@ -7777,8 +7777,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "app_src_platform_diagnostics_diagnosticreport",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 100,
+      "community_name": "settings.ts",
       "norm_label": "diagnosticreport()"
     },
     {
@@ -7788,8 +7788,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_downloads",
-      "community": 119,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "downloads.ts"
     },
     {
@@ -7810,8 +7810,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_platform_downloads_downloadtext",
-      "community": 119,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "downloadtext()"
     },
     {
@@ -7909,8 +7909,8 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyrecord",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "atlasstudyrecord"
     },
     {
@@ -7920,8 +7920,8 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyposition",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "atlasstudyposition"
     },
     {
@@ -7931,8 +7931,8 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudydata",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "atlasstudydata"
     },
     {
@@ -8448,8 +8448,8 @@
       "source_location": "L510",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savejourneysession",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 16,
+      "community_name": "journey.ts",
       "norm_label": "savejourneysession()"
     },
     {
@@ -8470,8 +8470,8 @@
       "source_location": "L538",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savestagebookmarks",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "savestagebookmarks()"
     },
     {
@@ -8602,8 +8602,8 @@
       "source_location": "L836",
       "_origin": "ast",
       "id": "app_src_platform_localdata_exportrawlocaldatarecoverybackup",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "exportrawlocaldatarecoverybackup()"
     },
     {
@@ -8668,8 +8668,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwainstallstate",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "pwainstallstate"
     },
     {
@@ -8701,8 +8701,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdateblockeddetail",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "pwaupdateblockeddetail"
     },
     {
@@ -8712,8 +8712,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_platform_pwa_isstandalone",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "isstandalone()"
     },
     {
@@ -8888,8 +8888,8 @@
       "source_location": "L318",
       "_origin": "ast",
       "id": "app_src_platform_pwa_getpwainstallstate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "getpwainstallstate()"
     },
     {
@@ -8899,8 +8899,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_pwa_requestpwainstall",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "requestpwainstall()"
     },
     {
@@ -8921,8 +8921,8 @@
       "source_location": "L360",
       "_origin": "ast",
       "id": "app_src_platform_pwa_registerpwaupdatepreparation",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "registerpwaupdatepreparation()"
     },
     {
@@ -8932,8 +8932,8 @@
       "source_location": "L367",
       "_origin": "ast",
       "id": "app_src_platform_pwa_checkforpwaupdate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "checkforpwaupdate()"
     },
     {
@@ -9460,8 +9460,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_src_state_atlas_atlasstate",
-      "community": 135,
-      "community_name": "BodyPartId",
+      "community": 22,
+      "community_name": "atlas.ts",
       "norm_label": "atlasstate"
     },
     {
@@ -9581,8 +9581,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "atlasstudy.ts"
     },
     {
@@ -9592,8 +9592,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_atlasstudystate",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "atlasstudystate"
     },
     {
@@ -9603,8 +9603,8 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_currentdata",
-      "community": 149,
-      "community_name": "atlasStudy.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "currentdata()"
     },
     {
@@ -9779,8 +9779,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "app_src_state_settings_tier_dpr",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 100,
+      "community_name": "settings.ts",
       "norm_label": "tier_dpr"
     },
     {
@@ -10076,8 +10076,8 @@
       "source_location": "L324",
       "_origin": "ast",
       "id": "app_src_ui_diseaseexplorer_researchlens",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "researchlens()"
     },
     {
@@ -10230,8 +10230,8 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_orderedbookmarks",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "orderedbookmarks()"
     },
     {
@@ -10329,8 +10329,8 @@
       "source_location": "L241",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_phaserail",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "phaserail()"
     },
     {
@@ -10428,8 +10428,8 @@
       "source_location": "L828",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_settingspanel",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "settingspanel()"
     },
     {
@@ -10543,10 +10543,21 @@
       "norm_label": "opentextstudy()"
     },
     {
+      "label": "deferAtlasUntilTextStudy()",
+      "file_type": "code",
+      "source_file": "app/tests/anatomy-study.spec.mjs",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "app_tests_anatomy_study_spec_deferatlasuntiltextstudy",
+      "community": 105,
+      "community_name": "anatomy-study.spec.mjs",
+      "norm_label": "deferatlasuntiltextstudy()"
+    },
+    {
       "label": ".setItem()",
       "file_type": "code",
       "source_file": "app/tests/anatomy-study.spec.mjs",
-      "source_location": "L67",
+      "source_location": "L78",
       "_origin": "ast",
       "id": "app_tests_anatomy_study_spec_storage_setitem",
       "community": 105,
@@ -10557,7 +10568,7 @@
       "label": "seedStudy()",
       "file_type": "code",
       "source_file": "app/tests/anatomy-study.spec.mjs",
-      "source_location": "L98",
+      "source_location": "L109",
       "_origin": "ast",
       "id": "app_tests_anatomy_study_spec_seedstudy",
       "community": 105,
@@ -10568,7 +10579,7 @@
       "label": "anatomyBackup()",
       "file_type": "code",
       "source_file": "app/tests/anatomy-study.spec.mjs",
-      "source_location": "L106",
+      "source_location": "L117",
       "_origin": "ast",
       "id": "app_tests_anatomy_study_spec_anatomybackup",
       "community": 105,
@@ -10978,8 +10989,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_durable",
-      "community": 150,
-      "community_name": ".key",
+      "community": 128,
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "durable()"
     },
     {
@@ -11352,8 +11363,8 @@
       "source_location": "L244",
       "_origin": "ast",
       "id": "app_tests_review_update_cleanup_spec_failworkspacewrites",
-      "community": 150,
-      "community_name": ".key",
+      "community": 131,
+      "community_name": "value",
       "norm_label": "failworkspacewrites()"
     },
     {
@@ -16784,7 +16795,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "accepted p1 mesh and analytic gpu parity evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_gpu_parity"
     },
@@ -16798,7 +16809,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "accepted p2 camera and readiness evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p2_camera_and_readiness"
     },
@@ -16812,7 +16823,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "p0\u2013p2 source integration receipt",
       "id": "docs_plans_2026_10_21_sol_execution_record_source_integration_receipt"
     },
@@ -16896,7 +16907,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "p0 baseline environment and acceptance evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p0_baseline_evidence"
     },
@@ -16910,7 +16921,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "accepted p1.1 dense-index and branch-boundary validation",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_branch_validation"
     },
@@ -16938,7 +16949,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "frozen-candidate p0/p1/p2 implementation council receipts",
       "id": "docs_plans_2026_10_21_sol_execution_record_council_receipts"
     },
@@ -17107,8 +17118,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 98,
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "canvas-aware padded camera fitting",
       "id": "docs_junction_scene_workbench_camera_fitting"
     },
@@ -17165,7 +17176,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "exact-main ci and pages publication gate",
       "id": "docs_releases_v0_6_2_publication_gate"
     },
@@ -17193,7 +17204,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "p1 open-junction and seeded-flow acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p1_junction_acceptance"
     },
@@ -17207,7 +17218,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "p2 deterministic frame, lifecycle and framing acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p2_scene_acceptance"
     },
@@ -17684,8 +17695,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 98,
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "shared branch graph for lumen, camera and full-extent flow",
       "id": "docs_graphics_rebuild_branch_spatial_truth"
     },
@@ -17894,8 +17905,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 98,
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "camerafit.ts projected bounds and actual canvas aspect",
       "id": "docs_junction_scene_workbench_camerafit"
     },
@@ -17923,7 +17934,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "p0 reproducible synthetic baseline and resumable run record",
       "id": "docs_plans_2026_10_19_scheduled_phases_p0_baseline_and_record"
     },
@@ -17993,7 +18004,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "exact served candidate, pinned browsers and separate test surfaces",
       "id": "docs_plans_2026_10_19_scheduled_phases_verification_identity"
     },
@@ -18007,7 +18018,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "two-round evidence/coverage/risk/outcome council gate",
       "id": "docs_plans_2026_10_19_scheduled_phases_council_gate"
     },
@@ -18021,7 +18032,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "existing weekly capo cadence and one-packet run budget",
       "id": "docs_plans_2026_10_19_scheduled_phases_capo_scheduling"
     },
@@ -18035,7 +18046,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "serialized packet ownership and durable handoff",
       "id": "docs_plans_2026_10_19_scheduled_phases_packet_ownership"
     },
@@ -18090,8 +18101,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 121,
+      "community_name": "Active scene plus declared transition-neighbor loader",
       "norm_label": "fixture=deferred synthetic readiness test",
       "id": "docs_junction_scene_workbench_deferred_readiness_fixture"
     },
@@ -18302,8 +18313,8 @@
       "author": null,
       "contributor": null,
       "rationale": "The 524288-byte ceiling covers retained raw manifests, resident CPU/GPU geometry and outstanding stream/decode reservations; it is conservative tracked payload accounting, not measured browser RAM, allocator, canvas or driver/VRAM.",
-      "community": 151,
-      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
+      "community": 23,
+      "community_name": "Proposed v0.6.2 source release",
       "norm_label": "524288-byte tracked aggregate payload budget",
       "id": "docs_scene_pack_workbench_tracked_payload_budget"
     },
@@ -18316,8 +18327,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 151,
-      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
+      "community": 23,
+      "community_name": "Proposed v0.6.2 source release",
       "norm_label": "retained bytes and cpu/gpu stream/decode reservations",
       "id": "docs_scene_pack_workbench_outstanding_work_accounting"
     },
@@ -18372,8 +18383,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 151,
-      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "retained scene and explicit retry after corrupt/missing/timed-out work",
       "id": "docs_scene_pack_workbench_retained_scene_recovery"
     },
@@ -18400,8 +18411,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 151,
-      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "webgl-loss destruction, settled accounting and fresh-canvas retry",
       "id": "docs_scene_pack_workbench_webgl_loss_cleanup"
     },
@@ -18428,8 +18439,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 151,
-      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "two-engine pixel, keyboard, viewport and recovery checks",
       "id": "docs_scene_pack_workbench_browser_verification"
     },
@@ -18484,8 +18495,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 151,
-      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "webkit timeout-reason and loss-during-loading accounting regressions",
       "id": "docs_plans_2026_10_22_p3_execution_recovery_regressions"
     },
@@ -18499,7 +18510,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "P1 open-junction and seeded-flow acceptance",
+      "community_name": "Canvas-aware padded camera fitting",
       "norm_label": "hosted ci, pages, tag and release establish publication separately",
       "id": "docs_plans_2026_10_22_p3_execution_publication_identity"
     },
@@ -41793,11 +41804,22 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/tests/anatomy-study.spec.mjs",
-      "source_location": "L106",
+      "source_location": "L117",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_tests_anatomy_study_spec",
       "target": "app_tests_anatomy_study_spec_anatomybackup",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/tests/anatomy-study.spec.mjs",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_tests_anatomy_study_spec",
+      "target": "app_tests_anatomy_study_spec_deferatlasuntiltextstudy",
       "confidence_score": 1.0
     },
     {
@@ -41815,7 +41837,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/tests/anatomy-study.spec.mjs",
-      "source_location": "L98",
+      "source_location": "L109",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_tests_anatomy_study_spec",
@@ -41827,7 +41849,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/tests/anatomy-study.spec.mjs",
-      "source_location": "L101",
+      "source_location": "L112",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_tests_anatomy_study_spec_seedstudy",
@@ -49705,5 +49727,5 @@
       "source_file": "docs/plans/2026-10-19-scheduled-phases.md"
     }
   ],
-  "built_at_commit": "1af5399d9d83ad2872ec383bfcc9f84fe7bd1179"
+  "built_at_commit": "4f1fb9fb878b21515a615fbf312d549d257071d3"
 }

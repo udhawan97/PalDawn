@@ -8,9 +8,20 @@ const openTextStudy = async (page) => {
   const active = page.getByRole('button', { name: 'Enable 3D', exact: true })
   await expect(trigger.or(active)).toBeVisible()
   if (await trigger.isVisible()) await trigger.click()
+  await expect(active).toBeVisible()
+  await expect(page.locator('.study-stage-top')).toContainText(/[1-9].* MESHES \/ MALE/)
 }
 
 test.describe.configure({ timeout: 60_000 })
+
+// These storage journeys select Text study on every visit. Let the real click
+// finish before the atlas can start a competing 3D load on history traversal.
+async function deferAtlasUntilTextStudy(page) {
+  await page.route('**/anatomy/models/atlas.json', async route => {
+    await page.getByRole('button', { name: 'Enable 3D', exact: true }).waitFor()
+    await route.continue()
+  })
+}
 
 test('Anatomy study IDs, read marks and unavailable records survive reload and export', async ({ page }) => {
   await page.addInitScript(({ key, value }) => {
@@ -154,9 +165,10 @@ test('a restored full reading queue refuses additions and permits them after a r
 
 
 test('unsaved Anatomy work survives Back and a disease-pathway round trip', async ({ page }) => {
+  await deferAtlasUntilTextStudy(page)
   await seedStudy(page, { queue: [], saved: { male: [], female: [] }, lastSelection: { male: 'FMA7088', female: null } })
   await page.goto('./?study=anatomy&reference=male')
-  await page.getByRole('button', { name: 'Text study', exact: true }).click()
+  await openTextStudy(page)
   await expect(page.getByRole('heading', { name: 'heart', exact: true })).toBeVisible()
   await page.evaluate(key => {
     const setItem = Storage.prototype.setItem
@@ -189,6 +201,16 @@ test('unsaved Anatomy work survives Back and a disease-pathway round trip', asyn
 })
 
 test('Anatomy replacement and clear remain authoritative after view changes', async ({ page }) => {
+  await deferAtlasUntilTextStudy(page)
+  const start = performance.now()
+  const roundTrip = async (operation) => {
+    await page.getByRole('button', { name: 'Back to PalDawn', exact: false }).click()
+    await expect(page).toHaveURL('./?reference=male')
+    await page.goBack()
+    await expect(page).toHaveURL('./?study=anatomy&reference=male')
+    await openTextStudy(page)
+    if (process.env.CI) console.info(`Anatomy returned after ${operation}: ${Math.round(performance.now() - start)}ms`)
+  }
   await page.goto('./?study=anatomy&reference=male')
   await openTextStudy(page)
   await page.getByText('Saved Anatomy study & backup', { exact: true }).click()
@@ -196,16 +218,12 @@ test('Anatomy replacement and clear remain authoritative after view changes', as
   await page.locator('#anatomy-study-import').setInputFiles({ name: 'study.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify({ schema_version: 2, local_only: true, anatomy_preview: true, study })) })
   await page.getByRole('button', { name: 'Confirm backup replacement', exact: true }).click()
   await expect(page.getByText('Anatomy study backup restored in this browser.', { exact: true })).toBeVisible()
-  await page.getByRole('button', { name: 'Back to PalDawn', exact: false }).click()
-  await page.goBack()
-  await openTextStudy(page)
+  await roundTrip('replacement')
   await expect(page.getByRole('heading', { name: 'heart', exact: true })).toBeVisible()
   expect(await anatomyBackup(page)).toEqual(study)
   await page.getByRole('button', { name: 'Clear local Anatomy study', exact: true }).click()
   await page.getByRole('button', { name: 'Confirm clear Anatomy study', exact: true }).click()
-  await page.getByRole('button', { name: 'Back to PalDawn', exact: false }).click()
-  await page.goBack()
-  await openTextStudy(page)
+  await roundTrip('clear')
   await expect(page.getByRole('button', { name: 'Queue (0)', exact: true })).toBeVisible()
   await expect(page.getByRole('button', { name: 'Add to study list', exact: true })).toBeVisible()
   expect(await page.evaluate(key => localStorage.getItem(key), STUDY_KEY)).toBeNull()
