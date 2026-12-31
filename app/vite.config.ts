@@ -59,6 +59,16 @@ function stampServiceWorker() {
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? '/',
   define: { 'import.meta.env.VITE_ANATOMY_PREVIEW': JSON.stringify(anatomyEnabled) },
-  plugins: [react(), stampServiceWorker(), anatomyPreview(anatomyEnabled)],
+  plugins: [react(), stampServiceWorker(), anatomyPreview(anatomyEnabled), {
+    name: 'paldawn-build-only-licenses',
+    apply: 'build',
+    generateBundle(_, bundle) {
+      for (const output of Object.values(bundle)) {
+        if (output.type === 'chunk' && Object.keys(output.modules).some(id => /[/\\]node_modules[/\\]lightningcss(?:-|[/\\])/.test(id))) {
+          this.error('Lightning CSS is reviewed for build-only use. Remove it from the browser bundle.')
+        }
+      }
+    },
+  }],
   build: { outDir: anatomyEnabled ? 'dist-anatomy' : 'dist', target: 'es2022', sourcemap: false },
 })

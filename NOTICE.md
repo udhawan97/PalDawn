@@ -11,6 +11,8 @@ to exact versions in `app/package.json` / `app/package-lock.json`.
 - Transitive license inventory (checked against the project denylist):
   `app/third-party-license-inventory.json`
 - Per-dependency provenance records: `pipeline/provenance/records/`
+- Vite uses Lightning CSS 1.33.0 under MPL 2.0 during builds.
+  See [build-only scope and upstream license](CREDITS.md#transitive-dependency-reviews).
 
 **No third-party 3D anatomy assets or medical datasets are incorporated in the normal public build.**
 The separate, unpublished heart graphics workbench contains original,

@@ -6,15 +6,36 @@
  * Policy (docs/PLAN.md — provenance-before-adoption):
  *   deny  : GPL, AGPL, CC BY-NC(-SA/ND), UNLICENSED, missing/unknown license
  *   review: LGPL, MPL, EPL, CDDL, anything not on the allowlist
- *   allow : permissive set in license-policy.mjs (plus complete OR alternatives)
+ *   allow : permissive set, complete OR alternatives, reviewed build-only tools below
  * Exit code 1 if any denied entry exists; 0 otherwise.
  */
+import { createHash } from 'node:crypto'
 import { readdirSync, readFileSync, existsSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { classifyLicenseExpression as classifyExpression } from './license-policy.mjs'
 
 const ROOT = new URL('..', import.meta.url).pathname
 const NM = join(ROOT, 'node_modules')
+const lock = JSON.parse(readFileSync(join(ROOT, 'package-lock.json'), 'utf8')).packages
+
+// Exact npm artifacts checked against the upstream v1.33.0 LICENSE. See CREDITS.md.
+const CSS_TOOLS = new Map([
+  ['lightningcss', 'sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA=='],
+  ['lightningcss-darwin-arm64', 'sha512-Sciaz8eenNTKn9b3t7+xr0ipTp9YxKQY4npwQ3mrRuL0BAVHBLyZxofhaKBAVtzmtRZ/zTyo0/to4B1uWG/Djg=='],
+  ['lightningcss-linux-x64-gnu', 'sha512-ar+Ju7LmcN0Jo4FpL4hpFybwNG9/3A/Br5KW2n2jyODg3MEZXaDYADdemoNS+BDNfMgKvylJLj4S5tyRActuAg=='],
+  ['lightningcss-linux-x64-musl', 'sha512-RYiYbkokw0trfKqqzfF55lginwEPrD3OJDfTuJzFs1MK6iFnDenaz1fqLLtX4ITG3OktJQXOeTaw1awrBAlZPw=='],
+])
+const CSS_NOTE = 'Reviewed for Vite build-only use. MPL-2.0 remains in force. See CREDITS.md for artifact and distribution checks.'
+
+function reviewedCssTool(pkg, dir) {
+  const locked = lock[`node_modules/${pkg.name}`]
+  if (!CSS_TOOLS.has(pkg.name) || dir !== join(NM, pkg.name) || pkg.version !== '1.33.0' ||
+      locked?.dev !== true || locked.version !== pkg.version || locked.license !== 'MPL-2.0' ||
+      locked.integrity !== CSS_TOOLS.get(pkg.name)) return false
+  const file = join(dir, 'LICENSE')
+  return existsSync(file) && createHash('sha256').update(readFileSync(file)).digest('hex') ===
+    '5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e'
+}
 
 /**
  * Explicit fail-closed resolutions. A package lands here ONLY when its
@@ -54,11 +75,13 @@ function walk(dir) {
         const pkg = JSON.parse(readFileSync(pj, 'utf8'))
         if (pkg.name && pkg.version) {
           const key = `${pkg.name}@${pkg.version}`
-          if (!seen.has(key)) {
+          if (!seen.has(key) || seen.get(key).note === CSS_NOTE) {
             const license = licenseOf(pkg)
             const resolution = RESOLUTIONS.get(key)
             if (!license && resolution) {
               seen.set(key, { name: pkg.name, version: pkg.version, license: `${resolution.license} (resolved)`, verdict: classifyExpression(resolution.license), note: resolution.evidence })
+            } else if (license === 'MPL-2.0' && reviewedCssTool(pkg, full)) {
+              seen.set(key, { name: pkg.name, version: pkg.version, license, verdict: 'allow', note: CSS_NOTE })
             } else {
               seen.set(key, { name: pkg.name, version: pkg.version, license: license || '(none declared)', verdict: classifyExpression(license) })
             }

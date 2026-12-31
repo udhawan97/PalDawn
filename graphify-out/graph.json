@@ -913,8 +913,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder",
-      "community": 57,
-      "community_name": "build-heart.mjs",
+      "community": 149,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "mesh-builder.mjs"
     },
     {
@@ -924,8 +924,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_shellpoint",
-      "community": 57,
-      "community_name": "build-heart.mjs",
+      "community": 149,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "shellpoint()"
     },
     {
@@ -935,8 +935,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_gridgeometry",
-      "community": 57,
-      "community_name": "build-heart.mjs",
+      "community": 149,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "gridgeometry()"
     },
     {
@@ -946,8 +946,8 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_tubegeometry",
-      "community": 57,
-      "community_name": "build-heart.mjs",
+      "community": 149,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "tubegeometry()"
     },
     {
@@ -957,8 +957,8 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_buildmeshes",
-      "community": 57,
-      "community_name": "build-heart.mjs",
+      "community": 149,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "buildmeshes()"
     },
     {
@@ -968,8 +968,8 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_encodeglb",
-      "community": 57,
-      "community_name": "build-heart.mjs",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "encodeglb()"
     },
     {
@@ -3594,7 +3594,7 @@
       "label": "NM",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_nm",
       "community": 7,
@@ -3602,10 +3602,32 @@
       "norm_label": "nm"
     },
     {
+      "label": "CSS_TOOLS",
+      "file_type": "code",
+      "source_file": "app/scripts/license-inventory.mjs",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "app_scripts_license_inventory_css_tools",
+      "community": 7,
+      "community_name": "license-inventory.mjs",
+      "norm_label": "css_tools"
+    },
+    {
+      "label": "reviewedCssTool()",
+      "file_type": "code",
+      "source_file": "app/scripts/license-inventory.mjs",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "app_scripts_license_inventory_reviewedcsstool",
+      "community": 7,
+      "community_name": "license-inventory.mjs",
+      "norm_label": "reviewedcsstool()"
+    },
+    {
       "label": "RESOLUTIONS",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L24",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_resolutions",
       "community": 7,
@@ -3616,7 +3638,7 @@
       "label": "licenseOf()",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L31",
+      "source_location": "L52",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_licenseof",
       "community": 7,
@@ -3627,7 +3649,7 @@
       "label": "seen",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L40",
+      "source_location": "L61",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_seen",
       "community": 7,
@@ -3638,7 +3660,7 @@
       "label": "walk()",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L41",
+      "source_location": "L62",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_walk",
       "community": 7,
@@ -3649,7 +3671,7 @@
       "label": "entries",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L80",
+      "source_location": "L103",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_entries",
       "community": 7,
@@ -3660,7 +3682,7 @@
       "label": "denied",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L81",
+      "source_location": "L104",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_denied",
       "community": 7,
@@ -3671,7 +3693,7 @@
       "label": "review",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L82",
+      "source_location": "L105",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_review",
       "community": 7,
@@ -3682,7 +3704,7 @@
       "label": "allowed",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L83",
+      "source_location": "L106",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_allowed",
       "community": 7,
@@ -3693,7 +3715,7 @@
       "label": "out",
       "file_type": "code",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L85",
+      "source_location": "L108",
       "_origin": "ast",
       "id": "app_scripts_license_inventory_out",
       "community": 7,
@@ -5409,7 +5431,7 @@
       "label": "javascriptAssets",
       "file_type": "code",
       "source_file": "app/scripts/test-release.mjs",
-      "source_location": "L58",
+      "source_location": "L61",
       "_origin": "ast",
       "id": "app_scripts_test_release_javascriptassets",
       "community": 18,
@@ -5420,7 +5442,7 @@
       "label": "gzipBytes",
       "file_type": "code",
       "source_file": "app/scripts/test-release.mjs",
-      "source_location": "L60",
+      "source_location": "L63",
       "_origin": "ast",
       "id": "app_scripts_test_release_gzipbytes",
       "community": 18,
@@ -5533,8 +5555,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "app_src_app_sceneloading",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "sceneloading()"
     },
     {
@@ -5544,8 +5566,8 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "app_src_app_journeyplaybackdriver",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "journeyplaybackdriver()"
     },
     {
@@ -6611,8 +6633,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_data_atlasstudyindex_atlasstudyindexentry",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudyindexentry"
     },
     {
@@ -7348,8 +7370,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlasroute.ts"
     },
     {
@@ -7359,8 +7381,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasroute",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 135,
+      "community_name": "BodyPartId",
       "norm_label": "atlasroute"
     },
     {
@@ -7370,8 +7392,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasrouteparseresult",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlasrouteparseresult"
     },
     {
@@ -7392,8 +7414,8 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlashash",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlashash()"
     },
     {
@@ -7403,8 +7425,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasstepurl",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlasstepurl()"
     },
     {
@@ -7414,8 +7436,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_journey",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journey.ts"
     },
     {
@@ -7425,8 +7447,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_journey_narrationmode",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "narrationmode"
     },
     {
@@ -7436,8 +7458,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_journey_journey_journeystage",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journeystage"
     },
     {
@@ -7447,8 +7469,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_journey_journey_journeydefinition",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journeydefinition"
     },
     {
@@ -7458,8 +7480,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_journey_journey_journey",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journey"
     },
     {
@@ -7469,8 +7491,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_journey_journey_clampprogress",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "clampprogress()"
     },
     {
@@ -7480,8 +7502,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageindexat",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageindexat()"
     },
     {
@@ -7491,8 +7513,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageat",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageat()"
     },
     {
@@ -7535,8 +7557,8 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "app_src_journey_journey_transcripttext",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "transcripttext()"
     },
     {
@@ -7546,8 +7568,8 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "app_src_journey_journey_formatjourneytime",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "formatjourneytime()"
     },
     {
@@ -7557,8 +7579,8 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_src_journey_journey_formatduration",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "formatduration()"
     },
     {
@@ -7568,8 +7590,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_route",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "route.ts"
     },
     {
@@ -7579,8 +7601,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_journey_route_author_points",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "author_points"
     },
     {
@@ -7590,8 +7612,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_journey_route_authoredcurve",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "authoredcurve"
     },
     {
@@ -7612,8 +7634,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "normalizedlookupcurve"
     },
     {
@@ -7623,8 +7645,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve_constructor",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": ".constructor()"
     },
     {
@@ -7634,8 +7656,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve_getpoint",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": ".getpoint()"
     },
     {
@@ -7645,8 +7667,8 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "app_src_journey_route_voyageroute",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "voyageroute"
     },
     {
@@ -7656,8 +7678,8 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "app_src_journey_route_frames",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "frames"
     },
     {
@@ -7667,8 +7689,8 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "app_src_journey_route_routeframe",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "routeframe"
     },
     {
@@ -7689,8 +7711,8 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "app_src_journey_route_routeslice",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": "routeslice"
     },
     {
@@ -7700,8 +7722,8 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_src_journey_route_routeslice_constructor",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": ".constructor()"
     },
     {
@@ -7711,8 +7733,8 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "app_src_journey_route_routeslice_getpoint",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "route.ts",
       "norm_label": ".getpoint()"
     },
     {
@@ -7777,8 +7799,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "app_src_platform_diagnostics_diagnosticreport",
-      "community": 100,
-      "community_name": "settings.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "diagnosticreport()"
     },
     {
@@ -7788,8 +7810,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_downloads",
-      "community": 108,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "downloads.ts"
     },
     {
@@ -7810,8 +7832,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_platform_downloads_downloadtext",
-      "community": 108,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "downloadtext()"
     },
     {
@@ -7909,8 +7931,8 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyrecord",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudyrecord"
     },
     {
@@ -7920,8 +7942,8 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyposition",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudyposition"
     },
     {
@@ -7931,8 +7953,8 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudydata",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudydata"
     },
     {
@@ -8404,8 +8426,8 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "app_src_platform_localdata_writelocalstoragevalue",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "writelocalstoragevalue()"
     },
     {
@@ -8448,8 +8470,8 @@
       "source_location": "L510",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savejourneysession",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "savejourneysession()"
     },
     {
@@ -8470,8 +8492,8 @@
       "source_location": "L538",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savestagebookmarks",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "savestagebookmarks()"
     },
     {
@@ -8492,8 +8514,8 @@
       "source_location": "L561",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savelearnerworkspace",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "savelearnerworkspace()"
     },
     {
@@ -8514,8 +8536,8 @@
       "source_location": "L585",
       "_origin": "ast",
       "id": "app_src_platform_localdata_saveatlasstudy",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "saveatlasstudy()"
     },
     {
@@ -8668,8 +8690,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwainstallstate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "pwainstallstate"
     },
     {
@@ -8701,8 +8723,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdateblockeddetail",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "pwaupdateblockeddetail"
     },
     {
@@ -8712,8 +8734,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_platform_pwa_isstandalone",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "isstandalone()"
     },
     {
@@ -8888,8 +8910,8 @@
       "source_location": "L318",
       "_origin": "ast",
       "id": "app_src_platform_pwa_getpwainstallstate",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "getpwainstallstate()"
     },
     {
@@ -8899,8 +8921,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_pwa_requestpwainstall",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "requestpwainstall()"
     },
     {
@@ -8921,8 +8943,8 @@
       "source_location": "L360",
       "_origin": "ast",
       "id": "app_src_platform_pwa_registerpwaupdatepreparation",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 79,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "registerpwaupdatepreparation()"
     },
     {
@@ -9076,7 +9098,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "humansystemsscene.tsx"
     },
     {
@@ -9087,7 +9109,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_body_detail_points",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "body_detail_points"
     },
     {
@@ -9097,8 +9119,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_organprops",
-      "community": 135,
-      "community_name": "BodyPartId",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "organprops"
     },
     {
@@ -9109,7 +9131,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_organgeometry",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "organgeometry()"
     },
     {
@@ -9120,7 +9142,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_organ",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "organ()"
     },
     {
@@ -9131,7 +9153,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_vesselnetwork",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "vesselnetwork()"
     },
     {
@@ -9142,7 +9164,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_nervenetwork",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "nervenetwork()"
     },
     {
@@ -9153,7 +9175,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_shellsegment",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "shellsegment()"
     },
     {
@@ -9164,7 +9186,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_bodyshell",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "bodyshell()"
     },
     {
@@ -9175,7 +9197,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_skeleton",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "skeleton()"
     },
     {
@@ -9186,7 +9208,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_phasesignal",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "phasesignal()"
     },
     {
@@ -9197,7 +9219,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_systemdetaillayer",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "systemdetaillayer()"
     },
     {
@@ -9208,7 +9230,7 @@
       "_origin": "ast",
       "id": "app_src_scene_humansystemsscene_humansystemsscene",
       "community": 65,
-      "community_name": "HumanSystemsScene.tsx",
+      "community_name": "useSettings",
       "norm_label": "humansystemsscene()"
     },
     {
@@ -9218,8 +9240,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 150,
+      "community_name": "VoyageScene",
       "norm_label": "scenecanvas.tsx"
     },
     {
@@ -9229,8 +9251,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas_scenecanvasprops",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 150,
+      "community_name": "VoyageScene",
       "norm_label": "scenecanvasprops"
     },
     {
@@ -9240,8 +9262,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas_scenecanvas",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 150,
+      "community_name": "VoyageScene",
       "norm_label": "scenecanvas()"
     },
     {
@@ -9306,8 +9328,8 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_runtimeprobe",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "runtimeprobe()"
     },
     {
@@ -9317,8 +9339,8 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_syntheticcore",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "syntheticcore()"
     },
     {
@@ -9405,8 +9427,8 @@
       "source_location": "L372",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_voyagescene",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 150,
+      "community_name": "VoyageScene",
       "norm_label": "voyagescene()"
     },
     {
@@ -9460,8 +9482,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_src_state_atlas_atlasstate",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 135,
+      "community_name": "BodyPartId",
       "norm_label": "atlasstate"
     },
     {
@@ -9581,8 +9603,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudy.ts"
     },
     {
@@ -9592,8 +9614,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_atlasstudystate",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudystate"
     },
     {
@@ -9603,8 +9625,8 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_currentdata",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 119,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "currentdata()"
     },
     {
@@ -9636,8 +9658,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_experience",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "experience.ts"
     },
     {
@@ -9647,8 +9669,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_state_experience_openpanel",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "openpanel"
     },
     {
@@ -9658,8 +9680,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_src_state_experience_experiencestate",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "experiencestate"
     },
     {
@@ -9669,8 +9691,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_state_experience_initialsession",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "initialsession"
     },
     {
@@ -9680,8 +9702,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_state_experience_stageentryprogress",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageentryprogress()"
     },
     {
@@ -9691,8 +9713,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_state_experience_useexperience",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "useexperience"
     },
     {
@@ -9768,8 +9790,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_state_settings_resolvetier",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "resolvetier()"
     },
     {
@@ -9779,8 +9801,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "app_src_state_settings_tier_dpr",
-      "community": 100,
-      "community_name": "settings.ts",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "tier_dpr"
     },
     {
@@ -9867,8 +9889,8 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "app_src_state_settings_usesettings",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "usesettings"
     },
     {
@@ -9911,8 +9933,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_state_telemetry_usetelemetry",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "usetelemetry"
     },
     {
@@ -10230,8 +10252,8 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_orderedbookmarks",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "orderedbookmarks()"
     },
     {
@@ -10307,8 +10329,8 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_panelbutton",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "panelbutton()"
     },
     {
@@ -10329,8 +10351,8 @@
       "source_location": "L241",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_phaserail",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "phaserail()"
     },
     {
@@ -10351,8 +10373,8 @@
       "source_location": "L366",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_controldeck",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "controldeck()"
     },
     {
@@ -10362,8 +10384,8 @@
       "source_location": "L426",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_bodypanel",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 108,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "bodypanel()"
     },
     {
@@ -10395,8 +10417,8 @@
       "source_location": "L578",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_workspacepanel",
-      "community": 108,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "workspacepanel()"
     },
     {
@@ -10450,8 +10472,8 @@
       "source_location": "L1447",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_telemetry",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 65,
+      "community_name": "useSettings",
       "norm_label": "telemetry()"
     },
     {
@@ -12059,6 +12081,17 @@
       "community": 14,
       "community_name": "vite.config.ts",
       "norm_label": "stampserviceworker()"
+    },
+    {
+      "label": "generateBundle()",
+      "file_type": "code",
+      "source_file": "app/vite.config.ts",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "app_vite_config_generatebundle",
+      "community": 14,
+      "community_name": "vite.config.ts",
+      "norm_label": "generatebundle()"
     },
     {
       "label": "vite.graphics.config.ts",
@@ -16687,8 +16720,8 @@
       "source_location": "L1-L9",
       "description": "Historical handoff for run 20261007T214108Z-03181fd9, baseline f22c8bbc. It records implemented/peer-reviewed six selected repairs with local acceptance, a Hold verdict and uncommitted delivery changes at that checkpoint; verify newer receipts before relying on this state.",
       "_origin": "semantic",
-      "community": 34,
-      "community_name": "sw.js",
+      "community": 151,
+      "community_name": "Prior six-fix acceptance contracts",
       "norm_label": "prior six-fix sol execution handoff",
       "id": "docs_plans_2026_10_08_dev_review_sol_execution"
     },
@@ -16699,8 +16732,8 @@
       "source_location": "L11-L50",
       "description": "Contracts cover Atlas conflict veto/capacity, finite backup byte bound, best-effort caching, modal keyboard/focus ownership and Body accessible naming. Exactly three specialists, senior integration and independent peer receipts bind accepted candidate digests.",
       "_origin": "semantic",
-      "community": 34,
-      "community_name": "sw.js",
+      "community": 151,
+      "community_name": "Prior six-fix acceptance contracts",
       "norm_label": "prior six-fix acceptance contracts",
       "id": "docs_plans_2026_10_08_six_acceptance_contracts"
     },
@@ -16711,8 +16744,8 @@
       "source_location": "L52-L88",
       "description": "Disposable runtime requires fictional data, loopback-only networking and user-state isolation. The plan records historical substituted Chromium results and unavailable matching WebKit, pending native/device/installed-PWA gates, plus a 49-file zero-node Graphify limitation; these are checkpoint evidence, not current release approval.",
       "_origin": "semantic",
-      "community": 34,
-      "community_name": "sw.js",
+      "community": 151,
+      "community_name": "Prior six-fix acceptance contracts",
       "norm_label": "contained verification and historical gate gaps",
       "id": "docs_plans_2026_10_08_contained_verification"
     },
@@ -16723,8 +16756,8 @@
       "source_location": "L90-L108",
       "description": "Research items require separate verification/selection. Continuation verifies actual revision and ledger digests, preserves completed work, diagnoses gates safely and binds review/council receipts to the final tree; plans/builds alone do not authorize release.",
       "_origin": "semantic",
-      "community": 34,
-      "community_name": "sw.js",
+      "community": 151,
+      "community_name": "Prior six-fix acceptance contracts",
       "norm_label": "evidence-bound continuation protocol",
       "id": "docs_plans_2026_10_08_continuation_protocol"
     },
@@ -16795,7 +16828,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p1 mesh and analytic gpu parity evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_gpu_parity"
     },
@@ -16809,7 +16842,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p2 camera and readiness evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p2_camera_and_readiness"
     },
@@ -16823,7 +16856,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0\u2013p2 source integration receipt",
       "id": "docs_plans_2026_10_21_sol_execution_record_source_integration_receipt"
     },
@@ -16907,7 +16940,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0 baseline environment and acceptance evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p0_baseline_evidence"
     },
@@ -16921,7 +16954,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p1.1 dense-index and branch-boundary validation",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_branch_validation"
     },
@@ -16949,7 +16982,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "frozen-candidate p0/p1/p2 implementation council receipts",
       "id": "docs_plans_2026_10_21_sol_execution_record_council_receipts"
     },
@@ -17118,8 +17151,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "canvas-aware padded camera fitting",
       "id": "docs_junction_scene_workbench_camera_fitting"
     },
@@ -17176,7 +17209,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "exact-main ci and pages publication gate",
       "id": "docs_releases_v0_6_2_publication_gate"
     },
@@ -17204,7 +17237,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p1 open-junction and seeded-flow acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p1_junction_acceptance"
     },
@@ -17218,7 +17251,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p2 deterministic frame, lifecycle and framing acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p2_scene_acceptance"
     },
@@ -17695,8 +17728,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "shared branch graph for lumen, camera and full-extent flow",
       "id": "docs_graphics_rebuild_branch_spatial_truth"
     },
@@ -17905,8 +17938,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "camerafit.ts projected bounds and actual canvas aspect",
       "id": "docs_junction_scene_workbench_camerafit"
     },
@@ -17934,7 +17967,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0 reproducible synthetic baseline and resumable run record",
       "id": "docs_plans_2026_10_19_scheduled_phases_p0_baseline_and_record"
     },
@@ -18004,7 +18037,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "exact served candidate, pinned browsers and separate test surfaces",
       "id": "docs_plans_2026_10_19_scheduled_phases_verification_identity"
     },
@@ -18018,7 +18051,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "two-round evidence/coverage/risk/outcome council gate",
       "id": "docs_plans_2026_10_19_scheduled_phases_council_gate"
     },
@@ -18032,7 +18065,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "existing weekly capo cadence and one-packet run budget",
       "id": "docs_plans_2026_10_19_scheduled_phases_capo_scheduling"
     },
@@ -18046,7 +18079,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "serialized packet ownership and durable handoff",
       "id": "docs_plans_2026_10_19_scheduled_phases_packet_ownership"
     },
@@ -18101,8 +18134,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 121,
-      "community_name": "Active scene plus declared transition-neighbor loader",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "fixture=deferred synthetic readiness test",
       "id": "docs_junction_scene_workbench_deferred_readiness_fixture"
     },
@@ -18313,8 +18346,8 @@
       "author": null,
       "contributor": null,
       "rationale": "The 524288-byte ceiling covers retained raw manifests, resident CPU/GPU geometry and outstanding stream/decode reservations; it is conservative tracked payload accounting, not measured browser RAM, allocator, canvas or driver/VRAM.",
-      "community": 23,
-      "community_name": "Proposed v0.6.2 source release",
+      "community": 136,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "524288-byte tracked aggregate payload budget",
       "id": "docs_scene_pack_workbench_tracked_payload_budget"
     },
@@ -18327,8 +18360,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 23,
-      "community_name": "Proposed v0.6.2 source release",
+      "community": 136,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "retained bytes and cpu/gpu stream/decode reservations",
       "id": "docs_scene_pack_workbench_outstanding_work_accounting"
     },
@@ -18383,8 +18416,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 136,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "retained scene and explicit retry after corrupt/missing/timed-out work",
       "id": "docs_scene_pack_workbench_retained_scene_recovery"
     },
@@ -18411,8 +18444,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 136,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "webgl-loss destruction, settled accounting and fresh-canvas retry",
       "id": "docs_scene_pack_workbench_webgl_loss_cleanup"
     },
@@ -18439,8 +18472,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 136,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "two-engine pixel, keyboard, viewport and recovery checks",
       "id": "docs_scene_pack_workbench_browser_verification"
     },
@@ -18495,8 +18528,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 136,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "webkit timeout-reason and loss-during-loading accounting regressions",
       "id": "docs_plans_2026_10_22_p3_execution_recovery_regressions"
     },
@@ -18510,7 +18543,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "hosted ci, pages, tag and release establish publication separately",
       "id": "docs_plans_2026_10_22_p3_execution_publication_identity"
     },
@@ -25704,7 +25737,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L83",
+      "source_location": "L106",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25715,7 +25748,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L81",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_license_inventory",
+      "target": "app_scripts_license_inventory_css_tools",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/license-inventory.mjs",
+      "source_location": "L104",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25726,7 +25770,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L80",
+      "source_location": "L103",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25737,7 +25781,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L31",
+      "source_location": "L52",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25748,7 +25792,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25759,7 +25803,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L85",
+      "source_location": "L108",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25770,7 +25814,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L24",
+      "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25781,7 +25825,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L82",
+      "source_location": "L105",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25792,7 +25836,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L40",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_license_inventory",
+      "target": "app_scripts_license_inventory_reviewedcsstool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/license-inventory.mjs",
+      "source_location": "L61",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25803,7 +25858,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L41",
+      "source_location": "L62",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25815,7 +25870,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25827,7 +25882,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory",
@@ -25840,7 +25895,31 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L59",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_license_inventory_reviewedcsstool",
+      "target": "app_scripts_license_inventory_css_tools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/license-inventory.mjs",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_license_inventory_walk",
+      "target": "app_scripts_license_inventory_reviewedcsstool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/scripts/license-inventory.mjs",
+      "source_location": "L80",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory_walk",
@@ -25851,7 +25930,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L58",
+      "source_location": "L79",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory_walk",
@@ -25863,7 +25942,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/license-inventory.mjs",
-      "source_location": "L61",
+      "source_location": "L82",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_license_inventory_walk",
@@ -27932,7 +28011,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-release.mjs",
-      "source_location": "L60",
+      "source_location": "L63",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_release",
@@ -27954,7 +28033,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-release.mjs",
-      "source_location": "L58",
+      "source_location": "L61",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_release",
@@ -43034,6 +43113,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/vite.config.ts",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_vite_config",
+      "target": "app_vite_config_generatebundle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/vite.config.ts",
       "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
@@ -49727,5 +49817,5 @@
       "source_file": "docs/plans/2026-10-19-scheduled-phases.md"
     }
   ],
-  "built_at_commit": "4f1fb9fb878b21515a615fbf312d549d257071d3"
+  "built_at_commit": "2281734e805a7146c871135ff8b6f210082dd2d9"
 }

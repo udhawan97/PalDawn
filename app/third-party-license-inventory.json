@@ -2,25 +2,12 @@
   "note": "PalDawn transitive license inventory. Deterministic; regenerate with `npm run licenses`. Policy: see scripts/license-inventory.mjs and docs/PLAN.md.",
   "counts": {
     "total": 95,
-    "allowed": 93,
-    "review": 2,
+    "allowed": 95,
+    "review": 0,
     "denied": 0
   },
   "denied": [],
-  "review": [
-    {
-      "name": "lightningcss",
-      "version": "1.33.0",
-      "license": "MPL-2.0",
-      "verdict": "review"
-    },
-    {
-      "name": "lightningcss-darwin-arm64",
-      "version": "1.33.0",
-      "license": "MPL-2.0",
-      "verdict": "review"
-    }
-  ],
+  "review": [],
   "allowed": [
     {
       "name": "@babel/runtime",
@@ -309,6 +296,20 @@
       "version": "3.3.0",
       "license": "MIT",
       "verdict": "allow"
+    },
+    {
+      "name": "lightningcss",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "verdict": "allow",
+      "note": "Reviewed for Vite build-only use. MPL-2.0 remains in force. See CREDITS.md for artifact and distribution checks."
+    },
+    {
+      "name": "lightningcss-darwin-arm64",
+      "version": "1.33.0",
+      "license": "MPL-2.0",
+      "verdict": "allow",
+      "note": "Reviewed for Vite build-only use. MPL-2.0 remains in force. See CREDITS.md for artifact and distribution checks."
     },
     {
       "name": "maath",

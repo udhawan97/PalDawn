@@ -400,11 +400,11 @@ END OF TERMS AND CONDITIONS
 
 ---
 
-## vite@8.2.1
+## vite@8.2.6
 
 - License (declared): MIT
-- Source artifact: https://registry.npmjs.org/vite/-/vite-8.2.1.tgz
-- Integrity: `sha512-EU/eS7BH3XROHh2YnBefjM6DBKA6ZeMZEYQbj7NLWg5wHYlhB8B/Mayd5XsgWq+NFYccDOTemRpdETWR6Ka/lw==`
+- Source artifact: https://registry.npmjs.org/vite/-/vite-8.2.6.tgz
+- Integrity: `sha512-+4YoQBpUCk8NeFrUV/sgmJA/5RFoj+IFkDazfvidLg/wrP8h1ujnCfg9+IS8TLPaP4O5BDPJehyi9mDSrrzezQ==`
 
 ```text
 # Vite core license

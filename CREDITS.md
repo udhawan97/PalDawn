@@ -18,20 +18,34 @@ texts in `app/THIRD_PARTY_LICENSES.md`.
 - @react-three/drei 10.7.8 — © Poimandres contributors — MIT — https://github.com/pmndrs/drei
 - @react-three/postprocessing 3.0.5 — © Poimandres contributors — MIT — https://github.com/pmndrs/react-postprocessing
 - zustand 5.0.15 — © Poimandres contributors — MIT — https://github.com/pmndrs/zustand
-- vite 8.2.1 — © VoidZero Inc. and Vite contributors — MIT — https://github.com/vitejs/vite
+- vite 8.2.6 — © VoidZero Inc. and Vite contributors — MIT — https://github.com/vitejs/vite
 - @vitejs/plugin-react 6.0.5 — © VoidZero Inc. and Vite contributors — MIT — https://github.com/vitejs/vite-plugin-react
 - typescript 7.0.2 — © Microsoft Corporation — Apache-2.0 — https://github.com/microsoft/TypeScript
 - @types/react 19.2.18, @types/react-dom 19.2.4, @types/node 26.2.0 — DefinitelyTyped contributors — MIT — https://github.com/DefinitelyTyped/DefinitelyTyped
 - @playwright/test 1.62.1 — © Microsoft Corporation and Playwright contributors — Apache-2.0 — test-only browser acceptance tooling — https://github.com/microsoft/playwright
 
-Transitive packages are covered by the preserved lockfile plus the denylist
-inventory (`app/third-party-license-inventory.json`; currently 95 packages,
-0 denied, regenerated on every gate).
-Notes: `webgl-constants@1.1.1` (via drei → detect-gpu) declares no
-license field but ships a verbatim MIT LICENSE in its published artifact
-(resolution evidence recorded in `app/scripts/license-inventory.mjs`);
-`lightningcss` (Vite build-time, MPL-2.0) is review-tier, build-tooling only,
-not bundled into shipped output.
+## Transitive dependency reviews
+
+`npm run licenses` in `app/` regenerates the [inventory](app/third-party-license-inventory.json).
+Installed bindings vary by platform. The published `webgl-constants@1.1.1`
+artifact (via drei → detect-gpu) supplies its missing license metadata through
+an MIT LICENSE file. The [scanner](app/scripts/license-inventory.mjs) records the evidence.
+
+Vite uses [Lightning CSS 1.33.0](https://github.com/parcel-bundler/lightningcss/tree/v1.33.0)
+by Devon Govett and contributors to process styles during the build.
+The review covers `lightningcss`, `lightningcss-darwin-arm64`,
+`lightningcss-linux-x64-gnu` and `lightningcss-linux-x64-musl` at that version.
+The four npm archives match the lockfile SHA-512 values. Their LICENSE files
+match the [upstream MPL 2.0](https://github.com/parcel-bundler/lightningcss/blob/v1.33.0/LICENSE)
+with SHA-256 `5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e`.
+
+This review covers build-only use under [Mozilla’s guidance, Q5](https://www.mozilla.org/en-US/MPL/2.0/FAQ/).
+Pages publishes `app/dist`. The stylesheet can contain generated CSS variable
+names such as `--lightningcss-light`. The build rejects Lightning CSS modules
+in browser chunks and the release checks reject native bindings in the public
+files. Source releases omit `node_modules`. Recheck distribution obligations
+before shipping any tool code. Different artifacts or runtime use require a
+fresh review. MPL-2.0 remains a review license for other packages.
 
 ## Used techniques from recorded dependencies
 

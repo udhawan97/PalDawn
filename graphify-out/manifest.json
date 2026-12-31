@@ -5,8 +5,8 @@
     "semantic_hash": ""
   },
   "app/scripts/license-inventory.mjs": {
-    "mtime": 1793300870.5308573,
-    "ast_hash": "75a6633aaa0b53427af22141e723c563",
+    "mtime": 1798718460.3527055,
+    "ast_hash": "e2d98b2f2d404d7f4b8fcbd357f59801",
     "semantic_hash": ""
   },
   "app/src/App.tsx": {
@@ -35,8 +35,8 @@
     "semantic_hash": "320c821fd038cc4496453e90afeb01ce"
   },
   "app/third-party-license-inventory.json": {
-    "mtime": 1797866791.0149438,
-    "ast_hash": "bf25c2a7c6b2a3aefe58b9a72dc9ea70",
+    "mtime": 1798718627.3797603,
+    "ast_hash": "45cb9790206caa03a98d9eff7158aab4",
     "semantic_hash": ""
   },
   "app/tsconfig.app.json": {
@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "app/vite.config.ts": {
-    "mtime": 1793300870.5609725,
-    "ast_hash": "2bad50ef3e2d3b7ad566d33a6fee73c5",
+    "mtime": 1798718497.230818,
+    "ast_hash": "6d45997d07695462a6f4831032c0a9dd",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/ccbync-asset.json": {
@@ -159,11 +159,6 @@
     "ast_hash": "84dcb51a6eefc346795703b4a196c2ef",
     "semantic_hash": "84dcb51a6eefc346795703b4a196c2ef"
   },
-  "pipeline/provenance/records/npm--vite--8.2.1.json": {
-    "mtime": 1793300870.6228485,
-    "ast_hash": "914028856fe86d69b33259bac5547a56",
-    "semantic_hash": "914028856fe86d69b33259bac5547a56"
-  },
   "pipeline/provenance/records/npm--vitejs-plugin-react--6.0.5.json": {
     "mtime": 1793300870.6230164,
     "ast_hash": "cffb39927377d6870e85274ebc760f3f",
@@ -225,13 +220,13 @@
     "semantic_hash": "d1b125a673df960b89167d76f3b71153"
   },
   "CREDITS.md": {
-    "mtime": 1793300870.5071902,
-    "ast_hash": "7200d26120637b42d500ab619969cd2e",
+    "mtime": 1798718580.5471003,
+    "ast_hash": "3b6e4dde997a14d7ebc14dfe52f8f39d",
     "semantic_hash": ""
   },
   "NOTICE.md": {
-    "mtime": 1793300870.5077226,
-    "ast_hash": "ede052efa2da64425a29bb753956b844",
+    "mtime": 1798718580.5755424,
+    "ast_hash": "309a7294009689899f00855aeed14a94",
     "semantic_hash": ""
   },
   "README.md": {
@@ -245,8 +240,8 @@
     "semantic_hash": "797560cf151a8515458a752de147fc5c"
   },
   "app/THIRD_PARTY_LICENSES.md": {
-    "mtime": 1793300870.5093324,
-    "ast_hash": "55557805c093f00b3145a514f5a3f038",
+    "mtime": 1798718580.6040034,
+    "ast_hash": "aa6988d09c8e8e03312d0154a5506820",
     "semantic_hash": ""
   },
   "app/index.html": {
@@ -380,8 +375,8 @@
     "semantic_hash": ""
   },
   "app/scripts/test-release.mjs": {
-    "mtime": 1793300870.53686,
-    "ast_hash": "b9820fc4b24044eee1b1abaca5bf5053",
+    "mtime": 1798718497.2620847,
+    "ast_hash": "6a11e096fd439409ea1d0c6428dd2976",
     "semantic_hash": ""
   },
   "app/src/data/p0-journey.json": {
@@ -1210,8 +1205,8 @@
     "semantic_hash": ""
   },
   "app/scripts/test-export-license-boundaries.mjs": {
-    "mtime": 1793300870.5338933,
-    "ast_hash": "da0244e545898d33c89d4cffb26cec6d",
+    "mtime": 1798718497.294291,
+    "ast_hash": "c268e5b4c73fd8ba2747d3b533fbe676",
     "semantic_hash": ""
   },
   "app/tests/review-reader-feedback.spec.mjs": {
@@ -1417,6 +1412,11 @@
   "app/tests/review-pwa-retry-focus.spec.mjs": {
     "mtime": 1793307314.1110744,
     "ast_hash": "3553050ea6516769392d02441c22ea05",
+    "semantic_hash": ""
+  },
+  "pipeline/provenance/records/npm--vite--8.2.6.json": {
+    "mtime": 1798718598.450318,
+    "ast_hash": "82b65be0d75f64456bbd38f6cd59ed13",
     "semantic_hash": ""
   }
 }

@@ -85,15 +85,49 @@ try {
   for (const filename of ['license-inventory.mjs', 'license-policy.mjs']) {
     await copyFile(new URL(`scripts/${filename}`, ROOT), join(fixture, 'scripts', filename))
   }
+  const lock = JSON.parse(await readFile(new URL('package-lock.json', ROOT), 'utf8'))
+  await writeFile(join(fixture, 'package-lock.json'), JSON.stringify(lock))
+  const runInventory = async (status) => {
+    const result = spawnSync(process.execPath, [join(fixture, 'scripts', 'license-inventory.mjs')], { encoding: 'utf8', timeout: 10_000 })
+    assert.equal(result.status, status, result.stderr)
+    return JSON.parse(await readFile(join(fixture, 'third-party-license-inventory.json'), 'utf8'))
+  }
   for (const [license, expected] of cases) {
     assert.equal(classifyLicenseExpression(license), expected, license)
     await writeFile(join(fixture, 'node_modules', 'fictional-license-fixture', 'package.json'), JSON.stringify({ name: 'fictional-license-fixture', version: '1.0.0', license }))
-    const result = spawnSync(process.execPath, [join(fixture, 'scripts', 'license-inventory.mjs')], { encoding: 'utf8', timeout: 10_000 })
-    assert.equal(result.status, expected === 'deny' ? 1 : 0, `${license}: ${result.stderr}`)
-    const inventory = JSON.parse(await readFile(join(fixture, 'third-party-license-inventory.json'), 'utf8'))
+    const inventory = await runInventory(expected === 'deny' ? 1 : 0)
     const entries = [...inventory.allowed, ...inventory.review, ...inventory.denied]
     assert.equal(entries.length, 1)
     assert.equal(entries[0].verdict, expected, license)
   }
+
+  await rm(join(fixture, 'node_modules', 'fictional-license-fixture'), { recursive: true })
+  const names = ['lightningcss', 'lightningcss-darwin-arm64', 'lightningcss-linux-x64-gnu', 'lightningcss-linux-x64-musl']
+  for (const name of names) {
+    const dir = join(fixture, 'node_modules', name)
+    await mkdir(dir)
+    await writeFile(join(dir, 'package.json'), JSON.stringify({ name, version: '1.33.0', license: 'MPL-2.0' }))
+    await copyFile(new URL('node_modules/lightningcss/LICENSE', ROOT), join(dir, 'LICENSE'))
+  }
+  const checkBuildTools = async (verdict) => {
+    const inventory = await runInventory(0)
+    for (const name of names) {
+      const entry = inventory[verdict].find(e => e.name === name)
+      assert.equal(entry?.license, 'MPL-2.0', name)
+      if (verdict === 'allowed') assert.match(entry.note, /build-only/i)
+    }
+  }
+  await checkBuildTools('allowed')
+  const nested = join(fixture, 'node_modules', 'lightningcss', 'node_modules', 'lightningcss')
+  await mkdir(nested, { recursive: true })
+  await writeFile(join(nested, 'package.json'), JSON.stringify({ name: 'lightningcss', version: '1.33.0', license: 'UNKNOWN' }))
+  assert.equal((await runInventory(1)).denied[0].name, 'lightningcss')
+  await rm(nested, { recursive: true })
+  lock.packages['node_modules/lightningcss'].dev = false
+  lock.packages['node_modules/lightningcss-linux-x64-gnu'].integrity = 'sha512-changed'
+  lock.packages['node_modules/lightningcss-linux-x64-musl'].version = '1.33.1'
+  await writeFile(join(fixture, 'package-lock.json'), JSON.stringify(lock))
+  await writeFile(join(fixture, 'node_modules', 'lightningcss-darwin-arm64', 'LICENSE'), 'different text')
+  await checkBuildTools('review')
 } finally { await rm(fixture, { recursive: true, force: true }) }
-console.log(`export/license boundaries: literal typed/imported First Light and Atlas notes (LF/CRLF/CR) · count-only diagnostics · ${cases.length} real inventory-interface fixtures`)
+console.log(`export/license boundaries: literal typed/imported First Light and Atlas notes (LF/CRLF/CR) · count-only diagnostics · ${cases.length} license expressions · four build-only packages and drift checks`)

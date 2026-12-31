@@ -51,6 +51,9 @@ assert.match(source, /'completion-summary'/)
 assert.match(source, /aria-live="polite"/)
 
 const distHtml = read('dist/index.html')
+for (const path of readdirSync(new URL('dist', ROOT), { recursive: true })) {
+  assert.doesNotMatch(path, /lightningcss|\.node$|(?:^|[/\\])node_modules(?:[/\\]|$)/i, 'Do not publish build tools or native bindings')
+}
 assert.match(distHtml, /PalDawn — Mechanism Lens/)
 assert.doesNotMatch(distHtml, /\/src\/main\.tsx/, 'production HTML must not reference source modules')
 
