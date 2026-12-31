@@ -211,8 +211,12 @@ test('Anatomy replacement and clear remain authoritative after view changes', as
   expect(await page.evaluate(key => localStorage.getItem(key), STUDY_KEY)).toBeNull()
 })
 
-test('a condition structure opens the matching Anatomy reference and returns to the pathway', async ({ page }) => {
-  // Hosted WebKit can exhaust the test budget before Back finishes. Log each boundary before a timeout can discard it.
+test('a condition structure opens the matching Anatomy reference and returns to the pathway', async ({ page, browserName }) => {
+  // Switching 3D references alone took 50s on Linux WebKit. Keep each action bounded while allowing time for Back.
+  if (browserName === 'webkit' && process.platform === 'linux') {
+    test.setTimeout(120_000)
+    page.setDefaultTimeout(60_000)
+  }
   const start = performance.now()
   const mark = step => { if (process.env.CI) console.info(`Anatomy ${step}: ${Math.round(performance.now() - start)}ms`) }
   await page.goto('./?study=journeys#atlas/lower-respiratory-infection/arrival?part=lungs')
@@ -224,9 +228,11 @@ test('a condition structure opens the matching Anatomy reference and returns to 
 
   mark('lungs opened')
   await page.getByRole('button', { name: 'Female reference', exact: true }).click()
+  mark('Female click returned')
   await expect(page.getByText(/HRA:VH_F_lungs/)).toBeVisible()
   mark('female reference')
   await page.getByRole('button', { name: 'Male reference', exact: true }).click()
+  mark('Male click returned')
   await expect(page.getByText(/FMA7309/)).toBeVisible()
 
   mark('male reference, starting Back')
