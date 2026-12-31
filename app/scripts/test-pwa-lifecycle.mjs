@@ -124,7 +124,11 @@ async function runActivationOutcomeTests() {
     'missing', 'malformed', 'wrong-id', 'wrong-tabs', 'open', 'read', 'claim',
     'enumerate-1', 'enumerate-2', 'enumerate-3', 'enumerate-4', 'join-during-delete',
     'marker-delete', 'marker-gone', 'closed-peer', 'skip-and-delete', 'restart',
-    'reload-cleanup', 'reload-changed', 'reload-busy',
+    'reload-cleanup', 'reload-changed', 'reload-busy', 'reload-marker-delete',
+    'join-reject', 'join-gone', 'join-cleanup',
+    'restart-join-reject', 'restart-join-gone', 'restart-join-cleanup',
+    'reload-join-reject', 'reload-join-gone', 'reload-join-cleanup',
+    'delete-and-scan',
   ]) {
     const requestId = 'prepared'
     const scope = 'https://example.test/PalDawn/'
@@ -165,7 +169,9 @@ async function runActivationOutcomeTests() {
       delete: async () => {
         fail('marker-delete')
         fail('skip-and-delete')
-        if (fault === 'join-during-delete') count = 3
+        if (fault.endsWith('join-reject') || fault.endsWith('join-gone') || fault === 'join-during-delete') count = 3
+        if (fault.endsWith('join-reject') || fault === 'reload-marker-delete' || fault === 'delete-and-scan') throw new Error('marker delete')
+        if (fault.endsWith('join-gone')) return false
         if (fault === 'marker-gone' || !marker) return false
         marker = null
         return true
@@ -176,6 +182,7 @@ async function runActivationOutcomeTests() {
       caches: {
         open: async () => { fail('open'); return cache },
         keys: async () => {
+          if (fault.endsWith('join-cleanup')) { count = 3; throw new Error('cleanup') }
           if (fault === 'reload-cleanup' || fault === 'closed-peer') throw new Error('cleanup')
           if (fault === 'reload-changed') count = 3
           if (fault === 'reload-busy') {
@@ -193,6 +200,7 @@ async function runActivationOutcomeTests() {
           claim: async () => fail('claim'),
           matchAll: async () => {
             if (activating) fail('enumerate-' + (++scans))
+            if (fault === 'delete-and-scan' && scans === 4) throw new Error('final scan')
             return clients.slice(0, count)
           },
         },
@@ -204,9 +212,12 @@ async function runActivationOutcomeTests() {
     } else {
       await request('PALDAWN_REQUEST_UPDATE')
       assert.ok(activating, fault)
-      if (fault === 'restart') loadWorker()
+      if (fault.startsWith('restart')) loadWorker()
       if (fault !== 'skip-and-delete') await dispatch('activate')
     }
+    if (fault.includes('join-')) assert.equal(count, 3, fault)
+    if (fault === 'delete-and-scan') assert.equal(scans, 4, fault)
+    if (fault.endsWith('join-cleanup') && !fault.startsWith('reload-')) assert.equal(marker.requestId, requestId, fault)
     if (fault === 'reload-busy') {
       assert.deepEqual(messages[0].filter(event => event.requestId === 'overlap').map(event => event.reason), ['busy', 'busy'])
     }
@@ -215,12 +226,13 @@ async function runActivationOutcomeTests() {
       const success = fault === 'restart' || fault === 'reload-busy'
       const terminal = success ? { type: 'PALDAWN_UPDATE_ACTIVATED', requestId } : {
         type: 'PALDAWN_UPDATE_BLOCKED', requestId,
-        reason: ['join-during-delete', 'reload-changed', 'wrong-tabs'].includes(fault) ? 'changed' : 'failed',
+        reason: ['join-during-delete', 'reload-join-gone', 'reload-changed', 'wrong-tabs'].includes(fault) ? 'changed' : 'failed',
       }
       assert.deepEqual(own.filter(event => ['PALDAWN_UPDATE_BLOCKED', 'PALDAWN_UPDATE_ACTIVATED'].includes(event.type)), [terminal], fault)
       const joined = received === messages[2]
       assert.equal(own.at(-2).type, joined ? 'PALDAWN_UPDATE_JOINED' : 'PALDAWN_UPDATE_COMMITTED', fault)
       if (joined) assert.ok(!own.some(event => event.type === 'PALDAWN_UPDATE_COMMITTED'), fault)
+      if (joined && fault.includes('join-')) assert.deepEqual(own, [{ type: 'PALDAWN_UPDATE_JOINED', requestId }, terminal], fault)
       assert.deepEqual(own.at(-1), terminal, fault)
       assert.ok(received.every(event => event.requestId === requestId || (fault === 'reload-busy' && event.reason === 'busy')), fault)
     }

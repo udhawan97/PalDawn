@@ -202,15 +202,18 @@ const blockCommitted = async (requestId, reason, clients) => {
 
 // No asynchronous work between the final membership check and the reload signal.
 const finishCommitted = async (requestId, prepared, cache, markerRequired) => {
-  await deleteStalePalDawnCaches()
-  const removed = await cache.delete(UPDATE_REQUEST_URL)
-  if (markerRequired && !removed) {
-    await blockCommitted(requestId, 'failed', prepared)
-    return
+  let cleanupFailed
+  try {
+    await deleteStalePalDawnCaches()
+    const removed = await cache.delete(UPDATE_REQUEST_URL)
+    cleanupFailed = markerRequired && !removed
+  } catch {
+    cleanupFailed = true
   }
+  // A tab can join during cleanup even when deletion fails.
   const current = await scopedWindows()
-  if (!sameClientIds(current, prepared.map(client => client.id))) {
-    await blockCommitted(requestId, 'changed', mergeClients(prepared, current))
+  if (cleanupFailed || !sameClientIds(current, prepared.map(client => client.id))) {
+    await blockCommitted(requestId, cleanupFailed ? 'failed' : 'changed', mergeClients(prepared, current))
     return
   }
   broadcast(current, { type: UPDATE_ACTIVATED_MESSAGE, requestId })
