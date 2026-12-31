@@ -234,36 +234,38 @@ test('a condition structure opens the matching Anatomy reference and returns to 
   if (process.platform === 'linux') {
     test.setTimeout(120_000)
     page.setDefaultTimeout(60_000)
-    await page.emulateMedia({ reducedMotion: 'reduce' })
-    // Select Standard detail before the first mesh batch starts high-detail shadow passes.
-    await page.route('**/anatomy/models/atlas.json', async route => {
-      await page.getByRole('button', { name: 'Standard detail', exact: true }).waitFor()
-      await route.continue()
-    }, { times: 1 })
   }
   const inventory = page.locator('.study-stage-top')
   const expectAtlas = process.platform === 'linux' ? expect.configure({ timeout: 60_000 }) : expect
+  const expectHighDetail = async () => {
+    // The inventory can arrive long before the first complete frame.
+    await page.locator('.study-stage canvas').waitFor({ state: 'visible' })
+    await expectAtlas(page.getByRole('button', { name: 'High detail', exact: true })).toHaveAttribute('aria-pressed', 'true')
+    await expectAtlas(page.getByRole('button', { name: 'Guided tour', exact: true })).toBeEnabled()
+  }
   const start = performance.now()
   const mark = step => { if (process.env.CI) console.info(`Anatomy ${step}: ${Math.round(performance.now() - start)}ms`) }
   await page.goto('./?study=journeys#atlas/lower-respiratory-infection/arrival?part=lungs')
   await expect(page.getByRole('heading', { name: 'Lower respiratory infection' })).toBeVisible()
 
   await page.getByRole('button', { name: 'Explore lungs in Anatomy Lab ↗' }).click()
-  if (process.platform === 'linux') await page.getByRole('button', { name: 'High detail', exact: true }).click()
   await expectAtlas(inventory).toContainText(/[1-9].* MESHES \/ MALE/)
   await expectAtlas(page.getByRole('heading', { name: 'right lung', exact: true })).toBeVisible()
   await expectAtlas(page.getByText(/FMA7309/)).toBeVisible()
+  await expectHighDetail()
 
   mark('lungs opened')
   await page.getByRole('button', { name: 'Female reference', exact: true }).click()
   mark('Female click returned')
   await expectAtlas(inventory).toContainText(/[1-9].* MESHES \/ FEMALE/)
   await expectAtlas(page.getByText(/HRA:VH_F_lungs/)).toBeVisible()
+  await expectHighDetail()
   mark('female reference')
   await page.getByRole('button', { name: 'Male reference', exact: true }).click()
   mark('Male click returned')
   await expectAtlas(inventory).toContainText(/[1-9].* MESHES \/ MALE/)
   await expectAtlas(page.getByText(/FMA7309/)).toBeVisible()
+  await expectHighDetail()
 
   mark('male reference, starting Back')
   await page.getByRole('button', { name: /Back to PalDawn/ }).click()
