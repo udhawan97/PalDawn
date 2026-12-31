@@ -455,8 +455,8 @@
     "semantic_hash": ""
   },
   "app/public/sw.js": {
-    "mtime": 1797871038.6715212,
-    "ast_hash": "8e2465df643eb398137ad2e2148e3e81",
+    "mtime": 1798697677.3482141,
+    "ast_hash": "44c391270e4372ef72d0c574157f1541",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-plus.mjs": {
@@ -790,8 +790,8 @@
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-lifecycle.mjs": {
-    "mtime": 1797871011.8350987,
-    "ast_hash": "131d469055a71cb44fca6b4dde4c8876",
+    "mtime": 1798697668.1737435,
+    "ast_hash": "47bf3fb634fef8068f4ad63021dc4a69",
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-browser-lifecycle.mjs": {
@@ -1300,13 +1300,13 @@
     "semantic_hash": ""
   },
   "docs/plans/2026-10-19-scheduled-phases.md": {
-    "mtime": 1798267863.9883654,
-    "ast_hash": "1007a85e686518e03d69dc272c5ecb3a",
+    "mtime": 1798698076.634149,
+    "ast_hash": "af1aa08b1659866980a41b4d0580b7da",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-execution-record.md": {
-    "mtime": 1798267863.7608588,
-    "ast_hash": "8c0c11cad467159d3bc5af1cc707692f",
+    "mtime": 1798698076.6699286,
+    "ast_hash": "7ea3b7e319dc9af3526dbbfec876ac3e",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-next-phases-review.md": {

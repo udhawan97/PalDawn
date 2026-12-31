@@ -451,3 +451,37 @@ timings if WebKit fails again. The PR remains the handoff for final checks
 and ownership. Independent approval is required before integration. No
 clinical, device, native download, deployment or release acceptance is implied.
 To roll back these tests, revert the test revision and refresh the graph.
+
+### Late tabs during cleanup
+
+On December 31, 2026, CAPO resumed the existing [draft #3](https://github.com/udhawan97/PalDawn/pull/3)
+at `7c91f62163d9037871d1cb4376c20c3646ed7a58` against main
+`e608d836366e63bcc0e430d352449f6325a027ab`. A third tab opened during
+cleanup missed the copy prompt when marker deletion failed. Chromium
+and WebKit reproduced the missing prompt with a synthetic unsaved note.
+The note remained selectable.
+
+[The worker fix](https://github.com/udhawan97/PalDawn/commit/1af5399d9d83ad2872ec383bfcc9f84fe7bd1179)
+has app tree `3afb053d6a824955eb5b79efb98d78734d178159`. Cleanup now
+checks for newly opened windows even on failure. Only prepared clients
+receive the commit message. A failed scan still blocks reload.
+
+- Two planning rounds covered evidence, coverage, risk and outcome.
+  The review added explicit active reload, failed scan and keyboard checks.
+  The new cases in `app/scripts/test-pwa-lifecycle.mjs` failed on the
+  baseline and passed with the fix, including worker restart.
+- On macOS with Node 24, `npm test`, provenance, the graphics build and
+  `npm run pwa:test:browser` passed. The license inventory denied no
+  packages and flagged two Lightning CSS entries for review.
+- All 30 cases in `tests/review-update-cleanup.spec.mjs` passed on each
+  of `/` and `/PalDawn/` across Chromium 151 and WebKit 26.5. A separate
+  active-worker test held marker deletion until a third tab opened. Both
+  engines passed both outcomes. The first two tabs stayed protected, and
+  the third offered keyboard access to copy the draft without reloading
+  or changing saved data. Safari 26.5.2 also showed the expected dialogs
+  on rejection in three same-origin frames.
+
+Check the new Linux run before integration. The [previous app job](https://github.com/udhawan97/PalDawn/actions/runs/51911735003/job/160498354747)
+failed the WebKit 3D playback timing check. Its limits are unchanged.
+Independent review, installed-app acceptance and publication remain open.
+To roll back, revert the worker and test commit and refresh the graph.
