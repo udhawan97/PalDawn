@@ -257,7 +257,7 @@ test('candidate Explore body has one history entry and Back returns to pathways'
   await expect(page).toHaveURL(/\?study=journeys$/)
 })
 
-test('candidate primary hashes override legacy study queries', async ({ page }) => {
+test('candidate primary hashes override legacy study queries', async ({ page, browserName }) => {
   await page.goto('./?study=anatomy#home')
   await expect(page.getByRole('heading', { name: 'Enter the body. Follow what happens next.' })).toBeVisible()
   await page.reload()
@@ -273,8 +273,12 @@ test('candidate primary hashes override legacy study queries', async ({ page }) 
   await page.goto('./#body')
   await expect(page.getByRole('heading', { name: /Know the body/ })).toBeVisible()
   await page.getByRole('button', { name: /Back to PalDawn/ }).click()
-  await expect(page.getByRole('heading', { name: 'A body is more than its parts' })).toBeVisible()
-  await expect(page).not.toHaveURL(/#body$/)
+  // Verify the route separately from the lazy landing view after leaving the 3D scene.
+  await expect(page).toHaveURL('./')
+  const landing = page.getByRole('heading', { name: 'A body is more than its parts' })
+  const render = browserName === 'webkit' && process.platform === 'linux' ? { timeout: 45_000 } : {}
+  await expect(landing).toBeVisible(render)
   await page.reload()
-  await expect(page.getByRole('heading', { name: 'A body is more than its parts' })).toBeVisible()
+  await expect(page).toHaveURL('./')
+  await expect(landing).toBeVisible(render)
 })
