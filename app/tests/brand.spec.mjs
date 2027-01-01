@@ -25,9 +25,8 @@ test('the living mark is visible and honors reduced motion', async ({ page, cont
   await expect(mark).toHaveAttribute('src', /icon-static\.svg$/)
   await expect(page.locator('link[rel="icon"]')).toHaveAttribute('href', /icon-static\.svg$/)
   await expect(page.locator('.flight-ui')).toHaveAttribute('data-reduced-motion', 'true')
-  const appSignalMotion = await page.locator('.intro-brand-route i').evaluate((element) => getComputedStyle(element, '::after').animationName)
-  expect(appSignalMotion).toBe('none')
   await expect(page.locator('.intro')).toHaveCSS('animation-name', 'none')
+  await expect(page.locator('.anatomy-figure')).toHaveCSS('animation-name', 'none')
 
   await page.addInitScript(() => {
     const getContext = HTMLCanvasElement.prototype.getContext
@@ -37,6 +36,8 @@ test('the living mark is visible and honors reduced motion', async ({ page, cont
     }
   })
   await page.reload()
+  await expect(page.getByRole('img', { name: /^Lungs\./ })).toBeVisible()
+  await page.getByRole('button', { name: 'Enter step mode' }).click()
   await expect(page.locator('.fallback-brand-icon')).toHaveAttribute('src', /icon-static\.svg$/)
 })
 
@@ -44,8 +45,11 @@ test('the living-instrument contract reaches the intro and install surfaces', as
   await page.goto('./')
 
   await expect(page.getByRole('heading', { level: 1 })).toHaveAccessibleName('Enter the body. Follow what happens next.')
-  await expect(page.locator('.intro-brand-route')).toBeVisible()
-  await expect(page.getByText(/The 3D body is a conceptual learning map, not reviewed anatomy\./)).toBeVisible()
+  const home = page.getByRole('main')
+  await expect(home.getByRole('combobox', { name: 'Choose an organ' })).toHaveValue('lungs')
+  await expect(home.getByRole('img', { name: /^Lungs\. Trachea/ })).toBeVisible()
+  await expect(home.getByRole('link', { name: /Anatomy source/ })).toHaveAttribute('href', /^https:\/\/www\.nhlbi\.nih\.gov\//)
+  await expect(page.locator('.safety-line')).toContainText(/Education only.*unreviewed/)
 
   const tokens = await page.evaluate(() => {
     const style = getComputedStyle(document.documentElement)
@@ -68,10 +72,11 @@ test('the living-instrument contract reaches the intro and install surfaces', as
   ]))
 
   await page.emulateMedia({ reducedMotion: 'reduce' })
-  const signalMotion = await page.locator('.intro-brand-route i').evaluate((element) => getComputedStyle(element, '::after').animationIterationCount)
-  expect(signalMotion).toBe('1')
+  const repeating = await home.evaluate(element => element.getAnimations({ subtree: true })
+    .some(animation => animation.effect?.getTiming().iterations > 1))
+  expect(repeating, 'reduced motion prevents looping animations').toBe(false)
 
-  const hiddenLandingFrames = await page.locator('.intro, .top-diseases').evaluateAll((elements) =>
+  const hiddenLandingFrames = await page.locator('.intro, .anatomy-figure, .top-diseases').evaluateAll((elements) =>
     elements.flatMap((element) => element.getAnimations().flatMap((animation) =>
       animation.effect?.getKeyframes().filter((frame) => Number(frame.opacity) < 1) ?? [],
     )),
@@ -100,15 +105,13 @@ test('system notices stay collapsed until requested', async ({ page }) => {
     const mastheadBox = await page.locator('.masthead').boundingBox()
     const wordmarkBox = await page.locator('.wordmark').boundingBox()
     const utilityBox = await page.locator('.utility-nav').boundingBox()
-    const introBox = await page.locator('.intro').boundingBox()
-    const diseasesBox = await page.locator('.top-diseases').boundingBox()
+    const homeBox = await page.locator('.atlas-home').boundingBox()
     expect(summaryBox.height, `${label} summary target height`).toBeGreaterThanOrEqual(44)
     expect(summaryBox.y, `${label} summary inside masthead top`).toBeGreaterThanOrEqual(mastheadBox.y)
     expect(summaryBox.y + summaryBox.height, `${label} summary inside masthead bottom`).toBeLessThanOrEqual(mastheadBox.y + mastheadBox.height)
     expect(overlapArea(summaryBox, wordmarkBox), `${label} summary clear of wordmark`).toBe(0)
     expect(overlapArea(summaryBox, utilityBox), `${label} summary clear of utility navigation`).toBe(0)
-    expect(overlapArea(summaryBox, introBox), `${label} summary clear of intro`).toBe(0)
-    expect(overlapArea(summaryBox, diseasesBox), `${label} summary clear of disease rail`).toBe(0)
+    expect(overlapArea(summaryBox, homeBox), `${label} summary clear of the scrollable atlas`).toBe(0)
     if (viewport.height > viewport.width && viewport.width <= 600) {
       expect(summaryBox.x - (wordmarkBox.x + wordmarkBox.width), `${label} wordmark-to-summary reserve`).toBeGreaterThanOrEqual(4)
       expect(utilityBox.x - (summaryBox.x + summaryBox.width), `${label} summary-to-utility reserve`).toBeGreaterThanOrEqual(8)
@@ -264,6 +267,32 @@ test('system notices stay collapsed until requested', async ({ page }) => {
   await expect(page.locator('.system-banner-update-ready')).toBeHidden()
 })
 
+async function checkHomeLayout(page, viewport) {
+  const label = `${viewport.width}x${viewport.height}`
+  const home = page.locator('.atlas-home')
+  const safety = page.locator('.safety-line')
+  await expect(safety).toBeInViewport({ ratio: 1 })
+  const geometry = await home.evaluate(element => {
+    const rect = selector => document.querySelector(selector).getBoundingClientRect()
+    const panels = [...element.children].map(panel => panel.getBoundingClientRect())
+    return {
+      mastheadBottom: rect('.masthead').bottom,
+      top: element.getBoundingClientRect().top,
+      bottom: element.getBoundingClientRect().bottom,
+      safetyTop: rect('.safety-line').top,
+      safetySize: parseFloat(getComputedStyle(document.querySelector('.safety-line')).fontSize),
+      overflow: Math.max(...[element, ...element.children].map(node => node.scrollWidth - node.clientWidth)),
+      overlaps: panels.some((a, i) => panels.slice(i + 1).some(b =>
+        a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top)),
+    }
+  })
+  expect.soft(geometry.top, `${label} home starts below navigation`).toBeGreaterThanOrEqual(geometry.mastheadBottom - 1)
+  expect.soft(geometry.bottom, `${label} home scrolls above safety`).toBeLessThanOrEqual(geometry.safetyTop + 1)
+  expect.soft(geometry.safetySize, `${label} education notice font size`).toBeGreaterThanOrEqual(12)
+  expect.soft(geometry.overflow, `${label} no horizontal scrolling within home`).toBeLessThanOrEqual(1)
+  expect.soft(geometry.overlaps, `${label} illustration, introduction and disease index are separate`).toBe(false)
+}
+
 const introViewports = [
   { width: 320, height: 568 },
   { width: 320, height: 812 },
@@ -327,12 +356,12 @@ for (const viewport of introViewports) {
     await page.goto('./')
     await useFallbackHeadingFont(page)
     await expect(page.locator('.brand-icon')).toBeVisible()
-    await page.locator('.intro, .top-diseases').evaluateAll(async (elements) => {
+    await page.locator('.intro, .anatomy-figure, .top-diseases').evaluateAll(async (elements) => {
       await Promise.all(elements.flatMap((element) => element.getAnimations()).map((animation) => animation.finished))
     })
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)
     expect(overflow, `${viewport.width}x${viewport.height} horizontal overflow`).toBeLessThanOrEqual(1)
-    const controls = page.locator('.wordmark:visible, .utility-nav .text-button:visible, .intro:visible, .top-diseases:visible')
+    const controls = page.locator('.wordmark:visible, .utility-nav .text-button:visible, .intro:visible, .anatomy-figure:visible, .top-diseases:visible')
     const bounds = await controls.evaluateAll((elements) => elements.map((element) => {
       const box = element.getBoundingClientRect()
       return { label: element.textContent?.trim(), left: box.left, right: box.right }
@@ -342,47 +371,22 @@ for (const viewport of introViewports) {
       expect(box.right, `${viewport.width}px ${box.label} right edge`).toBeLessThanOrEqual(viewport.width)
     }
 
-    const targetHeights = await page.locator('.intro-actions button:visible').evaluateAll((buttons) =>
-      buttons.map((button) => {
-        const box = button.getBoundingClientRect()
-        return { label: button.textContent?.trim(), top: box.top, bottom: box.bottom, height: box.height, inViewport: box.bottom > 0 && box.top < innerHeight }
-      }),
-    )
-    const safetyTop = await page.locator('.safety-line').evaluate((element) => element.getBoundingClientRect().top)
+    await checkHomeLayout(page, viewport)
+    const targetHeights = await page.locator('.intro button:visible, .top-diseases ol button:visible').evaluateAll(buttons =>
+      buttons.map(button => ({ label: button.textContent.trim(), height: button.getBoundingClientRect().height })))
+    expect(targetHeights.length).toBeGreaterThan(0)
     for (const target of targetHeights) {
       expect(target.height, `${viewport.width}x${viewport.height} ${target.label} target height`).toBeGreaterThanOrEqual(44)
     }
-    const compactLandscape = viewport.width > viewport.height
-      && (viewport.height <= 560 || (viewport.height <= 575 && viewport.width <= 820))
-    if (compactLandscape) {
-      const boundary = page.locator('.synthetic-stamp')
-      await expect(boundary, `${viewport.width}x${viewport.height} conceptual boundary`).toBeVisible()
-      const boundaryFontSize = await boundary.evaluate((element) => Number.parseFloat(getComputedStyle(element).fontSize))
-      expect(boundaryFontSize, `${viewport.width}x${viewport.height} conceptual boundary font size`).toBeGreaterThanOrEqual(12)
-    }
 
-    const mastheadBottom = await page.locator('.masthead').evaluate((element) => element.getBoundingClientRect().bottom)
-    const panels = await page.evaluate(() => {
-      const intro = document.querySelector('.intro').getBoundingClientRect()
-      const diseases = document.querySelector('.top-diseases').getBoundingClientRect()
-      return {
-        intro: { top: intro.top, right: intro.right, bottom: intro.bottom, left: intro.left },
-        diseaseTop: diseases.top,
-        overlap: {
-          width: Math.max(0, Math.min(intro.right, diseases.right) - Math.max(intro.left, diseases.left)),
-          height: Math.max(0, Math.min(intro.bottom, diseases.bottom) - Math.max(intro.top, diseases.top)),
-        },
-      }
-    })
-    expect(panels.intro.top, `${viewport.width}x${viewport.height} intro below masthead`).toBeGreaterThanOrEqual(mastheadBottom - 1)
-    expect(panels.intro.bottom, `${viewport.width}x${viewport.height} intro above safety`).toBeLessThanOrEqual(safetyTop)
-    if (compactLandscape) {
-      expect(safetyTop - panels.intro.bottom, `${viewport.width}x${viewport.height} intro-to-safety reserve`).toBeGreaterThanOrEqual(4)
-    }
-    expect(panels.overlap.width * panels.overlap.height, `${viewport.width}x${viewport.height} intro clear of disease rail`).toBe(0)
-    if (viewport.width <= 540 && viewport.height >= 681 && viewport.height > viewport.width) {
-      expect(panels.diseaseTop - panels.intro.bottom, `${viewport.width}x${viewport.height} intro-to-disease reserve`).toBeGreaterThanOrEqual(8)
-    }
+    // The mobile layout scrolls from the drawing to the introduction and then to the disease list.
+    const trachea = page.locator('.plate-labels').filter({ hasText: 'Trachea' })
+    await page.getByRole('button', { name: 'Hide labels' }).click()
+    await expect(trachea).toHaveCSS('display', 'none')
+    await page.getByRole('button', { name: 'Show labels' }).click()
+    await expect(trachea).toBeVisible()
+    await page.getByRole('button', { name: 'Open lung infection' }).click({ trial: true })
+    await page.locator('.top-diseases ol button').last().click({ trial: true })
   })
 }
 
@@ -438,53 +442,20 @@ test('a saved voyage keeps resume controls inside constrained landscape layouts'
     await page.setViewportSize(viewport)
     await page.goto('./')
     await useFallbackHeadingFont(page)
-    await page.locator('.intro, .top-diseases').evaluateAll(async (elements) => {
+    await page.locator('.intro, .anatomy-figure, .top-diseases').evaluateAll(async (elements) => {
       await Promise.all(elements.flatMap((element) => element.getAnimations()).map((animation) => animation.finished))
     })
     const resume = page.getByRole('button', { name: 'Resume at Approach' })
     await expect(resume).toBeVisible()
-    await resume.scrollIntoViewIfNeeded()
+    await resume.evaluate(button => button.scrollIntoView({ block: 'center' }))
 
-    const geometry = await page.evaluate(() => {
-      const rect = (selector) => {
-        const box = document.querySelector(selector).getBoundingClientRect()
-        return { top: box.top, right: box.right, bottom: box.bottom, left: box.left }
-      }
-      const intro = rect('.intro')
-      const diseases = rect('.top-diseases')
-      const safety = rect('.safety-line')
-      const actionBottoms = [...document.querySelectorAll('.intro-actions button')]
-        .filter((button) => button instanceof HTMLElement && button.offsetParent !== null)
-        .map((button) => button.getBoundingClientRect())
-        .filter((box) => box.top >= intro.top && box.bottom <= intro.bottom)
-        .map((box) => box.bottom)
-      return {
-        intro,
-        safety,
-        actionBottoms,
-        overlap: {
-          width: Math.max(0, Math.min(intro.right, diseases.right) - Math.max(intro.left, diseases.left)),
-          height: Math.max(0, Math.min(intro.bottom, diseases.bottom) - Math.max(intro.top, diseases.top)),
-        },
-      }
-    })
-    const label = `${viewport.width}x${viewport.height}`
-    expect(Math.max(...geometry.actionBottoms), `${label} saved actions above safety`).toBeLessThanOrEqual(geometry.safety.top)
-    const compactLandscape = viewport.width > viewport.height
-      && (viewport.height <= 560 || (viewport.height <= 575 && viewport.width <= 820))
-    if (compactLandscape) {
-      expect(geometry.safety.top - Math.max(...geometry.actionBottoms), `${label} saved action-to-safety reserve`).toBeGreaterThanOrEqual(4)
-    }
-    if (compactLandscape) {
-      const boundary = page.locator('.synthetic-stamp')
-      await expect(boundary, `${label} saved conceptual boundary`).toBeVisible()
-      const boundaryFontSize = await boundary.evaluate((element) => Number.parseFloat(getComputedStyle(element).fontSize))
-      expect(boundaryFontSize, `${label} saved conceptual boundary font size`).toBeGreaterThanOrEqual(12)
-    }
-    expect(geometry.intro.bottom, `${label} saved intro above safety`).toBeLessThanOrEqual(geometry.safety.top)
-    if (compactLandscape) {
-      expect(geometry.safety.top - geometry.intro.bottom, `${label} saved intro-to-safety reserve`).toBeGreaterThanOrEqual(4)
-    }
-    expect(geometry.overlap.width * geometry.overlap.height, `${label} saved intro clear of disease rail`).toBe(0)
+    await checkHomeLayout(page, viewport)
+    await expect(resume).toBeInViewport({ ratio: 0.99 })
+    await resume.click({ trial: true })
+    const resumeBox = await resume.boundingBox()
+    const safety = await page.locator('.safety-line').boundingBox()
+    expect(resumeBox.height).toBeGreaterThanOrEqual(44)
+    expect(resumeBox.y).toBeGreaterThanOrEqual((await page.locator('.atlas-home').boundingBox()).y - 1)
+    expect(resumeBox.y + resumeBox.height).toBeLessThanOrEqual(safety.y + 1)
   }
 })

@@ -82,19 +82,33 @@ console.log('Anatomy checks passed: all meshes/buffers/concepts, all available-s
 // Research navigation uses source membership, preserves unknowns and exports only selected reading.
 const researchBuild = await build({ configFile: false, logLevel: 'silent', build: { write: false, minify: false, lib: { entry: resolve('src/anatomy/research.ts'), formats: ['es'], fileName: 'research' } } })
 const researchCode = (Array.isArray(researchBuild) ? researchBuild[0] : researchBuild).output.find(o => o.type === 'chunk').code
-const { RESEARCH_TRACKS, ALL_RESEARCH_TOPICS, trackConcepts, suggestedTracks, researchContext, searchReading, exportReadingPlan } = await import('data:text/javascript;base64,' + Buffer.from(researchCode).toString('base64'))
+const { RESEARCH_TRACKS, ALL_CONDITIONS, ALL_RESEARCH_TOPICS, trackConcepts, suggestedTracks, researchContext, searchReading, exportReadingPlan } = await import('data:text/javascript;base64,' + Buffer.from(researchCode).toString('base64'))
 const male = JSON.parse(readFileSync(resolve(base, 'atlas.json'))), female = JSON.parse(readFileSync(resolve(base, 'atlas-female.json')))
 const allConceptIds = new Set([...male.concepts, ...female.concepts].map(c => c.id))
 for (const track of RESEARCH_TRACKS) {
   assert.ok(track.conditions.length >= 5)
+  assert.ok(track.anchors.length, `No locator for ${track.id}`)
+  assert.equal(new URL(track.function.url).protocol, 'https:')
+  for (const condition of track.conditions) {
+    assert.ok(condition.summary.trim())
+    assert.equal(new URL(condition.url).origin, 'https://medlineplus.gov')
+    assert.deepEqual(condition, ALL_CONDITIONS.find(topic => topic.id === condition.id), 'Shared readings must have one consistent source and explanation')
+  }
   for (const id of track.anchors) assert.ok(allConceptIds.has(id), `Missing source anchor ${id}`)
   for (const system of track.systems) assert.ok(SYSTEMS.some(s => s.id === system))
   assert.equal(new Set(track.conditions.map(t => t.id)).size, track.conditions.length)
 }
-assert.equal(RESEARCH_TRACKS.length, 20)
-assert.equal(new Set(RESEARCH_TRACKS.flatMap(t => t.conditions.map(c => c.id))).size, 113)
+assert.equal(new Set(RESEARCH_TRACKS.map(t => t.id)).size, RESEARCH_TRACKS.length)
+assert.equal(new Set(RESEARCH_TRACKS.flatMap(t => t.conditions.map(c => c.id))).size, ALL_CONDITIONS.length)
+assert.ok(searchReading(ALL_CONDITIONS, 'alveoli').some(t => t.id === 'pneumonia'))
+assert.match(exportReadingPlan(['pneumonia']), /alveoli[\s\S]*https:\/\/medlineplus\.gov\/pneumonia\.html/)
 assert.equal(new Set(ALL_RESEARCH_TOPICS.map(t => t.id)).size, ALL_RESEARCH_TOPICS.length)
 for (const atlas of [male, female]) {
+  for (const id of ['valves', 'airways', 'biliary', 'colon', 'retina', 'spine', 'lymphatic', 'memory']) {
+    const [organ] = trackConcepts(atlas, RESEARCH_TRACKS.find(t => t.id === id))
+    assert.ok(organ, id)
+    assert.equal(suggestedTracks(atlas, organ).tracks[0].id, id, organ.id)
+  }
   const heartTrack = RESEARCH_TRACKS.find(t => t.id === 'heart')
   const heart = trackConcepts(atlas, heartTrack)[0]
   assert.deepEqual(suggestedTracks(atlas, heart).tracks.map(t => t.id), ['heart'])
@@ -112,7 +126,7 @@ assert.ok(plan.includes('filtration and reabsorption'))
 assert.ok(plan.includes('https://medlineplus.gov/endometriosis.html'))
 assert.ok(!plan.includes('Cardiomyopathy'))
 assert.ok(!plan.includes('missing'))
-console.log('Research checks passed: 20 study tracks, 113 condition topics, exact source anchors, child membership, unmapped references, search and bounded export.')
+console.log(`Research checks passed: ${RESEARCH_TRACKS.length} study tracks, ${ALL_CONDITIONS.length} condition topics, exact source anchors, child membership, unmapped references, search and bounded export.`)
 
 const noConnection = researchContext(suggestedTracks(male, { id: 'unmapped', name: 'heart', elements: ['unknown-piece'] }), '')
 assert.equal(noConnection.scope, 'Browse independently · no study connection mapped')

@@ -8,9 +8,10 @@
  */
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { validateRecord } from './validate.mjs'
 
-const HERE = new URL('.', import.meta.url).pathname
+const HERE = fileURLToPath(new URL('.', import.meta.url))
 const load = (p) => JSON.parse(readFileSync(p, 'utf8'))
 const list = (dir) => readdirSync(join(HERE, dir)).filter((f) => f.endsWith('.json')).sort()
 

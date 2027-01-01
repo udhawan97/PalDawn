@@ -1,34 +1,29 @@
-# PalDawn app — v0.6.2 — Connected Scene Engineering
+# PalDawn app — anatomy-first candidate
 
 The app is a static WebGL2 learning experience built with the locked
 Vite + React + TypeScript + Three.js + React Three Fiber + drei + Zustand +
 postprocessing stack.
 
-In the normal public build, every visible form is project-authored procedural geometry. Mechanism Lens adds
-layered surface detail, small same-origin phase signals, and organ close focus
-to the source-linked disease explorer, but no third-party anatomy asset,
-medical dataset, patient data, diagnostic logic, or treatment recommender. The
-content and visual model remain marked as an unreviewed educational preview.
+The [web candidate](../docs/plans/2027-01-01-anatomy-first.md) includes five
+zoomable organ drawings, a 3D air sac cutaway, ten guides across 47 steps,
+and search across 162 readings in 30 areas. Qualified review is pending.
 
 ## Start here
 
-For study, installation, updates, and troubleshooting, use the
-[getting-started guide](../docs/GETTING-STARTED.md). Run `npm ci` with Node.js 22+
-before the commands below.
+Use Node.js 22.12+ with npm. For the local [Anatomy Lab](../docs/ANATOMY-LAB.md),
+run `npm run lab` from this directory with Git and curl installed. The launcher
+prepares the male and female references and opens a browser. The standard
+`dist/` build excludes the reference files and full Anatomy Lab viewer.
 
-The separately prepared [Anatomy Lab candidate](../docs/ANATOMY-LAB.md) lives in
-`src/anatomy/`. It includes imported male/female reference meshes and a research
-desk with 20 body-area tracks and 113 condition-reading topics. It is excluded
-from `dist/` and the public website; qualified review remains pending.
+For web development, run `npm ci` first. The [getting-started guide](../docs/GETTING-STARTED.md)
+covers study, installation, updates and troubleshooting.
 
 ## Living-instrument visual system
 
-The current `main` UI adapts the user-supplied animated PalDawn logo concept
-into one product system: Royal Void violet fields, porcelain type and tube
-materials, Imperial Gold arrival/selection, and Vital Cyan signal/evidence.
-The intro promise is **“Enter the body. Follow what happens next.”** See
-[`../docs/BRAND-SYSTEM.md`](../docs/BRAND-SYSTEM.md) for the token, typography,
-motion, icon-generation, reduced-motion, and medical-authority contracts.
+The atlas uses a light drawing surface, dark navigation and teal selection
+controls. The animated PalDawn logo and First Light retain the original
+instrument styling. See [the brand guide](../docs/BRAND-SYSTEM.md) for
+icon-generation and reduced-motion guidance.
 
 Editable vector masters live in `public/icon.svg`, `public/icon-static.svg`,
 `public/icon-app.svg`, `public/icon-maskable.svg`, and
@@ -39,6 +34,7 @@ derivatives; do not hand-edit them.
 
 | Command | Purpose |
 |---|---|
+| `npm run lab` | Check or prepare both local references and open the lab in a browser |
 | `npm run dev` | Start the Vite development server |
 | `npm run typecheck` | Check app and Vite configuration types |
 | `npm run build` | Build `dist/` for production |
@@ -68,11 +64,10 @@ the public build.
 
 - `src/data/diseases.ts` defines the WHO-ranked condition library, claim-level
   source routing, affected systems, and the eleven-stage diabetes journey.
-- `src/scene/HumanSystemsScene.tsx` renders the conceptual whole-body model,
-  layered organ surfaces, system scaffolds, step-driven signal routes, focus
-  lens, and close-focus camera from project-authored primitives. Porcelain,
-  violet, gold, and cyan carry the brand's instrument language while vessel and
-  system colors keep their semantic roles.
+- `src/ui/AnatomyFigure.tsx` connects the organ selector to the drawings and
+  view controls. `src/anatomy/ReferenceViewer.tsx` adds the local 3D models.
+- `src/data/conditionGuides.ts` links organ function, disease changes and
+  observation prompts to a source for each guide.
 - `src/scene/SceneCanvas.tsx` keeps the WebGL dependency graph lazy so the
   interface and recovery path load independently from the detailed scene.
 - `src/ui/DiseaseExplorer.tsx` provides the condition rail, explanation-depth
@@ -100,8 +95,7 @@ the public build.
   notes, and personal checkpoints under versioned local keys. They add no
   account or backend.
 - `public/sw.js` is a first-party same-origin offline shell. Its generated asset
-  manifest includes the lazy 3D chunk; update activation remains user-triggered
-  and no service-worker dependency was added.
+  manifest includes the lazy 3D chunks. Learners control update activation.
 - The accessible HTML layer also provides stage deep links, transcript and local
   diagnostics exports, a text-only voyage, keyboard help, local-data controls,
   fullscreen support, background pausing, a completion summary, and a private
@@ -113,7 +107,7 @@ Formal measurements belong in `../docs/performance/`.
 
 ## GitHub Pages
 
-Local builds default to `/`. The release workflow builds with:
+Local builds default to `/`. The release workflow checks the GitHub Pages base path with the following command.
 
 ```bash
 VITE_BASE_PATH=/PalDawn/ npm test

@@ -20,7 +20,7 @@ test('landing offers ten English-only disease journeys and opens diabetes', asyn
 test('exact Atlas links restore the authored step and close safely', async ({ page }) => {
   await page.goto('./#atlas/diabetes/pancreas-senses?part=pancreas')
   await expect(page.getByRole('heading', { name: 'The pancreas releases insulin' })).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Interactive 3D systems map' })).toHaveAttribute('data-focus-part', 'pancreas')
+  await expect(page.getByRole('region', { name: 'Organ study' })).toHaveAttribute('data-focus-part', 'pancreas')
   await page.reload()
   await expect(page.getByRole('heading', { name: 'The pancreas releases insulin' })).toBeVisible()
   await page.getByRole('button', { name: /Back to overview/ }).click()
@@ -144,29 +144,70 @@ test('Atlas Study Desk stays bounded on a narrow screen and restores focus', asy
   await expect(trigger).toBeFocused()
 })
 
-test('diabetes controls connect the explanation depth, mechanism, and 3D state', async ({ page }) => {
+test('lung infection opens a labelled organ drawing with a sourced anatomy guide', async ({ page }) => {
+  await page.goto('./')
+  const organ = page.getByRole('combobox', { name: 'Choose an organ' })
+  await organ.selectOption('heart')
+  await expect(page.getByRole('img', { name: /^Heart\./ })).toBeVisible()
+  await organ.selectOption('lungs')
+  await page.getByRole('button', { name: 'Open lung infection' }).click()
+  const stage = page.getByRole('region', { name: 'Organ study' })
+  await expect(stage).toHaveAttribute('data-focus-part', 'lungs')
+  const airSacs = stage.getByRole('button', { name: 'Air sacs · 3D' })
+  await expect(airSacs).toHaveAttribute('aria-pressed', 'true')
+  const model = stage.locator('canvas')
+  await expect(model).toBeVisible()
+  await model.press('ArrowLeft')
+  await expect(stage).toHaveAttribute('data-phase-detail', 'arrival')
+  await stage.getByRole('button', { name: 'Pneumonia' }).click()
+  await expect(stage.getByText(/Fluid can collect/)).toBeVisible()
+  await stage.getByRole('button', { name: 'Capillaries' }).click()
+  await expect(stage.getByRole('button', { name: 'Capillaries' })).toHaveAttribute('aria-pressed', 'false')
+  await stage.getByRole('button', { name: 'Drawing' }).click()
+  await expect(model).toHaveCount(0)
+  await expect(stage.getByRole('img', { name: /^Lungs\./ })).toBeVisible()
+  await expect(stage.getByText('Trachea', { exact: true })).toBeVisible()
+  await stage.getByRole('button', { name: 'Hide labels' }).click()
+  await expect(stage.getByRole('button', { name: 'Show labels' })).toHaveAttribute('aria-pressed', 'false')
+  await stage.getByRole('button', { name: 'Show labels' }).click()
+  await expect(stage.getByText('Main bronchus', { exact: true })).toBeVisible()
+  await stage.getByRole('button', { name: 'Enlarge' }).click()
+  await expect(stage.getByRole('button', { name: 'Fit drawing' })).toHaveAttribute('aria-pressed', 'true')
+  await stage.getByRole('button', { name: 'Fit drawing' }).click()
+  await expect(stage.getByRole('button', { name: 'Enlarge' })).toHaveAttribute('aria-pressed', 'false')
+  const guide = page.getByRole('complementary', { name: 'Anatomy and function' })
+  for (const title of ['Normal function', 'What changes', 'What to look for']) await expect(guide).toContainText(title)
+  await expect(guide).toContainText('alveoli')
+  await expect(guide.getByRole('link')).toHaveAttribute('href', 'https://www.nhlbi.nih.gov/health/pneumonia/causes')
+  await expect(page.getByRole('button', { name: 'Explode systems' })).toHaveCount(0)
+})
+
+test('diabetes controls connect the explanation depth, mechanism and organ focus', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'Explore diabetes' }).click()
 
   await page.getByRole('button', { name: 'Clinical terms' }).click()
   await page.getByRole('button', { name: 'Step 5: Diabetes changes the control loop' }).click()
   await expect(page.getByRole('region', { name: 'Diabetes changes the control loop' })).toContainText('autoimmune beta-cell destruction')
-  await expect(page.getByRole('button', { name: 'Blood vessels' })).toHaveAttribute('data-active', 'true')
-  await expect(page.getByRole('button', { name: 'Immune system' })).toHaveAttribute('data-active', 'true')
-
-  await page.getByRole('button', { name: 'Explode systems' }).click()
-  await expect(page.getByRole('button', { name: 'Assemble body' })).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByRole('button', { name: 'Blood vessels', exact: true })).toBeVisible()
+  const immune = page.getByRole('button', { name: 'Immune system', exact: true })
+  await immune.click()
+  await expect(immune).toHaveAttribute('aria-pressed', 'true')
+  await expect(page).toHaveURL(/#atlas\/diabetes\/types-diverge\?part=immune$/)
+  await page.getByRole('button', { name: 'Pancreas', exact: true }).click()
+  await expect(immune).toHaveAttribute('aria-pressed', 'false')
+  await expect(page.getByRole('region', { name: 'Organ study' })).toHaveAttribute('data-focus-part', 'pancreas')
 })
 
-test('Atlas exposes renderer controls only when a renderer is present', async ({ page }) => {
+test('Atlas exposes drawing controls only when the visual study is active', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'Explore diabetes' }).click()
 
-  const renderedStage = page.getByRole('region', { name: 'Interactive 3D systems map' })
+  const renderedStage = page.getByRole('region', { name: 'Organ study' })
   await expect(renderedStage).toHaveAttribute('data-renderer', 'available')
-  await expect(page.getByRole('group', { name: '3D view controls' })).toBeVisible()
-  await expect(page.getByRole('button', { name: 'How to use' })).toBeVisible()
-  await expect(page.getByRole('complementary', { name: 'Mechanism lens' })).toContainText('3D view')
+  await expect(renderedStage.getByRole('img', { name: /^Pancreas\./ })).toBeVisible()
+  await expect(renderedStage.getByRole('button', { name: 'How to use' })).toBeVisible()
+  await expect(page.getByRole('complementary', { name: 'Anatomy and function' })).toContainText('insulin')
 
   const textPage = await page.context().newPage()
   await textPage.addInitScript(() => {
@@ -181,14 +222,15 @@ test('Atlas exposes renderer controls only when a renderer is present', async ({
   const sceneFreeStage = textPage.getByRole('region', { name: 'Scene-free mechanism guide' })
   await expect(sceneFreeStage).toHaveAttribute('data-renderer', 'unavailable')
   await expect(sceneFreeStage).not.toHaveAttribute('data-focus-part', /.+/)
-  await expect(textPage.getByRole('group', { name: '3D view controls' })).toHaveCount(0)
-  await expect(textPage.getByRole('button', { name: /Explode systems|Pause drift|Resume drift|How to use|Whole body/ })).toHaveCount(0)
-  await expect(sceneFreeStage.locator('.atlas-active-parts')).toHaveCount(0)
-  await expect(sceneFreeStage.locator('.atlas-structure-status')).toHaveCount(0)
+  await expect(sceneFreeStage.getByRole('img')).toHaveCount(0)
+  await expect(textPage.getByRole('button', { name: /Hide labels|Enlarge|How to use|Whole body|3D model/ })).toHaveCount(0)
+  await expect(sceneFreeStage.getByRole('group', { name: 'Structures in this step' })).toHaveCount(0)
+  await expect(sceneFreeStage.locator('canvas')).toHaveCount(0)
   await expect(sceneFreeStage.getByRole('note')).toContainText('3D body controls are unavailable')
 
   const mechanismContext = textPage.getByRole('complementary', { name: 'Mechanism context' })
-  await expect(mechanismContext).toContainText('no body view or visual highlight is active')
+  await expect(mechanismContext).toContainText('Structures in this step')
+  await expect(mechanismContext).toContainText('insulin')
   await expect(mechanismContext).not.toContainText(/close focus|phase anchor|highlighted structure in the 3D view/i)
   const search = textPage.getByRole('searchbox', { name: 'Find a route' })
   await search.fill('pancreas')
@@ -224,8 +266,8 @@ test('Atlas Wayfinder searches existing routes and arrives at the matched struct
   await results.locator('button[data-kind="pathway"]').first().click()
 
   await expect(page.getByRole('heading', { name: 'Diabetes mellitus', level: 1 })).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Interactive 3D systems map' })).toHaveAttribute('data-focus-part', 'pancreas')
-  await expect(page.getByRole('complementary', { name: 'Mechanism lens' })).toContainText('Pancreas · close focus')
+  await expect(page.getByRole('region', { name: 'Organ study' })).toHaveAttribute('data-focus-part', 'pancreas')
+  await expect(page.getByRole('complementary', { name: 'Anatomy and function' })).toContainText('Pancreas')
 
   await search.fill('kidney diseases')
   await page.getByRole('button', { name: 'Go to Kidney diseases. Renal · WHO #9' }).click()
@@ -244,12 +286,12 @@ test('Atlas Wayfinder focus survives browser history restoration', async ({ page
   const search = page.getByRole('searchbox', { name: 'Find a route' })
   await search.fill('pancreas')
   await page.getByRole('region', { name: 'Atlas search results' }).locator('button[data-kind="pathway"]').first().click()
-  await expect(page.getByRole('region', { name: 'Interactive 3D systems map' })).toHaveAttribute('data-focus-part', 'pancreas')
+  await expect(page.getByRole('region', { name: 'Organ study' })).toHaveAttribute('data-focus-part', 'pancreas')
 
   await page.goBack()
   await expect(page.getByRole('heading', { name: 'Enter the body. Follow what happens next.' })).toBeVisible()
   await page.goForward()
-  await expect(page.getByRole('region', { name: 'Interactive 3D systems map' })).toHaveAttribute('data-focus-part', 'pancreas')
+  await expect(page.getByRole('region', { name: 'Organ study' })).toHaveAttribute('data-focus-part', 'pancreas')
 })
 
 test('Research Lens maps bundled sources to authored steps and returns to the mechanism', async ({ page }) => {
@@ -335,29 +377,29 @@ test('mobile Atlas Wayfinder keeps its result rail bounded and touchable', async
   expect(geometry.resultHeight).toBeGreaterThanOrEqual(44)
 
   await firstResult.click()
-  await expect(page.getByRole('region', { name: 'Interactive 3D systems map' })).toHaveAttribute('data-focus-part', 'pancreas')
+  await expect(page.getByRole('region', { name: 'Organ study' })).toHaveAttribute('data-focus-part', 'pancreas')
 })
 
-test('mechanism lens enters close focus and resets with each phase', async ({ page }) => {
+test('organ selection belongs to the current step and resets on the next step', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'Explore diabetes' }).click()
 
-  const stage = page.getByRole('region', { name: 'Interactive 3D systems map' })
-  const lens = page.getByRole('complementary', { name: 'Mechanism lens' })
+  const stage = page.getByRole('region', { name: 'Organ study' })
   await expect(stage).toHaveAttribute('data-phase-detail', 'meal')
-  await expect(stage).toHaveAttribute('data-focus-part', 'whole-body')
-  await expect(lens).toContainText('Stomach · phase anchor')
-
-  await page.locator('.atlas-active-parts').getByRole('button', { name: 'Pancreas' }).click()
   await expect(stage).toHaveAttribute('data-focus-part', 'pancreas')
-  await expect(lens).toContainText('Pancreas · close focus')
-  await expect(page.getByRole('button', { name: 'Whole body' })).toBeVisible()
+  await page.getByRole('button', { name: 'Stomach', exact: true }).click()
+  await expect(stage).toHaveAttribute('data-focus-part', 'stomach')
+  await expect(stage.getByRole('status')).toContainText('no separate figure')
+  await expect(stage.getByRole('img', { name: /^Pancreas\./ })).toBeVisible()
+  await expect(page).toHaveURL(/#atlas\/diabetes\/meal\?part=stomach$/)
 
   await page.getByRole('button', { name: 'Next step' }).click()
   await expect(stage).toHaveAttribute('data-phase-detail', 'absorption')
-  await expect(stage).toHaveAttribute('data-focus-part', 'whole-body')
-  await expect(lens).toContainText('Intestines · phase anchor')
-  await expect(page.locator('.atlas-active-parts').getByRole('button')).toHaveCount(3)
+  await expect(stage).toHaveAttribute('data-focus-part', 'pancreas')
+  await expect(page).toHaveURL(/#atlas\/diabetes\/absorption$/)
+  const structures = stage.getByRole('group', { name: 'Structures in this step' })
+  await expect(structures.getByRole('button', { name: /^(Intestines|Blood vessels|Liver)$/ })).toHaveCount(3)
+  await expect(structures.getByRole('button', { name: 'Stomach' })).toHaveCount(0)
 })
 
 test('mobile atlas and its how-to guide remain bounded and usable', async ({ page }) => {
@@ -408,8 +450,8 @@ test('mobile atlas and its how-to guide remain bounded and usable', async ({ pag
     const review = document.querySelector('.atlas-review-boundary')
     return {
       reading: visibleHeights('.atlas-reading-switch button'),
-      view: visibleHeights('.atlas-view-actions button'),
-      structures: visibleHeights('.atlas-active-parts button'),
+      view: visibleHeights('.atlas-stage .figure-tools button'),
+      structures: visibleHeights('.phase-parts button'),
       steps: visibleHeights('.atlas-step-actions button'),
       evidence: visibleHeights('.atlas-sources a'),
       reviewFont: Number.parseFloat(getComputedStyle(review).fontSize),
@@ -424,7 +466,7 @@ test('mobile atlas and its how-to guide remain bounded and usable', async ({ pag
 
   const guideTrigger = page.getByRole('button', { name: 'How to use' })
   await guideTrigger.click()
-  await expect(page.getByRole('heading', { name: 'How to use the systems map' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'How to study a condition' })).toBeVisible()
   await expect(page.getByText('Choose a condition.')).toBeVisible()
   const closeGuide = page.getByRole('button', { name: 'Close how-to guide' })
   await expect(closeGuide).toBeFocused()
@@ -439,7 +481,7 @@ test('mobile atlas and its how-to guide remain bounded and usable', async ({ pag
   expect(stickyHeader.closeTop).toBeGreaterThanOrEqual(stickyHeader.guideTop)
   expect(stickyHeader.closeBottom).toBeLessThanOrEqual(stickyHeader.guideBottom)
   await page.keyboard.press('Escape')
-  await expect(page.getByRole('heading', { name: 'How to use the systems map' })).toHaveCount(0)
+  await expect(page.getByRole('heading', { name: 'How to study a condition' })).toHaveCount(0)
   await expect(guideTrigger).toBeFocused()
 })
 

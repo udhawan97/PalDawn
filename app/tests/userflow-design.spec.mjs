@@ -346,6 +346,11 @@ test('temporary WebGL recovery can be promoted to a persistent text-voyage prefe
     }
   })
   await page.goto('./')
+  await page.getByRole('button', { name: 'Open lung infection' }).click()
+  await expect(page.locator('.plate-scroll svg')).toBeVisible()
+  await expect(page.getByRole('alertdialog')).toHaveCount(0)
+  await page.getByRole('button', { name: 'Back to overview' }).click()
+  await page.getByRole('button', { name: 'Begin the voyage' }).click()
   await page.getByRole('button', { name: 'Continue without 3D' }).click()
   await expect(page.locator('.flight-ui')).toHaveAttribute('data-text-voyage', 'true')
   expect(await page.evaluate(() => localStorage.getItem('paldawn:settings:v1'))).toBeNull()
@@ -386,10 +391,13 @@ for (const viewport of expandedTextViewports) {
     await expect(page.locator('html')).toHaveAttribute('data-contrast', 'high')
     await expect(page.locator('html')).toHaveAttribute('data-caption-size', 'largest')
 
+    const review = page.getByRole('note', { name: 'Medical review status' })
+    await review.scrollIntoViewIfNeeded()
+    await expect(review).toBeInViewport()
     await expect.poll(() => page.evaluate(() => {
       const safety = document.querySelector('.safety-line').getBoundingClientRect()
-      const detail = document.querySelector('.atlas-detail').getBoundingClientRect()
-      return Math.max(0, detail.bottom - safety.top)
+      const atlas = document.querySelector('.atlas').getBoundingClientRect()
+      return Math.max(0, atlas.bottom - safety.top, safety.bottom - innerHeight)
     })).toBeLessThanOrEqual(1)
     await expect(page.locator('.safety-line')).toContainText('Education only · never diagnosis')
   })

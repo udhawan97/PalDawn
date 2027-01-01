@@ -1,3 +1,5 @@
+import { conditionGuides } from './conditionGuides'
+
 export type BodyPartId =
   | 'brain'
   | 'eyes'
@@ -106,11 +108,25 @@ const WHO_TB: DiseaseSource = {
   url: 'https://www.who.int/news-room/fact-sheets/detail/tuberculosis',
 }
 
-const NIDDK_DIABETES: DiseaseSource = {
-  id: 'niddk-diabetes',
-  title: 'What is diabetes?',
-  organization: 'NIH · NIDDK',
-  url: 'https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes',
+const NHLBI_BRONCHITIS: DiseaseSource = {
+  id: 'nhlbi-bronchitis',
+  title: 'Bronchitis',
+  organization: 'NIH · NHLBI',
+  url: 'https://www.nhlbi.nih.gov/health/bronchitis',
+}
+
+const NHLBI_PNEUMONIA_OXYGEN: DiseaseSource = {
+  id: 'nhlbi-pneumonia-oxygen',
+  title: 'Pneumonia diagnosis and blood oxygen',
+  organization: 'NIH · NHLBI',
+  url: 'https://www.nhlbi.nih.gov/health/pneumonia/diagnosis',
+}
+
+const NHLBI_PNEUMONIA_RECOVERY: DiseaseSource = {
+  id: 'nhlbi-pneumonia-recovery',
+  title: 'Pneumonia recovery and complications',
+  organization: 'NIH · NHLBI',
+  url: 'https://www.nhlbi.nih.gov/health/pneumonia/recovery',
 }
 
 const NIDDK_CAUSES: DiseaseSource = {
@@ -173,7 +189,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Coronary blood flow becomes too limited to meet the heart muscle’s oxygen needs.',
     affectedSystems: ['Coronary vessels', 'Heart muscle', 'Circulation'],
     pathwayLabel: 'Vessel wall → coronary flow → heart muscle',
-    sources: [WHO_TOP_TEN, WHO_CVD],
+    sources: [WHO_TOP_TEN, WHO_CVD, conditionGuides['ischaemic-heart-disease'].source],
     steps: [
       {
         id: 'vessel-change',
@@ -182,7 +198,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Fatty material can build up inside arteries that feed the heart. The open channel becomes narrower.',
         clinical: 'Atherosclerotic plaque develops in coronary artery walls and can progressively limit luminal blood flow.',
         bodyParts: ['blood', 'heart'],
-        sourceIds: ['who-cvd'],
+        sourceIds: ['who-cvd', 'nhlbi-coronary'],
       },
       {
         id: 'flow-limited',
@@ -191,7 +207,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'When the heart works harder, narrowed vessels may not deliver enough oxygen-rich blood.',
         clinical: 'Coronary perfusion becomes insufficient for myocardial oxygen demand, producing ischaemia.',
         bodyParts: ['heart', 'blood', 'lungs'],
-        sourceIds: ['who-cvd'],
+        sourceIds: ['who-cvd', 'nhlbi-coronary'],
       },
       {
         id: 'acute-block',
@@ -224,7 +240,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'SARS-CoV-2 infection can range from a mild respiratory illness to severe multi-system disease.',
     affectedSystems: ['Airways', 'Lungs', 'Immune system', 'Circulation'],
     pathwayLabel: 'Exposure → respiratory infection → immune response',
-    sources: [WHO_TOP_TEN, WHO_COVID],
+    sources: [WHO_TOP_TEN, WHO_COVID, conditionGuides['covid-19'].source],
     steps: [
       {
         id: 'exposure',
@@ -233,7 +249,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'SARS-CoV-2 can enter through the nose or mouth and infect the respiratory tract.',
         clinical: 'SARS-CoV-2 establishes infection in susceptible respiratory epithelial tissue.',
         bodyParts: ['lungs', 'immune'],
-        sourceIds: ['who-covid'],
+        sourceIds: ['who-covid', 'nhlbi-covid-lungs'],
       },
       {
         id: 'response',
@@ -251,7 +267,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'When lung inflammation is severe, oxygen transfer can become difficult.',
         clinical: 'Lower-respiratory involvement can impair alveolar gas exchange and produce hypoxaemia in severe disease.',
         bodyParts: ['lungs', 'blood', 'heart', 'brain'],
-        sourceIds: ['who-covid'],
+        sourceIds: ['who-covid', 'nhlbi-covid-lungs'],
         caution: 'Trouble breathing, chest pain, confusion, or loss of consciousness needs urgent medical care.',
       },
       {
@@ -275,7 +291,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Brain blood flow is interrupted by a blockage or bleeding, so rapid treatment matters.',
     affectedSystems: ['Brain', 'Blood vessels', 'Movement', 'Speech'],
     pathwayLabel: 'Brain vessel → oxygen loss or bleeding → function',
-    sources: [WHO_TOP_TEN, WHO_STROKE, WHO_CVD],
+    sources: [WHO_TOP_TEN, WHO_STROKE, WHO_CVD, conditionGuides.stroke.source],
     steps: [
       {
         id: 'vessel-event',
@@ -284,7 +300,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Most strokes begin when a clot blocks a vessel; others begin when a vessel breaks and bleeds.',
         clinical: 'Ischaemic stroke follows arterial occlusion; haemorrhagic stroke follows vessel rupture and intracranial bleeding.',
         bodyParts: ['brain', 'blood'],
-        sourceIds: ['who-stroke', 'who-cvd'],
+        sourceIds: ['who-stroke', 'who-cvd', 'nhlbi-stroke'],
       },
       {
         id: 'brain-injury',
@@ -293,7 +309,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Without normal blood flow, brain cells can be injured or die.',
         clinical: 'Interrupted perfusion deprives neural tissue of oxygen and substrates; haemorrhage also causes direct and pressure-related injury.',
         bodyParts: ['brain', 'blood'],
-        sourceIds: ['who-stroke'],
+        sourceIds: ['who-stroke', 'nhlbi-stroke'],
       },
       {
         id: 'function',
@@ -326,7 +342,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Damaged, narrowed airways and alveoli restrict airflow and make breathing progressively harder.',
     affectedSystems: ['Airways', 'Alveoli', 'Circulation', 'Muscles'],
     pathwayLabel: 'Exposure → airway and alveolar damage → airflow limit',
-    sources: [WHO_TOP_TEN, WHO_COPD],
+    sources: [WHO_TOP_TEN, WHO_COPD, conditionGuides.copd.source],
     steps: [
       {
         id: 'exposure',
@@ -344,7 +360,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Inflamed airway walls and mucus reduce the space available for moving air.',
         clinical: 'Airway inflammation, oedema, mucus hypersecretion, and remodelling increase airflow resistance.',
         bodyParts: ['lungs', 'immune'],
-        sourceIds: ['who-copd'],
+        sourceIds: ['who-copd', 'nhlbi-copd'],
       },
       {
         id: 'alveoli',
@@ -353,7 +369,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Damage to tiny air sacs reduces the surface that moves oxygen into blood and carbon dioxide out.',
         clinical: 'Emphysematous alveolar destruction reduces gas-exchange area and elastic recoil, contributing to air trapping.',
         bodyParts: ['lungs', 'blood'],
-        sourceIds: ['who-copd'],
+        sourceIds: ['who-copd', 'nhlbi-copd'],
       },
       {
         id: 'whole-body',
@@ -376,44 +392,44 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Infection and inflammation below the voice box can disrupt airflow and oxygen exchange.',
     affectedSystems: ['Lower airways', 'Alveoli', 'Immune system', 'Circulation'],
     pathwayLabel: 'Pathogen → lower airway → inflammation → gas exchange',
-    sources: [WHO_TOP_TEN, WHO_COPD],
+    sources: [WHO_TOP_TEN, NHLBI_BRONCHITIS, conditionGuides['lower-respiratory-infection'].source, NHLBI_PNEUMONIA_OXYGEN, NHLBI_PNEUMONIA_RECOVERY],
     steps: [
       {
         id: 'arrival',
         label: 'A pathogen reaches the lower airway',
         phase: 'Infection begins',
-        plain: 'A virus, bacterium, or other pathogen can move into the bronchi or lungs.',
-        clinical: 'A lower respiratory pathogen establishes infection distal to the larynx.',
+        plain: 'An infection can affect the breathing tubes, as in acute bronchitis, or the lung tissue itself, as in pneumonia.',
+        clinical: 'An infection below the larynx can involve the bronchi or the lung tissue. Viruses, bacteria and fungi can cause pneumonia.',
         bodyParts: ['lungs', 'immune'],
-        sourceIds: ['who-top-ten'],
+        sourceIds: ['nhlbi-bronchitis', 'nhlbi-pneumonia'],
       },
       {
         id: 'inflammation',
         label: 'Immune defence creates inflammation',
         phase: 'Host response',
-        plain: 'Immune cells respond. Swelling, mucus, and fluid can make the lungs less efficient.',
-        clinical: 'Innate immune recruitment and inflammatory exudate can obstruct small airways or occupy alveolar space.',
+        plain: 'The immune response can swell the lining of the breathing tubes. In pneumonia, the tiny air sacs deep inside the lungs can fill with fluid or pus.',
+        clinical: 'Bronchial inflammation can narrow the airways. In pneumonia, inflammatory fluid can displace air within the alveoli.',
         bodyParts: ['lungs', 'immune', 'blood'],
-        sourceIds: ['who-top-ten'],
+        sourceIds: ['nhlbi-bronchitis', 'nhlbi-pneumonia'],
       },
       {
         id: 'oxygen',
         label: 'Oxygen transfer can fall',
         phase: 'Severity varies',
-        plain: 'When affected air sacs cannot exchange gases normally, the whole body receives less oxygen.',
-        clinical: 'Ventilation-perfusion mismatch and alveolar filling may impair oxygenation.',
+        plain: 'Air sacs filled with fluid pass less oxygen into the blood. If enough sacs are affected, blood oxygen levels can fall.',
+        clinical: 'Alveolar filling reduces ventilation in affected regions. Blood passing through these regions may remain poorly oxygenated, contributing to hypoxaemia.',
         bodyParts: ['lungs', 'blood', 'heart', 'brain'],
-        sourceIds: ['who-top-ten'],
+        sourceIds: ['nhlbi-pneumonia', 'nhlbi-pneumonia-oxygen'],
         caution: 'Severe trouble breathing, blue or grey lips, confusion, or reduced alertness requires urgent medical care.',
       },
       {
         id: 'resolution',
         label: 'Clearance or complication',
         phase: 'Recovery path',
-        plain: 'The infection may clear with immune defence and appropriate care, or progress to wider illness.',
+        plain: 'Recovery from pneumonia can take weeks. In severe cases, the lungs may struggle to supply oxygen and other organs can be injured.',
         clinical: 'Outcome depends on pathogen, host factors, timeliness of care, and complications such as respiratory failure or sepsis.',
         bodyParts: ['lungs', 'immune', 'blood', 'kidneys', 'brain'],
-        sourceIds: ['who-top-ten'],
+        sourceIds: ['nhlbi-pneumonia-recovery'],
       },
     ],
   },
@@ -427,7 +443,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Abnormal cells grow without normal controls and can disrupt the lung or spread elsewhere.',
     affectedSystems: ['Airways', 'Lungs', 'Lymph', 'Distant organs'],
     pathwayLabel: 'Cell change → local growth → invasion or spread',
-    sources: [WHO_TOP_TEN, WHO_LUNG_CANCER],
+    sources: [WHO_TOP_TEN, WHO_LUNG_CANCER, conditionGuides['lung-cancer'].source],
     steps: [
       {
         id: 'cell-change',
@@ -436,7 +452,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Damage and mutations can let a cell keep dividing when it should stop.',
         clinical: 'Accumulated molecular alterations can confer uncontrolled proliferation and survival advantages.',
         bodyParts: ['lungs'],
-        sourceIds: ['who-lung-cancer'],
+        sourceIds: ['who-lung-cancer', 'nci-lung-cancer'],
       },
       {
         id: 'local-growth',
@@ -445,7 +461,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'A growing mass can irritate or block an airway and interfere with nearby lung tissue.',
         clinical: 'Primary tumour growth may cause bronchial obstruction, tissue invasion, bleeding, or impaired ventilation.',
         bodyParts: ['lungs', 'blood'],
-        sourceIds: ['who-lung-cancer'],
+        sourceIds: ['who-lung-cancer', 'nci-lung-cancer'],
       },
       {
         id: 'spread',
@@ -454,7 +470,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Cancer cells may travel through lymph or blood to other parts of the body.',
         clinical: 'Invasion and lymphatic or haematogenous dissemination can establish metastatic disease.',
         bodyParts: ['lungs', 'blood', 'brain', 'liver', 'bones'],
-        sourceIds: ['who-lung-cancer'],
+        sourceIds: ['who-lung-cancer', 'nci-lung-cancer'],
       },
       {
         id: 'whole-body',
@@ -477,7 +493,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Several diseases can progressively damage brain cells and the networks used for memory, thinking, and daily life.',
     affectedSystems: ['Brain networks', 'Memory', 'Language', 'Movement'],
     pathwayLabel: 'Disease process → neural networks → daily function',
-    sources: [WHO_TOP_TEN, WHO_DEMENTIA],
+    sources: [WHO_TOP_TEN, WHO_DEMENTIA, conditionGuides.dementia.source],
     steps: [
       {
         id: 'process',
@@ -495,7 +511,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Damage interrupts the connected brain networks that support memory, judgement, language, mood, and behaviour.',
         clinical: 'Neuronal injury and loss disrupt distributed cognitive and behavioural networks.',
         bodyParts: ['brain', 'nerves'],
-        sourceIds: ['who-dementia'],
+        sourceIds: ['who-dementia', 'alzheimers-society-brain'],
       },
       {
         id: 'daily-life',
@@ -527,7 +543,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Insulin supply or action cannot keep blood glucose in a healthy range, connecting digestion, hormones, cells, and long-term vessel health.',
     affectedSystems: ['Digestive', 'Endocrine', 'Circulatory', 'Renal', 'Nervous'],
     pathwayLabel: 'Food → glucose → insulin → cells → whole-body effects',
-    sources: [WHO_TOP_TEN, NIDDK_DIABETES, NIDDK_CAUSES, NIDDK_DIGESTION, NIDDK_MANAGING, NIDDK_HEART, NIDDK_KIDNEY, NIDDK_EYE],
+    sources: [WHO_TOP_TEN, conditionGuides.diabetes.source, NIDDK_CAUSES, NIDDK_DIGESTION, NIDDK_MANAGING, NIDDK_HEART, NIDDK_KIDNEY, NIDDK_EYE],
     steps: [
       {
         id: 'meal',
@@ -642,16 +658,16 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Damaged nephrons lose the ability to filter blood and maintain fluid, mineral, acid, blood-pressure, and hormone balance.',
     affectedSystems: ['Kidneys', 'Blood', 'Heart', 'Bones', 'Nerves'],
     pathwayLabel: 'Nephron damage → filtration loss → whole-body balance',
-    sources: [WHO_TOP_TEN, NIDDK_KIDNEYS, NIDDK_KIDNEY],
+    sources: [WHO_TOP_TEN, NIDDK_KIDNEYS, NIDDK_KIDNEY, conditionGuides['kidney-disease'].source],
     steps: [
       {
         id: 'nephrons',
         label: 'Filtering units are damaged',
         phase: 'Cause and pace vary',
-        plain: 'Each kidney contains many nephrons. Disease can injure their filters, tubules, blood supply, or supporting tissue.',
-        clinical: 'Glomerular, tubular, vascular, or interstitial injury can reduce functioning nephron mass.',
+        plain: 'Each kidney contains tiny filtering units called nephrons. Years of high blood sugar, for example, can damage the blood vessels that help these filters work.',
+        clinical: 'Glomerular, tubular, vascular or interstitial injury can impair nephron function. Chronic hyperglycaemia can damage the kidney’s small blood vessels.',
         bodyParts: ['kidneys', 'blood'],
-        sourceIds: ['niddk-kidneys'],
+        sourceIds: ['niddk-kidneys', 'niddk-kidney'],
       },
       {
         id: 'filtration',
@@ -660,7 +676,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Damaged kidneys may remove waste and extra water less effectively or lose useful substances into urine.',
         clinical: 'Declining filtration and tubular function impair waste clearance, reabsorption, secretion, and volume regulation.',
         bodyParts: ['kidneys', 'blood', 'bladder'],
-        sourceIds: ['niddk-kidneys'],
+        sourceIds: ['niddk-kidneys', 'niddk-ckd'],
       },
       {
         id: 'balance',
@@ -669,7 +685,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Fluid, acids, salts, and minerals can move out of balance, affecting nerves, muscles, lungs, and heart.',
         clinical: 'Disordered volume, electrolyte, and acid-base homeostasis produces multi-system consequences.',
         bodyParts: ['kidneys', 'blood', 'heart', 'lungs', 'nerves', 'muscles'],
-        sourceIds: ['niddk-kidneys'],
+        sourceIds: ['niddk-kidneys', 'niddk-ckd'],
       },
       {
         id: 'hormones',
@@ -692,7 +708,7 @@ export const DISEASES: DiseaseDefinition[] = [
     summary: 'Airborne Mycobacterium tuberculosis most often affects the lungs and may remain contained or progress to active disease.',
     affectedSystems: ['Lungs', 'Immune system', 'Lymph', 'Other organs'],
     pathwayLabel: 'Inhalation → immune containment or active disease',
-    sources: [WHO_TOP_TEN, WHO_TB],
+    sources: [WHO_TOP_TEN, WHO_TB, conditionGuides.tuberculosis.source],
     steps: [
       {
         id: 'inhalation',
@@ -701,7 +717,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Tuberculosis bacteria can travel through air and reach the lungs when a person breathes them in.',
         clinical: 'Airborne Mycobacterium tuberculosis reaches the distal respiratory tract after inhalation.',
         bodyParts: ['lungs'],
-        sourceIds: ['who-tb'],
+        sourceIds: ['who-tb', 'cdc-latent-tb'],
       },
       {
         id: 'immune',
@@ -710,7 +726,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'The immune system may wall off the bacteria. A person can have TB infection without active symptoms.',
         clinical: 'Cell-mediated immunity may contain bacilli in organized lesions without clinically active disease.',
         bodyParts: ['lungs', 'immune'],
-        sourceIds: ['who-tb'],
+        sourceIds: ['who-tb', 'cdc-latent-tb'],
       },
       {
         id: 'active',
@@ -719,7 +735,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'If containment fails, bacteria multiply and lung tissue can be injured, causing cough and other symptoms.',
         clinical: 'Progressive bacillary replication and host inflammation produce active pulmonary disease and tissue damage.',
         bodyParts: ['lungs', 'immune', 'blood'],
-        sourceIds: ['who-tb'],
+        sourceIds: ['who-tb', 'cdc-latent-tb'],
       },
       {
         id: 'spread',
@@ -728,7 +744,7 @@ export const DISEASES: DiseaseDefinition[] = [
         plain: 'Active pulmonary TB can spread to other people. In some cases, bacteria also spread to other organs in the body.',
         clinical: 'Infectious pulmonary disease enables airborne transmission; lymphohaematogenous dissemination can cause extrapulmonary TB.',
         bodyParts: ['lungs', 'blood', 'brain', 'kidneys', 'bones'],
-        sourceIds: ['who-tb'],
+        sourceIds: ['who-tb', 'cdc-latent-tb'],
         caution: 'A persistent cough, coughing blood, fever, night sweats, or unexplained weight loss needs medical evaluation. TB is treatable with prescribed antibiotics.',
       },
     ],

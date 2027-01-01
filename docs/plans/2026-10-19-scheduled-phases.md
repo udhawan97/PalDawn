@@ -15,6 +15,8 @@ See its [preparation review receipt](2026-10-21-sol-next-phases-review.md).
 Current implementation evidence and ownership:
 [October 21 execution record](2026-10-21-sol-execution-record.md).
 
+See the [anatomy-first implementation plan](2027-01-01-anatomy-first.md) for the January 2027 viewer, research and review queue.
+
 ## Purpose and verified starting point
 
 Move from the current conceptual learning app toward one coherent body → heart

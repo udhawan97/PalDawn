@@ -1,5 +1,5 @@
 {
-  "checked": "2026-09-11",
+  "checked": "2027-01-01",
   "tracks": [
     {
       "id": "heart",
@@ -20,34 +20,52 @@
       "prompt": "Compare electrical conduction, valve movement and blood flow. What does each explain that the others do not?",
       "conditions": [
         {
+          "id": "heartattack",
+          "title": "Heart Attack",
+          "url": "https://medlineplus.gov/heartattack.html",
+          "summary": "A sudden interruption in blood flow to heart muscle deprives it of oxygen. Part of the muscle can die if the blockage persists."
+        },
+        {
+          "id": "coronaryarterydisease",
+          "title": "Coronary Artery Disease",
+          "url": "https://medlineplus.gov/coronaryarterydisease.html",
+          "summary": "Plaque builds up in the arteries feeding the heart itself. Narrowing limits how much oxygen-rich blood can reach heart muscle."
+        },
+        {
           "id": "atrialfibrillation",
           "title": "Atrial Fibrillation",
-          "url": "https://medlineplus.gov/atrialfibrillation.html"
+          "url": "https://medlineplus.gov/atrialfibrillation.html",
+          "summary": "An irregular rhythm disrupts coordination between the upper and lower chambers. The ventricles may fill less completely before they pump."
         },
         {
           "id": "heartvalvediseases",
           "title": "Heart Valve Diseases",
-          "url": "https://medlineplus.gov/heartvalvediseases.html"
+          "url": "https://medlineplus.gov/heartvalvediseases.html",
+          "summary": "A narrowed valve restricts forward flow. A valve that cannot seal lets some blood leak backward, a problem called regurgitation."
         },
         {
           "id": "cardiomyopathy",
           "title": "Cardiomyopathy",
-          "url": "https://medlineplus.gov/cardiomyopathy.html"
+          "url": "https://medlineplus.gov/cardiomyopathy.html",
+          "summary": "The heart muscle can enlarge, thicken or become stiff. These changes can make it harder for the heart to pump."
         },
         {
           "id": "endocarditis",
           "title": "Endocarditis",
-          "url": "https://medlineplus.gov/endocarditis.html"
+          "url": "https://medlineplus.gov/endocarditis.html",
+          "summary": "The lining of a heart chamber or valve becomes inflamed, often after germs reach it through the bloodstream."
         },
         {
           "id": "pericardialdisorders",
           "title": "Pericardial Disorders",
-          "url": "https://medlineplus.gov/pericardialdisorders.html"
+          "url": "https://medlineplus.gov/pericardialdisorders.html",
+          "summary": "The pericardium is the sac around the heart. It can become inflamed or accumulate fluid around the heart."
         },
         {
           "id": "heartfailure",
           "title": "Heart Failure",
-          "url": "https://medlineplus.gov/heartfailure.html"
+          "url": "https://medlineplus.gov/heartfailure.html",
+          "summary": "The heart still beats but cannot supply enough oxygen-rich blood to meet the body’s needs."
         }
       ]
     },
@@ -58,7 +76,12 @@
         "arterial",
         "venous"
       ],
-      "anchors": [],
+      "anchors": [
+        "FMA3734",
+        "FMA10951",
+        "HRA:VH_F_aorta",
+        "HRA:VH_F_inferior_vena_cava"
+      ],
       "function": {
         "title": "How does blood travel through two circulations?",
         "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
@@ -70,32 +93,38 @@
         {
           "id": "atherosclerosis",
           "title": "Atherosclerosis",
-          "url": "https://medlineplus.gov/atherosclerosis.html"
+          "url": "https://medlineplus.gov/atherosclerosis.html",
+          "summary": "Plaque collects inside artery walls. As the artery narrows, less blood can reach the tissues downstream."
         },
         {
           "id": "aorticaneurysm",
           "title": "Aortic Aneurysm",
-          "url": "https://medlineplus.gov/aorticaneurysm.html"
+          "url": "https://medlineplus.gov/aorticaneurysm.html",
+          "summary": "A section of the aorta bulges outward. If its wall gives way, blood can escape into surrounding tissues."
         },
         {
           "id": "peripheralarterialdisease",
           "title": "Peripheral Arterial Disease",
-          "url": "https://medlineplus.gov/peripheralarterialdisease.html"
+          "url": "https://medlineplus.gov/peripheralarterialdisease.html",
+          "summary": "Plaque narrows arteries supplying the limbs, often the legs. Less blood reaches the muscles during activity."
         },
         {
           "id": "deepveinthrombosis",
           "title": "Deep Vein Thrombosis",
-          "url": "https://medlineplus.gov/deepveinthrombosis.html"
+          "url": "https://medlineplus.gov/deepveinthrombosis.html",
+          "summary": "A clot forms in a deep vein, often in the leg. A piece can break off and lodge in a lung artery."
         },
         {
           "id": "vasculitis",
           "title": "Vasculitis",
-          "url": "https://medlineplus.gov/vasculitis.html"
+          "url": "https://medlineplus.gov/vasculitis.html",
+          "summary": "An immune reaction inflames blood vessel walls. Narrowing can reduce the blood supply to affected organs."
         },
         {
           "id": "varicoseveins",
           "title": "Varicose Veins",
-          "url": "https://medlineplus.gov/varicoseveins.html"
+          "url": "https://medlineplus.gov/varicoseveins.html",
+          "summary": "When a vein’s one-way valves fail to seal, blood can pool and stretch the vein, often in the legs."
         }
       ]
     },
@@ -119,39 +148,64 @@
       "prompt": "Compare airway narrowing, altered lung tissue and interrupted pulmonary blood flow. Which part of breathing would you investigate for each?",
       "conditions": [
         {
+          "id": "pneumonia",
+          "title": "Pneumonia",
+          "url": "https://medlineplus.gov/pneumonia.html",
+          "summary": "Infection inflames the air sacs, called alveoli, in one or both lungs. Fluid or pus can take up space normally filled by air."
+        },
+        {
+          "id": "lungcancer",
+          "title": "Lung Cancer",
+          "url": "https://medlineplus.gov/lungcancer.html",
+          "summary": "Cancer often begins in cells lining the air passages. As abnormal cells multiply, they can form a tumor in the lung."
+        },
+        {
+          "id": "emphysema",
+          "title": "Emphysema",
+          "url": "https://medlineplus.gov/emphysema.html",
+          "summary": "Damage to the walls between air sacs leaves larger air spaces. The lungs also lose some of their ability to spring back during exhalation."
+        },
+        {
           "id": "asthma",
           "title": "Asthma",
-          "url": "https://medlineplus.gov/asthma.html"
+          "url": "https://medlineplus.gov/asthma.html",
+          "summary": "The airways can become inflamed and narrow during a flare. Less air moves through them, sometimes producing a wheeze."
         },
         {
           "id": "copd",
           "title": "COPD",
-          "url": "https://medlineplus.gov/copd.html"
+          "url": "https://medlineplus.gov/copd.html",
+          "summary": "Chronic obstructive pulmonary disease limits airflow. The airways can clog with mucus or the air sacs can lose their ability to spring back."
         },
         {
           "id": "pulmonaryfibrosis",
           "title": "Pulmonary Fibrosis",
-          "url": "https://medlineplus.gov/pulmonaryfibrosis.html"
+          "url": "https://medlineplus.gov/pulmonaryfibrosis.html",
+          "summary": "Scarring thickens and stiffens lung tissue. The lungs become harder to expand and less oxygen may reach the blood."
         },
         {
           "id": "pulmonaryembolism",
           "title": "Pulmonary Embolism",
-          "url": "https://medlineplus.gov/pulmonaryembolism.html"
+          "url": "https://medlineplus.gov/pulmonaryembolism.html",
+          "summary": "A clot can travel through a vein and lodge in a lung artery, blocking blood flow to part of the lung."
         },
         {
           "id": "collapsedlung",
           "title": "Collapsed Lung",
-          "url": "https://medlineplus.gov/collapsedlung.html"
+          "url": "https://medlineplus.gov/collapsedlung.html",
+          "summary": "In a pneumothorax, air enters the space between lung and chest wall. The lung can partially or completely collapse."
         },
         {
           "id": "cysticfibrosis",
           "title": "Cystic Fibrosis",
-          "url": "https://medlineplus.gov/cysticfibrosis.html"
+          "url": "https://medlineplus.gov/cysticfibrosis.html",
+          "summary": "An inherited condition makes mucus unusually thick. It can clog the airways and block the passage of digestive enzymes from the pancreas."
         },
         {
           "id": "sleepapnea",
           "title": "Sleep Apnea",
-          "url": "https://medlineplus.gov/sleepapnea.html"
+          "url": "https://medlineplus.gov/sleepapnea.html",
+          "summary": "Breathing repeatedly pauses or becomes shallow during sleep. In the obstructive form, the upper airway narrows or closes."
         }
       ]
     },
@@ -176,32 +230,38 @@
         {
           "id": "epilepsy",
           "title": "Epilepsy",
-          "url": "https://medlineplus.gov/epilepsy.html"
+          "url": "https://medlineplus.gov/epilepsy.html",
+          "summary": "Groups of nerve cells send abnormal signals during repeated seizures. These episodes can affect movement, sensation or awareness."
         },
         {
           "id": "migraine",
           "title": "Migraine",
-          "url": "https://medlineplus.gov/migraine.html"
+          "url": "https://medlineplus.gov/migraine.html",
+          "summary": "Recurrent attacks can cause throbbing head pain, nausea and sensitivity to light or sound. Pain often affects one side."
         },
         {
           "id": "multiplesclerosis",
           "title": "Multiple Sclerosis",
-          "url": "https://medlineplus.gov/multiplesclerosis.html"
+          "url": "https://medlineplus.gov/multiplesclerosis.html",
+          "summary": "Damage to myelin, the insulating layer around nerves in the brain and spinal cord, slows or interrupts signals."
         },
         {
           "id": "parkinsonsdisease",
           "title": "Parkinson's Disease",
-          "url": "https://medlineplus.gov/parkinsonsdisease.html"
+          "url": "https://medlineplus.gov/parkinsonsdisease.html",
+          "summary": "Some nerve cells in the brain produce too little dopamine. Movement can become slower, with stiffness or tremor."
         },
         {
           "id": "meningitis",
           "title": "Meningitis",
-          "url": "https://medlineplus.gov/meningitis.html"
+          "url": "https://medlineplus.gov/meningitis.html",
+          "summary": "The meninges, thin layers surrounding the brain and spinal cord, become inflamed. Several types of infection can cause this."
         },
         {
           "id": "stroke",
           "title": "Stroke",
-          "url": "https://medlineplus.gov/stroke.html"
+          "url": "https://medlineplus.gov/stroke.html",
+          "summary": "An artery can become blocked or a blood vessel can bleed in the brain. Either event can damage brain tissue."
         }
       ]
     },
@@ -226,32 +286,38 @@
         {
           "id": "peripheralnervedisorders",
           "title": "Peripheral Nerve Disorders",
-          "url": "https://medlineplus.gov/peripheralnervedisorders.html"
+          "url": "https://medlineplus.gov/peripheralnervedisorders.html",
+          "summary": "Damage to nerves outside the brain and spinal cord can interrupt messages carrying sensation or controlling muscles."
         },
         {
           "id": "guillainbarresyndrome",
           "title": "Guillain-Barre Syndrome",
-          "url": "https://medlineplus.gov/guillainbarresyndrome.html"
+          "url": "https://medlineplus.gov/guillainbarresyndrome.html",
+          "summary": "The immune system attacks peripheral nerves. Interrupted signals can cause muscle weakness and tingling."
         },
         {
           "id": "myastheniagravis",
           "title": "Myasthenia Gravis",
-          "url": "https://medlineplus.gov/myastheniagravis.html"
+          "url": "https://medlineplus.gov/myastheniagravis.html",
+          "summary": "An immune reaction disrupts communication where a nerve meets a muscle. Repeated use can make the muscle weaker."
         },
         {
           "id": "carpaltunnelsyndrome",
           "title": "Carpal Tunnel Syndrome",
-          "url": "https://medlineplus.gov/carpaltunnelsyndrome.html"
+          "url": "https://medlineplus.gov/carpaltunnelsyndrome.html",
+          "summary": "Pressure on the median nerve inside a narrow passage at the wrist can cause tingling, numbness or weakness in the hand."
         },
         {
           "id": "spinalcordinjuries",
           "title": "Spinal Cord Injuries",
-          "url": "https://medlineplus.gov/spinalcordinjuries.html"
+          "url": "https://medlineplus.gov/spinalcordinjuries.html",
+          "summary": "Damage to the spinal cord interrupts signals between the brain and body. The level of injury helps determine which functions change."
         },
         {
           "id": "sciatica",
           "title": "Sciatica",
-          "url": "https://medlineplus.gov/sciatica.html"
+          "url": "https://medlineplus.gov/sciatica.html",
+          "summary": "Irritation or compression along the sciatic nerve pathway can cause pain that travels from the lower back down the leg."
         }
       ]
     },
@@ -268,7 +334,7 @@
       ],
       "function": {
         "title": "How does the eye turn light into vision?",
-        "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+        "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
         "publisher": "NEI",
         "overview": "The cornea and lens focus incoming light onto the retina. Photoreceptors convert light into electrical signals, which travel through the optic nerve to the brain for visual processing."
       },
@@ -277,27 +343,32 @@
         {
           "id": "cataract",
           "title": "Cataract",
-          "url": "https://medlineplus.gov/cataract.html"
+          "url": "https://medlineplus.gov/cataract.html",
+          "summary": "The normally clear lens becomes cloudy. Less light passes through clearly to the retina at the back of the eye."
         },
         {
           "id": "glaucoma",
           "title": "Glaucoma",
-          "url": "https://medlineplus.gov/glaucoma.html"
+          "url": "https://medlineplus.gov/glaucoma.html",
+          "summary": "Damage to the optic nerve can interrupt signals leaving the eye and gradually reduce the field of vision."
         },
         {
           "id": "retinaldetachment",
           "title": "Retinal Detachment",
-          "url": "https://medlineplus.gov/retinaldetachment.html"
+          "url": "https://medlineplus.gov/retinaldetachment.html",
+          "summary": "The light-sensitive retina pulls away from its usual position at the back of the eye. This separation can cause vision loss."
         },
         {
           "id": "maculardegeneration",
           "title": "Macular Degeneration",
-          "url": "https://medlineplus.gov/maculardegeneration.html"
+          "url": "https://medlineplus.gov/maculardegeneration.html",
+          "summary": "Damage to the macula, the central part of the retina, can blur fine details straight ahead while leaving side vision."
         },
         {
           "id": "diabeticeyeproblems",
           "title": "Diabetic Eye Problems",
-          "url": "https://medlineplus.gov/diabeticeyeproblems.html"
+          "url": "https://medlineplus.gov/diabeticeyeproblems.html",
+          "summary": "High blood glucose can damage the retina’s small vessels. In diabetic retinopathy those vessels may swell or leak."
         }
       ]
     },
@@ -320,29 +391,40 @@
       "prompt": "Trace swallowing, propulsion and digestion as separate processes. How would you distinguish reflux, ulceration and impaired movement?",
       "conditions": [
         {
+          "id": "stomachcancer",
+          "title": "Stomach Cancer",
+          "url": "https://medlineplus.gov/stomachcancer.html",
+          "summary": "Cancer develops in the stomach, the organ that mixes food with acid before passing it to the small intestine."
+        },
+        {
           "id": "gerd",
           "title": "GERD",
-          "url": "https://medlineplus.gov/gerd.html"
+          "url": "https://medlineplus.gov/gerd.html",
+          "summary": "When the muscle at the bottom of the esophagus fails to seal, stomach contents can flow back up. Repeated reflux may irritate the lining."
         },
         {
           "id": "pepticulcer",
           "title": "Peptic Ulcer",
-          "url": "https://medlineplus.gov/pepticulcer.html"
+          "url": "https://medlineplus.gov/pepticulcer.html",
+          "summary": "A sore opens in the lining of the stomach or the duodenum, the first part of the small intestine. Digestive acid can aggravate the injury."
         },
         {
           "id": "eosinophilicesophagitis",
           "title": "Eosinophilic Esophagitis",
-          "url": "https://medlineplus.gov/eosinophilicesophagitis.html"
+          "url": "https://medlineplus.gov/eosinophilicesophagitis.html",
+          "summary": "White blood cells called eosinophils build up in the esophagus. Inflammation can narrow the passage and make food stick."
         },
         {
           "id": "hiatalhernia",
           "title": "Hiatal Hernia",
-          "url": "https://medlineplus.gov/hiatalhernia.html"
+          "url": "https://medlineplus.gov/hiatalhernia.html",
+          "summary": "The upper stomach pushes through an opening in the diaphragm. This can make it easier for stomach acid to move up into the esophagus."
         },
         {
           "id": "swallowingdisorders",
           "title": "Swallowing Disorders",
-          "url": "https://medlineplus.gov/swallowingdisorders.html"
+          "url": "https://medlineplus.gov/swallowingdisorders.html",
+          "summary": "Difficulty moving food, liquid or even saliva from mouth to stomach is called dysphagia. The problem can occur at different stages of swallowing."
         }
       ]
     },
@@ -368,46 +450,50 @@
         {
           "id": "celiacdisease",
           "title": "Celiac Disease",
-          "url": "https://medlineplus.gov/celiacdisease.html"
+          "url": "https://medlineplus.gov/celiacdisease.html",
+          "summary": "An immune reaction to gluten damages the small intestine. Its lining may then absorb fewer nutrients from food."
         },
         {
           "id": "crohnsdisease",
           "title": "Crohn's Disease",
-          "url": "https://medlineplus.gov/crohnsdisease.html"
+          "url": "https://medlineplus.gov/crohnsdisease.html",
+          "summary": "Inflammation can occur anywhere along the digestive tract. It often affects the end of the small intestine and the beginning of the large intestine."
         },
         {
           "id": "ulcerativecolitis",
           "title": "Ulcerative Colitis",
-          "url": "https://medlineplus.gov/ulcerativecolitis.html"
+          "url": "https://medlineplus.gov/ulcerativecolitis.html",
+          "summary": "The inner lining of the colon and rectum becomes inflamed. Sores called ulcers can form on its surface."
         },
         {
           "id": "irritablebowelsyndrome",
           "title": "Irritable Bowel Syndrome",
-          "url": "https://medlineplus.gov/irritablebowelsyndrome.html"
+          "url": "https://medlineplus.gov/irritablebowelsyndrome.html",
+          "summary": "Bowel habits change alongside abdominal pain or cramping. Diarrhea, constipation or both can occur."
         },
         {
           "id": "intestinalobstruction",
           "title": "Intestinal Obstruction",
-          "url": "https://medlineplus.gov/intestinalobstruction.html"
+          "url": "https://medlineplus.gov/intestinalobstruction.html",
+          "summary": "A partial or complete blockage prevents the usual movement of food or stool through the intestine."
         },
         {
           "id": "appendicitis",
           "title": "Appendicitis",
-          "url": "https://medlineplus.gov/appendicitis.html"
+          "url": "https://medlineplus.gov/appendicitis.html",
+          "summary": "The small pouch attached to the beginning of the large intestine becomes inflamed. A blockage inside it can start the process."
         }
       ]
     },
     {
       "id": "liver",
-      "title": "Liver & gallbladder",
+      "title": "Liver",
       "systems": [
         "digestive"
       ],
       "anchors": [
         "FMA7197",
-        "FMA7202",
-        "HRA:VH_F_liver",
-        "HRA:VH_F_gallbladder"
+        "HRA:VH_F_liver"
       ],
       "function": {
         "title": "What roles do bile and the liver play in digestion?",
@@ -418,34 +504,46 @@
       "prompt": "Map bile production, storage and delivery. Compare injury within the liver with obstruction along the biliary route.",
       "conditions": [
         {
+          "id": "livercancer",
+          "title": "Liver Cancer",
+          "url": "https://medlineplus.gov/livercancer.html",
+          "summary": "Primary liver cancer starts in liver tissue. Cancer that reached the liver from another organ retains its original cancer type."
+        },
+        {
           "id": "hepatitis",
           "title": "Hepatitis",
-          "url": "https://medlineplus.gov/hepatitis.html"
+          "url": "https://medlineplus.gov/hepatitis.html",
+          "summary": "Inflammation can injure liver cells and disrupt liver function. Viruses are one of several possible causes."
         },
         {
           "id": "cirrhosis",
           "title": "Cirrhosis",
-          "url": "https://medlineplus.gov/cirrhosis.html"
+          "url": "https://medlineplus.gov/cirrhosis.html",
+          "summary": "As the liver repeatedly repairs damage, scar tissue replaces healthy tissue and interferes with blood flow through the organ."
         },
         {
           "id": "steatoticliverdisease",
           "title": "Steatotic Liver Disease",
-          "url": "https://medlineplus.gov/steatoticliverdisease.html"
+          "url": "https://medlineplus.gov/steatoticliverdisease.html",
+          "summary": "Excess fat accumulates in liver cells. In some forms, inflammation and cell damage develop as well."
         },
         {
           "id": "gallstones",
           "title": "Gallstones",
-          "url": "https://medlineplus.gov/gallstones.html"
+          "url": "https://medlineplus.gov/gallstones.html",
+          "summary": "Substances in bile harden into stones. A stone caught in a duct can interrupt the passage of bile from the gallbladder."
         },
         {
           "id": "hemochromatosis",
           "title": "Hemochromatosis",
-          "url": "https://medlineplus.gov/hemochromatosis.html"
+          "url": "https://medlineplus.gov/hemochromatosis.html",
+          "summary": "Excess iron builds up in tissues. Over time this can damage the liver, heart and other organs."
         },
         {
           "id": "wilsondisease",
           "title": "Wilson Disease",
-          "url": "https://medlineplus.gov/wilsondisease.html"
+          "url": "https://medlineplus.gov/wilsondisease.html",
+          "summary": "An inherited problem with copper removal lets copper accumulate, first in the liver and later in organs such as the brain."
         }
       ]
     },
@@ -470,27 +568,32 @@
         {
           "id": "pancreatitis",
           "title": "Pancreatitis",
-          "url": "https://medlineplus.gov/pancreatitis.html"
+          "url": "https://medlineplus.gov/pancreatitis.html",
+          "summary": "Digestive enzymes can start damaging the pancreas itself. The resulting inflammation can be sudden or long-lasting."
         },
         {
           "id": "diabetestype1",
           "title": "Diabetes Type 1",
-          "url": "https://medlineplus.gov/diabetestype1.html"
+          "url": "https://medlineplus.gov/diabetestype1.html",
+          "summary": "The pancreas makes little or no insulin. Without enough of this hormone, glucose builds up in the blood instead of entering cells normally."
         },
         {
           "id": "diabetestype2",
           "title": "Diabetes Type 2",
-          "url": "https://medlineplus.gov/diabetestype2.html"
+          "url": "https://medlineplus.gov/diabetestype2.html",
+          "summary": "Cells respond poorly to insulin. When the pancreas cannot make enough extra insulin to compensate, blood glucose rises."
         },
         {
           "id": "pancreaticcancer",
           "title": "Pancreatic Cancer",
-          "url": "https://medlineplus.gov/pancreaticcancer.html"
+          "url": "https://medlineplus.gov/pancreaticcancer.html",
+          "summary": "Most pancreatic cancers start in the part of the gland involved in making and transporting digestive juices."
         },
         {
           "id": "hyperglycemia",
           "title": "Hyperglycemia",
-          "url": "https://medlineplus.gov/hyperglycemia.html"
+          "url": "https://medlineplus.gov/hyperglycemia.html",
+          "summary": "Blood glucose rises above its normal range. One cause is too little effective insulin to help glucose move from blood into cells."
         }
       ]
     },
@@ -513,29 +616,40 @@
       "prompt": "Trace blood and filtrate along separate routes. Connect renal function with fluid balance, acid handling and hormone production.",
       "conditions": [
         {
+          "id": "kidneycancer",
+          "title": "Kidney Cancer",
+          "url": "https://medlineplus.gov/kidneycancer.html",
+          "summary": "Many kidney cancers begin in the lining of tiny tubes that help form urine from filtered blood."
+        },
+        {
           "id": "chronickidneydisease",
           "title": "Chronic Kidney Disease",
-          "url": "https://medlineplus.gov/chronickidneydisease.html"
+          "url": "https://medlineplus.gov/chronickidneydisease.html",
+          "summary": "Long-term kidney damage can be present even when filtration is preserved. Waste and extra fluid can build up as kidney function declines."
         },
         {
           "id": "kidneystones",
           "title": "Kidney Stones",
-          "url": "https://medlineplus.gov/kidneystones.html"
+          "url": "https://medlineplus.gov/kidneystones.html",
+          "summary": "Substances in urine can form a solid stone. A stone traveling down a ureter may obstruct the flow of urine."
         },
         {
           "id": "kidneycysts",
           "title": "Kidney Cysts",
-          "url": "https://medlineplus.gov/kidneycysts.html"
+          "url": "https://medlineplus.gov/kidneycysts.html",
+          "summary": "Fluid-filled sacs form in the kidney. A simple cyst is often harmless, while inherited polycystic kidney disease can impair kidney function."
         },
         {
           "id": "diabetickidneyproblems",
           "title": "Diabetic Kidney Problems",
-          "url": "https://medlineplus.gov/diabetickidneyproblems.html"
+          "url": "https://medlineplus.gov/diabetesandkidneydisease.html",
+          "summary": "Long-term high blood glucose can damage the kidneys’ small filters, allowing protein to leak into urine."
         },
         {
           "id": "kidneyfailure",
           "title": "Kidney Failure",
-          "url": "https://medlineplus.gov/kidneyfailure.html"
+          "url": "https://medlineplus.gov/kidneyfailure.html",
+          "summary": "The kidneys can no longer remove enough waste and excess fluid. This also disturbs the balance of minerals in the blood."
         }
       ]
     },
@@ -547,7 +661,10 @@
       ],
       "anchors": [
         "FMA15900",
-        "HRA:VH_F_urinary_bladder"
+        "HRA:VH_F_urinary_bladder",
+        "FMA9704",
+        "HRA:VH_F_right_ureter",
+        "HRA:VH_F_left_ureter"
       ],
       "function": {
         "title": "How are urine storage and emptying coordinated?",
@@ -558,29 +675,40 @@
       "prompt": "Distinguish urine production, transport, storage and emptying. Where would infection, obstruction or altered control fit into the questions?",
       "conditions": [
         {
+          "id": "ureteraldisorders",
+          "title": "Ureteral Disorders",
+          "url": "https://medlineplus.gov/ureteraldisorders.html",
+          "summary": "A blockage in a ureter can slow the passage of urine from kidney to bladder and cause urine to back up."
+        },
+        {
           "id": "urinarytractinfections",
           "title": "Urinary Tract Infections",
-          "url": "https://medlineplus.gov/urinarytractinfections.html"
+          "url": "https://medlineplus.gov/urinarytractinfections.html",
+          "summary": "Bacteria can enter the urinary tract and multiply. An infection in the bladder can spread upward to the kidneys."
         },
         {
           "id": "interstitialcystitis",
           "title": "Interstitial Cystitis",
-          "url": "https://medlineplus.gov/interstitialcystitis.html"
+          "url": "https://medlineplus.gov/interstitialcystitis.html",
+          "summary": "Bladder pain or pressure may occur alongside a frequent, urgent need to urinate. The underlying cause is uncertain."
         },
         {
           "id": "overactivebladder",
           "title": "Overactive Bladder",
-          "url": "https://medlineplus.gov/overactivebladder.html"
+          "url": "https://medlineplus.gov/overactivebladder.html",
+          "summary": "A sudden, hard-to-control urge to urinate may occur frequently and sometimes leads to leakage."
         },
         {
           "id": "urinaryincontinence",
           "title": "Urinary Incontinence",
-          "url": "https://medlineplus.gov/urinaryincontinence.html"
+          "url": "https://medlineplus.gov/urinaryincontinence.html",
+          "summary": "Urine leaks involuntarily. Some leaks follow a rise in pressure, such as a cough, while others follow a sudden urge."
         },
         {
           "id": "bladdercancer",
           "title": "Bladder Cancer",
-          "url": "https://medlineplus.gov/bladdercancer.html"
+          "url": "https://medlineplus.gov/bladdercancer.html",
+          "summary": "Cancer usually begins in cells lining the bladder, the muscular reservoir that holds urine between trips to the bathroom."
         }
       ]
     },
@@ -607,32 +735,38 @@
         {
           "id": "osteoporosis",
           "title": "Osteoporosis",
-          "url": "https://medlineplus.gov/osteoporosis.html"
+          "url": "https://medlineplus.gov/osteoporosis.html",
+          "summary": "Loss of bone mass or changes to its internal structure weaken bone and increase the likelihood of a fracture."
         },
         {
           "id": "osteoarthritis",
           "title": "Osteoarthritis",
-          "url": "https://medlineplus.gov/osteoarthritis.html"
+          "url": "https://medlineplus.gov/osteoarthritis.html",
+          "summary": "Cartilage that normally cushions bone ends breaks down. Other tissues in the joint can also change, making movement painful."
         },
         {
           "id": "rheumatoidarthritis",
           "title": "Rheumatoid Arthritis",
-          "url": "https://medlineplus.gov/rheumatoidarthritis.html"
+          "url": "https://medlineplus.gov/rheumatoidarthritis.html",
+          "summary": "The immune system attacks joint tissues. Inflammation can cause swelling, stiffness and damage to the joint."
         },
         {
           "id": "gout",
           "title": "Gout",
-          "url": "https://medlineplus.gov/gout.html"
+          "url": "https://medlineplus.gov/gout.html",
+          "summary": "Uric acid can form needle-shaped crystals inside a joint. The inflammatory response causes episodes of pain and swelling."
         },
         {
           "id": "fractures",
           "title": "Fractures",
-          "url": "https://medlineplus.gov/fractures.html"
+          "url": "https://medlineplus.gov/fractures.html",
+          "summary": "A bone cracks or breaks. Different fractures can leave the pieces aligned or move them out of position."
         },
         {
           "id": "boneinfections",
           "title": "Bone Infections",
-          "url": "https://medlineplus.gov/boneinfections.html"
+          "url": "https://medlineplus.gov/boneinfections.html",
+          "summary": "Germs can reach bone from an adjacent wound or travel through the blood. This infection is called osteomyelitis."
         }
       ]
     },
@@ -642,9 +776,14 @@
       "systems": [
         "muscular"
       ],
-      "anchors": [],
+      "anchors": [
+        "FMA37682",
+        "FMA37683",
+        "HRA:VH_F_muscles_of_knee",
+        "HRA:VH_F_muscles_of_eye"
+      ],
       "function": {
-        "title": "How do muscles and tendons contribute to movement?",
+        "title": "What can interfere with muscle function?",
         "url": "https://medlineplus.gov/muscledisorders.html",
         "publisher": "MedlinePlus",
         "overview": "Different muscle types support movement and other body functions. Muscle problems may arise from injury, inflammation, inherited conditions or diseases affecting the nerves that control muscles."
@@ -654,27 +793,32 @@
         {
           "id": "musculardystrophy",
           "title": "Muscular Dystrophy",
-          "url": "https://medlineplus.gov/musculardystrophy.html"
+          "url": "https://medlineplus.gov/musculardystrophy.html",
+          "summary": "A group of inherited conditions causes progressive muscle weakness. Different forms affect different muscles and ages."
         },
         {
           "id": "myositis",
           "title": "Myositis",
-          "url": "https://medlineplus.gov/myositis.html"
+          "url": "https://medlineplus.gov/myositis.html",
+          "summary": "Inflammation affects the muscles that move the body. Infection, injury or an immune reaction can be responsible."
         },
         {
           "id": "tendinitis",
           "title": "Tendinitis",
-          "url": "https://medlineplus.gov/tendinitis.html"
+          "url": "https://medlineplus.gov/tendinitis.html",
+          "summary": "A tendon connects muscle to bone. Repeated injury can inflame this band of tissue and make movement painful."
         },
         {
           "id": "sprainsandstrains",
           "title": "Sprains and Strains",
-          "url": "https://medlineplus.gov/sprainsandstrains.html"
+          "url": "https://medlineplus.gov/sprainsandstrains.html",
+          "summary": "A sprain stretches or tears a ligament between bones. A strain affects a muscle or the tendon connecting it to a bone."
         },
         {
           "id": "rotatorcuffinjuries",
           "title": "Rotator Cuff Injuries",
-          "url": "https://medlineplus.gov/rotatorcuffinjuries.html"
+          "url": "https://medlineplus.gov/rotatorcuffinjuries.html",
+          "summary": "Muscles and tendons help hold the upper arm bone in the shoulder socket. A tear can weaken the shoulder and limit lifting."
         }
       ]
     },
@@ -699,32 +843,38 @@
         {
           "id": "eczema",
           "title": "Eczema",
-          "url": "https://medlineplus.gov/eczema.html"
+          "url": "https://medlineplus.gov/eczema.html",
+          "summary": "Several types of skin inflammation fall under this term. Dryness and itching often accompany patches of irritated skin."
         },
         {
           "id": "psoriasis",
           "title": "Psoriasis",
-          "url": "https://medlineplus.gov/psoriasis.html"
+          "url": "https://medlineplus.gov/psoriasis.html",
+          "summary": "An immune system problem speeds up skin cell turnover. Cells accumulate at the surface and form thick, scaly patches."
         },
         {
           "id": "cellulitis",
           "title": "Cellulitis",
-          "url": "https://medlineplus.gov/cellulitis.html"
+          "url": "https://medlineplus.gov/cellulitis.html",
+          "summary": "Bacteria can enter through damaged skin and infect deeper tissue, causing swelling, warmth and tenderness."
         },
         {
           "id": "melanoma",
           "title": "Melanoma",
-          "url": "https://medlineplus.gov/melanoma.html"
+          "url": "https://medlineplus.gov/melanoma.html",
+          "summary": "This skin cancer can develop in a mole or appear as a new spot. Its size, shape or color can change as it grows."
         },
         {
           "id": "burns",
           "title": "Burns",
-          "url": "https://medlineplus.gov/burns.html"
+          "url": "https://medlineplus.gov/burns.html",
+          "summary": "Heat, chemicals, electricity or radiation can injure tissue. The depth of injury determines which skin layers are affected."
         },
         {
           "id": "pressuresores",
           "title": "Pressure Sores",
-          "url": "https://medlineplus.gov/pressuresores.html"
+          "url": "https://medlineplus.gov/pressuresores.html",
+          "summary": "Sustained pressure can damage skin and underlying tissue, especially over bony areas such as the heels and hips."
         }
       ]
     },
@@ -749,32 +899,38 @@
         {
           "id": "lupus",
           "title": "Lupus",
-          "url": "https://medlineplus.gov/lupus.html"
+          "url": "https://medlineplus.gov/lupus.html",
+          "summary": "An immune attack on healthy tissue causes inflammation. The skin, joints, kidneys and other organs can be affected."
         },
         {
           "id": "lymphoma",
           "title": "Lymphoma",
-          "url": "https://medlineplus.gov/lymphoma.html"
+          "url": "https://medlineplus.gov/lymphoma.html",
+          "summary": "Lymphoma is cancer that begins in lymphocytes, white blood cells involved in immune defense. Hodgkin and non-Hodgkin lymphomas are the two main groups."
         },
         {
           "id": "lymphedema",
           "title": "Lymphedema",
-          "url": "https://medlineplus.gov/lymphedema.html"
+          "url": "https://medlineplus.gov/lymphedema.html",
+          "summary": "When the lymphatic system cannot drain fluid properly, lymph collects in soft tissues and causes swelling."
         },
         {
           "id": "spleendiseases",
           "title": "Spleen Diseases",
-          "url": "https://medlineplus.gov/spleendiseases.html"
+          "url": "https://medlineplus.gov/spleendiseases.html",
+          "summary": "The spleen helps remove worn-out blood cells and fight infection. Some illnesses enlarge it, making it more vulnerable to injury."
         },
         {
           "id": "allergy",
           "title": "Allergy",
-          "url": "https://medlineplus.gov/allergy.html"
+          "url": "https://medlineplus.gov/allergy.html",
+          "summary": "The immune system reacts to a substance such as pollen that most people tolerate. The response can affect skin or airways."
         },
         {
           "id": "autoimmunediseases",
           "title": "Autoimmune Diseases",
-          "url": "https://medlineplus.gov/autoimmunediseases.html"
+          "url": "https://medlineplus.gov/autoimmunediseases.html",
+          "summary": "The immune system mistakenly attacks the body’s own cells. Which tissues it targets helps explain why symptoms vary."
         }
       ]
     },
@@ -798,32 +954,38 @@
         {
           "id": "hyperthyroidism",
           "title": "Hyperthyroidism",
-          "url": "https://medlineplus.gov/hyperthyroidism.html"
+          "url": "https://medlineplus.gov/hyperthyroidism.html",
+          "summary": "An overactive thyroid releases excess thyroid hormones, speeding up many processes that regulate energy use."
         },
         {
           "id": "hypothyroidism",
           "title": "Hypothyroidism",
-          "url": "https://medlineplus.gov/hypothyroidism.html"
+          "url": "https://medlineplus.gov/hypothyroidism.html",
+          "summary": "The thyroid releases too little hormone. Processes that depend on thyroid hormones can slow down throughout the body."
         },
         {
           "id": "addisondisease",
           "title": "Addison Disease",
-          "url": "https://medlineplus.gov/addisondisease.html"
+          "url": "https://medlineplus.gov/addisondisease.html",
+          "summary": "The outer layer of the adrenal glands makes too little cortisol and often too little aldosterone. This can affect blood pressure and salt balance."
         },
         {
           "id": "cushingssyndrome",
           "title": "Cushing's Syndrome",
-          "url": "https://medlineplus.gov/cushingssyndrome.html"
+          "url": "https://medlineplus.gov/cushingsyndrome.html",
+          "summary": "Long exposure to excess cortisol or high doses of glucocorticoid medicines can change fat distribution and weaken muscles."
         },
         {
           "id": "pituitarydisorders",
           "title": "Pituitary Disorders",
-          "url": "https://medlineplus.gov/pituitarydisorders.html"
+          "url": "https://medlineplus.gov/pituitarydisorders.html",
+          "summary": "Changes in hormone output from the pituitary at the base of the brain can affect growth or alter how other glands work."
         },
         {
           "id": "parathyroiddisorders",
           "title": "Parathyroid Disorders",
-          "url": "https://medlineplus.gov/parathyroiddisorders.html"
+          "url": "https://medlineplus.gov/parathyroiddisorders.html",
+          "summary": "These small glands regulate calcium levels. A change in parathyroid hormone output can shift the amount of calcium in blood."
         }
       ]
     },
@@ -838,7 +1000,7 @@
         "HRA:VH_F_ovary"
       ],
       "function": {
-        "title": "How can the menstrual cycle be understood as a feedback loop?",
+        "title": "What happens to the uterine lining during the menstrual cycle?",
         "url": "https://medlineplus.gov/menstruation.html",
         "publisher": "MedlinePlus",
         "overview": "The menstrual cycle prepares the body for pregnancy. When pregnancy does not occur, the uterine lining is shed. Cycle timing varies, making a single fixed calendar an incomplete description."
@@ -846,34 +1008,58 @@
       "prompt": "Compare uterine, ovarian and endocrine research questions. What makes two conditions with overlapping symptoms mechanistically different?",
       "conditions": [
         {
+          "id": "ovariancancer",
+          "title": "Ovarian Cancer",
+          "url": "https://medlineplus.gov/genetics/condition/ovarian-cancer/",
+          "summary": "Ovarian cancer includes several types. Some begin in the cells lining a fallopian tube and spread to an ovary."
+        },
+        {
+          "id": "uterinecancer",
+          "title": "Uterine Cancer",
+          "url": "https://medlineplus.gov/uterinecancer.html",
+          "summary": "The most common form starts in the endometrium, the lining of the uterus. A less common form begins in muscle or other uterine tissue."
+        },
+        {
+          "id": "cervicalcancer",
+          "title": "Cervical Cancer",
+          "url": "https://medlineplus.gov/cervicalcancer.html",
+          "summary": "Cancer begins at the narrow lower end of the uterus. Most cases develop after a persistent infection with a high-risk type of HPV."
+        },
+        {
           "id": "endometriosis",
           "title": "Endometriosis",
-          "url": "https://medlineplus.gov/endometriosis.html"
+          "url": "https://medlineplus.gov/endometriosis.html",
+          "summary": "Tissue similar to the lining of the uterus grows elsewhere, often in the pelvis. The affected areas can become painful."
         },
         {
           "id": "polycysticovarysyndrome",
           "title": "Polycystic Ovary Syndrome",
-          "url": "https://medlineplus.gov/polycysticovarysyndrome.html"
+          "url": "https://medlineplus.gov/polycysticovarysyndrome.html",
+          "summary": "Hormone changes can prevent the ovaries from releasing an egg regularly. Periods can become irregular or stop."
         },
         {
           "id": "uterinefibroids",
           "title": "Uterine Fibroids",
-          "url": "https://medlineplus.gov/uterinefibroids.html"
+          "url": "https://medlineplus.gov/uterinefibroids.html",
+          "summary": "Noncancerous growths of muscle and other tissue develop in or around the uterine wall. Some cause pressure or heavy bleeding."
         },
         {
           "id": "ovariancysts",
           "title": "Ovarian Cysts",
-          "url": "https://medlineplus.gov/ovariancysts.html"
+          "url": "https://medlineplus.gov/ovariancysts.html",
+          "summary": "Fluid-filled sacs can form within or on the surface of an ovary, often as part of the cycle that releases an egg."
         },
         {
           "id": "pelvicinflammatorydisease",
           "title": "Pelvic Inflammatory Disease",
-          "url": "https://medlineplus.gov/pelvicinflammatorydisease.html"
+          "url": "https://medlineplus.gov/pelvicinflammatorydisease.html",
+          "summary": "Infection of reproductive organs can leave scars in the fallopian tubes and make it harder for an egg to travel to the uterus."
         },
         {
           "id": "femaleinfertility",
           "title": "Female Infertility",
-          "url": "https://medlineplus.gov/femaleinfertility.html"
+          "url": "https://medlineplus.gov/femaleinfertility.html",
+          "summary": "Several processes can affect the chance of pregnancy. One example is an ovary that does not regularly release an egg."
         }
       ]
     },
@@ -898,27 +1084,32 @@
         {
           "id": "enlargedprostatebph",
           "title": "Enlarged Prostate (BPH)",
-          "url": "https://medlineplus.gov/enlargedprostatebph.html"
+          "url": "https://medlineplus.gov/enlargedprostatebph.html",
+          "summary": "Noncancerous growth of the prostate can squeeze the urethra just below the bladder and slow the flow of urine."
         },
         {
           "id": "prostatecancer",
           "title": "Prostate Cancer",
-          "url": "https://medlineplus.gov/prostatecancer.html"
+          "url": "https://medlineplus.gov/prostatecancer.html",
+          "summary": "Cells in the prostate, a gland below the bladder that contributes fluid to semen, begin growing out of control."
         },
         {
           "id": "testicularcancer",
           "title": "Testicular Cancer",
-          "url": "https://medlineplus.gov/testicularcancer.html"
+          "url": "https://medlineplus.gov/testicularcancer.html",
+          "summary": "Cancer develops in one or both testes, the organs that produce sperm and hormones such as testosterone."
         },
         {
           "id": "testiculardisorders",
           "title": "Testicular Disorders",
-          "url": "https://medlineplus.gov/testiculardisorders.html"
+          "url": "https://medlineplus.gov/testiculardisorders.html",
+          "summary": "The testes produce sperm and hormones. Their position in the scrotum leaves them vulnerable to injury, and infection can cause inflammation."
         },
         {
           "id": "maleinfertility",
           "title": "Male Infertility",
-          "url": "https://medlineplus.gov/maleinfertility.html"
+          "url": "https://medlineplus.gov/maleinfertility.html",
+          "summary": "Hormone problems can affect sperm production. A blockage in the ducts that carry sperm can also limit fertility."
         }
       ]
     },
@@ -928,7 +1119,9 @@
       "systems": [
         "pregnancy"
       ],
-      "anchors": [],
+      "anchors": [
+        "HRA:VH_F_placenta"
+      ],
       "function": {
         "title": "What changes are followed across pregnancy?",
         "url": "https://medlineplus.gov/pregnancy.html",
@@ -940,27 +1133,556 @@
         {
           "id": "ectopicpregnancy",
           "title": "Ectopic Pregnancy",
-          "url": "https://medlineplus.gov/ectopicpregnancy.html"
+          "url": "https://medlineplus.gov/ectopicpregnancy.html",
+          "summary": "A fertilized egg implants outside the uterine cavity, most often in a fallopian tube. The tube cannot support the growing pregnancy."
         },
         {
           "id": "highbloodpressureinpregnancy",
           "title": "High Blood Pressure in Pregnancy",
-          "url": "https://medlineplus.gov/highbloodpressureinpregnancy.html"
+          "url": "https://medlineplus.gov/highbloodpressureinpregnancy.html",
+          "summary": "Blood pressure can rise during pregnancy. In preeclampsia, high pressure can accompany signs of organ damage, including kidney or liver injury."
         },
         {
           "id": "diabetesandpregnancy",
           "title": "Diabetes and Pregnancy",
-          "url": "https://medlineplus.gov/diabetesandpregnancy.html"
+          "url": "https://medlineplus.gov/diabetesandpregnancy.html",
+          "summary": "Diabetes may be present before pregnancy. Gestational diabetes develops during pregnancy when the body cannot make enough insulin to meet the increased demand."
         },
         {
           "id": "pretermlabor",
           "title": "Preterm Labor",
-          "url": "https://medlineplus.gov/pretermlabor.html"
+          "url": "https://medlineplus.gov/pretermlabor.html",
+          "summary": "Labor begins before 37 weeks of pregnancy are complete. It can lead to an early birth, but the two events are distinct."
         },
         {
           "id": "miscarriage",
           "title": "Miscarriage",
-          "url": "https://medlineplus.gov/miscarriage.html"
+          "url": "https://medlineplus.gov/miscarriage.html",
+          "summary": "Early pregnancy loss is often linked to a chromosome change that disrupts development. In many cases the exact cause is unknown."
+        }
+      ]
+    },
+    {
+      "id": "airways",
+      "title": "Trachea & bronchi",
+      "systems": [
+        "respiratory"
+      ],
+      "anchors": [
+        "FMA7393",
+        "FMA7394",
+        "HRA:VH_F_tracheobronchial_tree",
+        "HRA:VH_F_trachea"
+      ],
+      "function": {
+        "title": "How does air reach both lungs?",
+        "url": "https://www.nhlbi.nih.gov/health/lungs/respiratory-system",
+        "publisher": "NHLBI",
+        "overview": "Air travels down the trachea, or windpipe, which divides into two main bronchi. Inside each lung, smaller branches called bronchioles lead toward the alveoli. These tiny air sacs are where oxygen enters the blood."
+      },
+      "prompt": "Trace the first fork of the airway. How would narrowing above that fork differ from a blockage in one branch?",
+      "conditions": [
+        {
+          "id": "acutebronchitis",
+          "title": "Acute Bronchitis",
+          "url": "https://medlineplus.gov/acutebronchitis.html",
+          "summary": "The lining of the bronchi becomes inflamed, often during a viral illness. The resulting cough can bring up mucus."
+        },
+        {
+          "id": "chronicbronchitis",
+          "title": "Chronic Bronchitis",
+          "url": "https://medlineplus.gov/chronicbronchitis.html",
+          "summary": "Long-lasting irritation and inflammation in the airways cause excess mucus and a persistent cough that can limit airflow."
+        },
+        {
+          "id": "bronchialdisorders",
+          "title": "Bronchial Disorders",
+          "url": "https://medlineplus.gov/bronchialdisorders.html",
+          "summary": "Different problems change the airways in different ways. For example, in bronchiectasis, damaged bronchi become wide and scarred."
+        },
+        {
+          "id": "trachealdisorders",
+          "title": "Tracheal Disorders",
+          "url": "https://medlineplus.gov/trachealdisorders.html",
+          "summary": "The trachea carries air between the throat and bronchi. Inflammation or an abnormal narrowing can obstruct that passage."
+        },
+        {
+          "id": "croup",
+          "title": "Croup",
+          "url": "https://medlineplus.gov/croup.html",
+          "summary": "Swelling around the voice box and windpipe can narrow the upper airway, causing a barking cough and noisy breathing."
+        }
+      ]
+    },
+    {
+      "id": "colon",
+      "title": "Colon & rectum",
+      "systems": [
+        "digestive"
+      ],
+      "anchors": [
+        "FMA222905",
+        "FMA14544",
+        "HRA:VH_F_colon",
+        "HRA:VH_F_rectum"
+      ],
+      "function": {
+        "title": "Where does liquid waste become stool?",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "publisher": "NIDDK",
+        "overview": "After digestion in the small intestine, the remaining material enters the large intestine. The colon absorbs water as its muscles move the contents forward. The rectum stores stool before it leaves the body."
+      },
+      "prompt": "Follow the route from the ascending colon to the rectum. How is the role of the colon different from that of the rectum?",
+      "conditions": [
+        {
+          "id": "colorectalcancer",
+          "title": "Colorectal Cancer",
+          "url": "https://medlineplus.gov/colorectalcancer.html",
+          "summary": "Cancer develops in the colon or rectum. It can start as a small growth on the lining, called a polyp."
+        },
+        {
+          "id": "colonicpolyps",
+          "title": "Colonic Polyps",
+          "url": "https://medlineplus.gov/colonicpolyps.html",
+          "summary": "Growths form on the inner surface of the colon or rectum. Some types can develop into cancer over time."
+        },
+        {
+          "id": "diverticulosisanddiverticulitis",
+          "title": "Diverticulosis and Diverticulitis",
+          "url": "https://medlineplus.gov/diverticulosisanddiverticulitis.html",
+          "summary": "Small pouches form at weak points in the colon wall. The pouches are called diverticula. Inflammation of a pouch is diverticulitis."
+        },
+        {
+          "id": "constipation",
+          "title": "Constipation",
+          "url": "https://medlineplus.gov/constipation.html",
+          "summary": "Bowel movements become less frequent or difficult. Stool can become dry, hard and painful to pass."
+        },
+        {
+          "id": "rectaldisorders",
+          "title": "Rectal Disorders",
+          "url": "https://medlineplus.gov/rectaldisorders.html",
+          "summary": "The rectum stores stool. Inflammation, infection or difficulty controlling stool can affect this final segment of the large intestine."
+        }
+      ]
+    },
+    {
+      "id": "biliary",
+      "title": "Gallbladder & bile ducts",
+      "systems": [
+        "digestive"
+      ],
+      "anchors": [
+        "FMA7202",
+        "FMA9706",
+        "FMA14539",
+        "HRA:VH_F_gallbladder",
+        "HRA:VH_F_common_bile_duct",
+        "HRA:VH_F_cystic_duct"
+      ],
+      "function": {
+        "title": "How does bile reach a meal?",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/digestive-system-how-it-works",
+        "publisher": "NIDDK",
+        "overview": "The liver makes bile. Between meals the gallbladder stores it. During digestion the gallbladder squeezes bile into ducts that carry it to the small intestine, where it helps digest fat."
+      },
+      "prompt": "Trace the path from the gallbladder into the ducts. Which part stores bile and which parts carry it?",
+      "conditions": [
+        {
+          "id": "gallstones",
+          "title": "Gallstones",
+          "url": "https://medlineplus.gov/gallstones.html",
+          "summary": "Substances in bile harden into stones. A stone caught in a duct can interrupt the passage of bile from the gallbladder."
+        },
+        {
+          "id": "gallbladderdiseases",
+          "title": "Gallbladder Diseases",
+          "url": "https://medlineplus.gov/gallbladderdiseases.html",
+          "summary": "A blockage can prevent the gallbladder from emptying bile normally. Stones are a common reason for this obstruction."
+        },
+        {
+          "id": "bileductdiseases",
+          "title": "Bile Duct Diseases",
+          "url": "https://medlineplus.gov/bileductdiseases.html",
+          "summary": "Narrowing or blockage in a bile duct disrupts flow from the liver to the small intestine. Bile can build up in the liver."
+        },
+        {
+          "id": "bileductcancer",
+          "title": "Bile Duct Cancer",
+          "url": "https://medlineplus.gov/bileductcancer.html",
+          "summary": "Cancer forms in the tubes that carry bile. A growth in a duct can obstruct the passage of bile into the small intestine."
+        },
+        {
+          "id": "gallbladdercancer",
+          "title": "Gallbladder Cancer",
+          "url": "https://medlineplus.gov/gallbladdercancer.html",
+          "summary": "Cancer begins in the small organ that stores bile under the liver. Early growth may cause few noticeable changes."
+        }
+      ]
+    },
+    {
+      "id": "retina",
+      "title": "Retina",
+      "systems": [
+        "sensory"
+      ],
+      "anchors": [
+        "FMA58604",
+        "HRA:VH_F_retina_R",
+        "HRA:VH_F_retina_L"
+      ],
+      "function": {
+        "title": "Where does light become a nerve signal?",
+        "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
+        "publisher": "NEI",
+        "overview": "Locate the retina along the back of the eye. Light focused onto this layer activates cells called photoreceptors. Their electrical signals pass through the optic nerve to the brain, where we perceive an image."
+      },
+      "prompt": "Compare a cloudy lens and a detached retina. At what point in the path from light to vision does each interfere?",
+      "conditions": [
+        {
+          "id": "retinaldisorders",
+          "title": "Retinal Disorders",
+          "url": "https://medlineplus.gov/retinaldisorders.html",
+          "summary": "Damage to the light-sensitive layer at the back of the eye can disrupt the signals sent to the brain and change vision."
+        },
+        {
+          "id": "retinaldetachment",
+          "title": "Retinal Detachment",
+          "url": "https://medlineplus.gov/retinaldetachment.html",
+          "summary": "The light-sensitive retina pulls away from its usual position at the back of the eye. This separation can cause vision loss."
+        },
+        {
+          "id": "maculardegeneration",
+          "title": "Macular Degeneration",
+          "url": "https://medlineplus.gov/maculardegeneration.html",
+          "summary": "Damage to the macula, the central part of the retina, can blur fine details straight ahead while leaving side vision."
+        },
+        {
+          "id": "diabeticeyeproblems",
+          "title": "Diabetic Eye Problems",
+          "url": "https://medlineplus.gov/diabeticeyeproblems.html",
+          "summary": "High blood glucose can damage the retina’s small vessels. In diabetic retinopathy those vessels may swell or leak."
+        },
+        {
+          "id": "visionimpairmentandblindness",
+          "title": "Vision Impairment and Blindness",
+          "url": "https://medlineplus.gov/visionimpairmentandblindness.html",
+          "summary": "Loss of sight can range from difficulty seeing fine details even with glasses to the loss of nearly all vision."
+        }
+      ]
+    },
+    {
+      "id": "spine",
+      "title": "Vertebral column",
+      "systems": [
+        "skeletal"
+      ],
+      "anchors": [
+        "FMA13478",
+        "HRA:VH_F_vertebrae"
+      ],
+      "function": {
+        "title": "How can the spine protect the spinal cord and still bend?",
+        "url": "https://medlineplus.gov/spineinjuriesanddisorders.html",
+        "publisher": "MedlinePlus",
+        "overview": "The vertebrae are a series of bones that support the trunk and surround the spinal cord. Their arrangement allows movement. A change in the space around nerve tissue can put pressure on the cord or a nerve."
+      },
+      "prompt": "Compare the vertebrae with the spinal cord. Which structure provides support and which carries signals?",
+      "conditions": [
+        {
+          "id": "scoliosis",
+          "title": "Scoliosis",
+          "url": "https://medlineplus.gov/scoliosis.html",
+          "summary": "Viewed from behind, the spine curves sideways. The curve may resemble the letter C or S."
+        },
+        {
+          "id": "herniateddisk",
+          "title": "Herniated Disk",
+          "url": "https://medlineplus.gov/herniateddisk.html",
+          "summary": "The soft center of a spinal disc pushes through its outer layer. A nearby nerve can become irritated."
+        },
+        {
+          "id": "spinalstenosis",
+          "title": "Spinal Stenosis",
+          "url": "https://medlineplus.gov/spinalstenosis.html",
+          "summary": "A narrowing within the spinal column reduces the space available for the spinal cord or nerves and can put pressure on them."
+        },
+        {
+          "id": "spineinjuriesanddisorders",
+          "title": "Spine Injuries and Disorders",
+          "url": "https://medlineplus.gov/spineinjuriesanddisorders.html",
+          "summary": "Damage to a vertebra or disc can change spinal movement. Pressure on a nearby nerve can cause pain away from the injured area."
+        },
+        {
+          "id": "ankylosingspondylitis",
+          "title": "Ankylosing Spondylitis",
+          "url": "https://medlineplus.gov/ankylosingspondylitis.html",
+          "summary": "Inflammation affects joints in the spine and where it meets the pelvis. Over time vertebrae can join together and limit movement."
+        }
+      ]
+    },
+    {
+      "id": "lymphatic",
+      "title": "Thymus & lymph nodes",
+      "systems": [
+        "lymphatic"
+      ],
+      "anchors": [
+        "FMA9607",
+        "HRA:VH_F_thymus",
+        "HRA:Yao_lymph_node"
+      ],
+      "function": {
+        "title": "How do immune cells and lymph move through the body?",
+        "url": "https://medlineplus.gov/lymphaticdiseases.html",
+        "publisher": "MedlinePlus",
+        "overview": "The thymus helps develop immune cells. Lymph vessels carry fluid and white blood cells through a network of nodes. In those nodes, white blood cells help fight infection. The network also helps drain fluid from tissues."
+      },
+      "prompt": "How would a blockage in a lymph vessel change the tissue it drains? Compare this with a disease involving the white blood cells themselves.",
+      "conditions": [
+        {
+          "id": "lymphaticdiseases",
+          "title": "Lymphatic Diseases",
+          "url": "https://medlineplus.gov/lymphaticdiseases.html",
+          "summary": "A problem with lymph vessels or nodes can affect fluid drainage or the body’s response to infection."
+        },
+        {
+          "id": "thymuscancer",
+          "title": "Thymus Cancer",
+          "url": "https://medlineplus.gov/thymuscancer.html",
+          "summary": "A tumor can develop in the thymus, an organ behind the breastbone involved in the development of immune cells."
+        },
+        {
+          "id": "hodgkinlymphoma",
+          "title": "Hodgkin Lymphoma",
+          "url": "https://medlineplus.gov/hodgkinlymphoma.html",
+          "summary": "This cancer starts in a type of white blood cell in the lymphatic system. Lymph nodes can enlarge as abnormal cells accumulate."
+        },
+        {
+          "id": "lymphoma",
+          "title": "Lymphoma",
+          "url": "https://medlineplus.gov/lymphoma.html",
+          "summary": "Lymphoma is cancer that begins in lymphocytes, white blood cells involved in immune defense. Hodgkin and non-Hodgkin lymphomas are the two main groups."
+        },
+        {
+          "id": "lymphedema",
+          "title": "Lymphedema",
+          "url": "https://medlineplus.gov/lymphedema.html",
+          "summary": "When the lymphatic system cannot drain fluid properly, lymph collects in soft tissues and causes swelling."
+        }
+      ]
+    },
+    {
+      "id": "valves",
+      "title": "Heart valves",
+      "systems": [
+        "cardiac"
+      ],
+      "anchors": [
+        "FMA7234",
+        "FMA7235",
+        "FMA7236",
+        "FMA7246",
+        "HRA:VH_F_tricuspid_valve",
+        "HRA:VH_F_mitral_valve",
+        "HRA:VH_F_aortic_valve",
+        "HRA:VH_F_pulmonary_valve"
+      ],
+      "function": {
+        "title": "How do four valves guide blood through the heart?",
+        "url": "https://www.nhlbi.nih.gov/health/heart/blood-flow",
+        "publisher": "NHLBI",
+        "overview": "The tricuspid and mitral valves admit blood to the right and left ventricles. The pulmonary and aortic valves let blood leave for the lungs and body. Each valve has flaps that close to limit reverse flow."
+      },
+      "prompt": "Trace blood across the mitral and aortic valves. Where could blood flow backward if the mitral valve leaked?",
+      "conditions": [
+        {
+          "id": "heartvalvediseases",
+          "title": "Heart Valve Diseases",
+          "url": "https://medlineplus.gov/heartvalvediseases.html",
+          "summary": "A narrowed valve restricts forward flow. A valve that cannot seal lets some blood leak backward, a problem called regurgitation."
+        },
+        {
+          "id": "mitralvalveprolapse",
+          "title": "Mitral Valve Prolapse",
+          "url": "https://medlineplus.gov/mitralvalveprolapse.html",
+          "summary": "One or both flaps of the mitral valve bulge back toward the left atrium. Some blood may leak backward as the ventricle contracts."
+        },
+        {
+          "id": "congenitalheartdefects",
+          "title": "Congenital Heart Defects",
+          "url": "https://medlineplus.gov/congenitalheartdefects.html",
+          "summary": "A structural difference present at birth can change how blood moves through the heart or the vessels connected to it."
+        },
+        {
+          "id": "endocarditis",
+          "title": "Endocarditis",
+          "url": "https://medlineplus.gov/endocarditis.html",
+          "summary": "The lining of a heart chamber or valve becomes inflamed, often after germs reach it through the bloodstream."
+        },
+        {
+          "id": "heartfailure",
+          "title": "Heart Failure",
+          "url": "https://medlineplus.gov/heartfailure.html",
+          "summary": "The heart still beats but cannot supply enough oxygen-rich blood to meet the body’s needs."
+        }
+      ]
+    },
+    {
+      "id": "adrenals",
+      "title": "Adrenal glands",
+      "systems": [
+        "endocrine"
+      ],
+      "anchors": [
+        "FMA15629",
+        "FMA15630"
+      ],
+      "function": {
+        "title": "How do two small glands help regulate pressure and stress?",
+        "url": "https://medlineplus.gov/adrenalglanddisorders.html",
+        "publisher": "MedlinePlus",
+        "overview": "An adrenal gland sits above each kidney. These glands release several hormones into blood, including cortisol, aldosterone and adrenaline. Together their signals help regulate blood pressure, energy use and responses to stress."
+      },
+      "prompt": "Locate the glands above the kidneys. How would too little cortisol differ from a prolonged excess?",
+      "conditions": [
+        {
+          "id": "adrenalglanddisorders",
+          "title": "Adrenal Gland Disorders",
+          "url": "https://medlineplus.gov/adrenalglanddisorders.html",
+          "summary": "The adrenal glands can produce too much or too little hormone. This can affect blood pressure, energy use or the stress response."
+        },
+        {
+          "id": "addisondisease",
+          "title": "Addison Disease",
+          "url": "https://medlineplus.gov/addisondisease.html",
+          "summary": "The outer layer of the adrenal glands makes too little cortisol and often too little aldosterone. This can affect blood pressure and salt balance."
+        },
+        {
+          "id": "cushingssyndrome",
+          "title": "Cushing's Syndrome",
+          "url": "https://medlineplus.gov/cushingsyndrome.html",
+          "summary": "Long exposure to excess cortisol or high doses of glucocorticoid medicines can change fat distribution and weaken muscles."
+        },
+        {
+          "id": "adrenalglandcancer",
+          "title": "Adrenal Gland Cancer",
+          "url": "https://medlineplus.gov/adrenalglandcancer.html",
+          "summary": "A malignant growth can develop in an adrenal gland above a kidney. Most adrenal tumors are benign."
+        },
+        {
+          "id": "pheochromocytoma",
+          "title": "Pheochromocytoma",
+          "url": "https://medlineplus.gov/pheochromocytoma.html",
+          "summary": "This tumor usually develops in an adrenal gland. It can release excess hormones that cause spikes in blood pressure."
+        }
+      ]
+    },
+    {
+      "id": "pituitary",
+      "title": "Hypothalamus & pituitary",
+      "systems": [
+        "nervous",
+        "endocrine"
+      ],
+      "anchors": [
+        "FMA62008",
+        "FMA13889",
+        "HRA:Allen_hypothalamus_L",
+        "HRA:Allen_hypothalamus_R"
+      ],
+      "function": {
+        "title": "How can the brain adjust the output of a distant gland?",
+        "url": "https://medlineplus.gov/ency/anatomyvideos/000048.htm",
+        "publisher": "MedlinePlus",
+        "overview": "The hypothalamus sends signals to the pituitary at the base of the brain. Some pituitary hormones then act on other glands. As a target gland releases more hormone, feedback can reduce the signals that stimulated it."
+      },
+      "prompt": "Sketch the signals from hypothalamus to pituitary to target gland. Where does information travel back?",
+      "conditions": [
+        {
+          "id": "pituitarydisorders",
+          "title": "Pituitary Disorders",
+          "url": "https://medlineplus.gov/pituitarydisorders.html",
+          "summary": "Changes in hormone output from the pituitary at the base of the brain can affect growth or alter how other glands work."
+        },
+        {
+          "id": "pituitarytumors",
+          "title": "Pituitary Tumors",
+          "url": "https://medlineplus.gov/pituitarytumors.html",
+          "summary": "A growth at the base of the brain can produce extra hormones or press on nearby structures. Many remain small and cause no symptoms."
+        },
+        {
+          "id": "diabetesinsipidus",
+          "title": "Diabetes Insipidus",
+          "url": "https://medlineplus.gov/diabetesinsipidus.html",
+          "summary": "The kidneys release large amounts of dilute urine. One cause is inadequate release of the hormone that helps the kidneys conserve water."
+        },
+        {
+          "id": "growthdisorders",
+          "title": "Growth Disorders",
+          "url": "https://medlineplus.gov/growthdisorders.html",
+          "summary": "The pituitary releases growth hormone. In childhood, too much or too little of this signal can change how quickly bones grow."
+        },
+        {
+          "id": "cushingssyndrome",
+          "title": "Cushing's Syndrome",
+          "url": "https://medlineplus.gov/cushingsyndrome.html",
+          "summary": "Long exposure to excess cortisol or high doses of glucocorticoid medicines can change fat distribution and weaken muscles."
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "Hippocampus & memory",
+      "systems": [
+        "nervous"
+      ],
+      "anchors": [
+        "FMA62493",
+        "HRA:Allen_head_of_hippocampus_L",
+        "HRA:Allen_body_of_hippocampus_L",
+        "HRA:Allen_tail_of_hippocampus_L",
+        "HRA:Allen_head_of_hippocampus_R",
+        "HRA:Allen_body_of_hippocampus_R",
+        "HRA:Allen_tail_of_hippocampus_R"
+      ],
+      "function": {
+        "title": "Which parts of the brain help form lasting memories?",
+        "url": "https://medlineplus.gov/ency/imagepages/19244.htm",
+        "publisher": "MedlinePlus",
+        "overview": "The hippocampus and amygdala are parts of the brain’s limbic system. They contribute to forming long-term memories. The limbic system also plays a role in emotion and behavior and has close links to the sense of smell."
+      },
+      "prompt": "Locate the hippocampus on each side of the brain. How does forming a lasting memory differ from holding a detail for just a few seconds?",
+      "conditions": [
+        {
+          "id": "traumaticbraininjury",
+          "title": "Traumatic Brain Injury",
+          "url": "https://medlineplus.gov/traumaticbraininjury.html",
+          "summary": "A blow or jolt to the head can disrupt brain function. Memory, concentration and the ability to think clearly may change after the injury."
+        },
+        {
+          "id": "mildcognitiveimpairment",
+          "title": "Mild Cognitive Impairment",
+          "url": "https://medlineplus.gov/mildcognitiveimpairment.html",
+          "summary": "Memory or thinking changes exceed what is typical for a person’s age, while most everyday activities remain manageable."
+        },
+        {
+          "id": "dementia",
+          "title": "Dementia",
+          "url": "https://medlineplus.gov/dementia.html",
+          "summary": "Loss of cognitive abilities such as memory and reasoning interferes with daily life. Several different diseases can cause this pattern."
+        },
+        {
+          "id": "alzheimersdisease",
+          "title": "Alzheimer's Disease",
+          "url": "https://medlineplus.gov/alzheimersdisease.html",
+          "summary": "Changes in brain regions involved in memory, thinking and language can gradually make learning and everyday tasks more difficult."
+        },
+        {
+          "id": "lewybodydementia",
+          "title": "Lewy Body Dementia",
+          "url": "https://medlineplus.gov/lewybodydementia.html",
+          "summary": "Deposits of a protein called alpha-synuclein build up in brain regions involved in movement, memory and thinking."
         }
       ]
     }

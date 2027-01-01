@@ -41,6 +41,11 @@ test('scene-free playback advances and pauses on the renderer-neutral clock', as
 test('3D playback advances on the same single clock', async ({ page }) => {
   await page.goto('./')
   await page.getByRole('button', { name: 'Begin the voyage' }).click()
+  // Start timing after the lazy voyage has drawn its first WebGL frame.
+  await page.waitForFunction(() => {
+    const gl = document.querySelector('canvas[data-engine]')?.getContext('webgl2')
+    return Boolean(gl?.getParameter(gl.CURRENT_PROGRAM))
+  })
   const slider = page.getByRole('slider', { name: 'Journey position' })
   const before = Number(await slider.inputValue())
   await page.waitForTimeout(1250)

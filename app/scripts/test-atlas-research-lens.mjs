@@ -15,14 +15,19 @@ try {
   const { DISEASES, diseaseById } = await server.ssrLoadModule('/src/data/diseases.ts')
 
   assert.equal(ATLAS_EVIDENCE_STATUS.reviewStatus, 'pending')
-  assert.equal(ATLAS_EVIDENCE_STATUS.sourcesCheckedOn, '2026-08-22')
+  assert.equal(ATLAS_EVIDENCE_STATUS.sourcesCheckedOn, '2027-01-01')
 
   for (const disease of DISEASES) {
     const ledger = buildAtlasEvidenceLedger(disease)
     assert.deepEqual(ledger.danglingSourceIds, [], `${disease.id} must not contain dangling source references`)
     assert.equal(ledger.sourceCoverage.length, disease.sources.length)
     assert.equal(ledger.sourcedStepCount, disease.steps.length, `${disease.id} must link every authored step to a known source`)
+    const ranking = ledger.sourceCoverage.find(({ source }) => source.id === 'who-top-ten')
+    assert.deepEqual(ranking?.stepIndexes, [], `${disease.id}: ranking context must stay separate from mechanism evidence`)
     for (const coverage of ledger.sourceCoverage) {
+      if (coverage.source.id !== 'who-top-ten') {
+        assert.ok(coverage.stepIndexes.length, `${disease.id}: ${coverage.source.id} has no linked steps`)
+      }
       assert.ok(coverage.stepIndexes.every((index) => index >= 0 && index < disease.steps.length))
     }
   }
@@ -30,10 +35,6 @@ try {
   const diabetes = buildAtlasEvidenceLedger(diseaseById('diabetes'))
   const digestion = diabetes.sourceCoverage.find(({ source }) => source.id === 'niddk-digestion')
   assert.deepEqual(digestion?.stepIndexes, [0, 1], 'digestive-system evidence must route to the authored meal and absorption steps')
-
-  const heart = buildAtlasEvidenceLedger(diseaseById('ischaemic-heart-disease'))
-  const indexContext = heart.sourceCoverage.find(({ source }) => source.id === 'who-top-ten')
-  assert.deepEqual(indexContext?.stepIndexes, [], 'ranking context must not be presented as step evidence')
 } finally {
   await server.close()
 }

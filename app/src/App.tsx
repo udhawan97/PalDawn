@@ -53,7 +53,7 @@ function SceneLoading({ onTextVoyage }: { onTextVoyage: () => void }) {
     <div className="scene-loading" role="status" aria-live="polite">
       <span className="scene-loading-signal" aria-hidden="true" />
       <div>
-        <p>Preparing the conceptual 3D body…</p>
+        <p>Preparing the First Light voyage…</p>
         {slow ? (
           <>
             <small>The diagram is taking longer than expected. Your saved learning is unchanged.</small>
@@ -142,8 +142,8 @@ function RenderFallback({
         alt=""
         aria-hidden="true"
       />
-      <p className="eyebrow">PalDawn · Mechanism Lens</p>
-      <h1 id="scene-recovery-title">The 3D map could not start.</h1>
+      <p className="eyebrow">PalDawn · First Light</p>
+      <h1 id="scene-recovery-title">The 3D voyage could not start.</h1>
       <p>{reason} The disease guides and First Light text voyage remain available, and your saved position and settings stay on this device.</p>
       <p>Unsaved work stays in this tab. Continue without 3D to copy or export it before reloading.</p>
       <div className="fallback-actions">
@@ -154,7 +154,7 @@ function RenderFallback({
           Continue without 3D
         </button>
       </div>
-      <p className="synthetic-stamp">Conceptual systems map · education only · not diagnosis</p>
+      <p className="synthetic-stamp">First Light · education only · not diagnosis</p>
     </main>
   )
 }
@@ -171,9 +171,12 @@ function JourneyApp() {
   const textVoyagePreferred = useSettings((s) => s.textVoyagePreferred)
   const setTextVoyagePreferred = useSettings((s) => s.setTextVoyagePreferred)
   const textVoyage = textVoyagePreferred || recoveryTextVoyage
-  const recoveryActive = !textVoyage && (!webgl2 || sceneIssue !== null)
+  const showVoyage = useExperience(s => s.entered)
+  const atlasOpen = useAtlas(s => s.open)
+  const renderVoyage = showVoyage && !atlasOpen
+  const recoveryActive = renderVoyage && !textVoyage && (!webgl2 || sceneIssue !== null)
   const recoveryReturnFocus = useRef<HTMLElement | null>(null)
-  const sceneOwner = useMemo(() => ({ active: true }), [textVoyage, recoveryActive, sceneAttempt])
+  const sceneOwner = useMemo(() => ({ active: true }), [renderVoyage, textVoyage, recoveryActive, sceneAttempt])
   const tier = resolveTier(qualityTier)
 
   useLayoutEffect(() => {
@@ -234,7 +237,7 @@ function JourneyApp() {
   return (
     <div className={`app-root${textVoyage ? ' app-root--text' : ''}`}>
       {!recoveryActive && <JourneyPlaybackDriver />}
-      {textVoyage ? <div className="text-voyage-backdrop" aria-hidden="true" /> : recoveryActive ? null : <SceneBoundary key={sceneAttempt} onFailure={() => {
+      {!renderVoyage ? null : textVoyage ? <div className="text-voyage-backdrop" aria-hidden="true" /> : recoveryActive ? null : <SceneBoundary key={sceneAttempt} onFailure={() => {
         if (!sceneOwner.active) return
         setSceneReloadRequired(true)
         reportSceneIssue(sceneRecoveryRequested
@@ -270,10 +273,8 @@ function JourneyApp() {
 
 
 const AnatomyStudy = import.meta.env.VITE_ANATOMY_PREVIEW ? lazy(() => import('./anatomy/AnatomyStudy')) : null
-const AnatomyLanding = import.meta.env.VITE_ANATOMY_PREVIEW ? lazy(() => import('./anatomy/AnatomyLanding')) : null
-
 const candidateView = (url: URL): string => {
-  if (url.hash.startsWith('#atlas/')) return 'journeys'
+  if (url.hash.startsWith('#atlas/')) return url.searchParams.get('from') === 'condition' && url.searchParams.get('study') === 'anatomy' ? 'anatomy' : 'journeys'
   if (url.hash === '#home') return 'journeys'
   if (url.hash === '#body') return 'anatomy'
   if (url.hash === '#conditions' || url.hash === '#study') return 'journeys'
@@ -283,48 +284,38 @@ const candidateView = (url: URL): string => {
 function AnatomyCandidate() {
   const [view, setView] = useState(() => candidateView(new URL(window.location.href)))
   const [anatomyStudy, setAnatomyStudy] = useState<AnatomyStudySession | null>(null)
-  const [requestedBodyPart, setRequestedBodyPart] = useState<BodyPartId | null>(null)
-  const [returnView, setReturnView] = useState<'home' | 'journeys'>(() =>
-    new URL(window.location.href).hash.startsWith('#atlas/') ? 'journeys' : 'home')
-  const navigate = (next: string, reference?: 'male' | 'female') => {
+  type Request = { bodyPart?: BodyPartId; conceptId?: string }
+  const request: Request | undefined = history.state?.paldawnAnatomy
+  const navigate = (next: string, detail?: Request) => {
     useExperience.getState().pause()
     const url = new URL(window.location.href)
-    if (reference) url.searchParams.set('reference', reference)
-    if (next === 'home') {
-      url.searchParams.delete('study')
+    if (next === 'home') url.searchParams.delete('study')
+    else url.searchParams.set('study', next)
+    if (next === 'anatomy' && url.hash.startsWith('#atlas/')) url.searchParams.set('from', 'condition')
+    else {
+      url.searchParams.delete('from')
       url.hash = ''
-    } else url.searchParams.set('study', next)
-    if (next === 'anatomy' && !url.hash.startsWith('#atlas/')) url.hash = ''
-    window.history.pushState(window.history.state, '', url); setView(next)
+    }
+    history.pushState({ ...history.state, paldawnAnatomy: next === 'anatomy' ? detail ?? {} : undefined }, '', url)
+    setView(next)
   }
   useEffect(() => {
     const follow = () => setView(candidateView(new URL(window.location.href)))
-    const open = (event: Event) => {
-      const url = new URL(window.location.href)
-      setReturnView(url.hash.startsWith('#atlas/') ? 'journeys' : candidateView(url) === 'journeys' ? 'journeys' : 'home')
-      setRequestedBodyPart((event as CustomEvent<{ bodyPart?: BodyPartId }>).detail?.bodyPart ?? null)
-      navigate('anatomy')
-    }
+    const open = (event: Event) => navigate('anatomy', (event as CustomEvent<Request>).detail)
     window.addEventListener('paldawn:open-anatomy', open); window.addEventListener('popstate', follow)
     return () => { window.removeEventListener('paldawn:open-anatomy', open); window.removeEventListener('popstate', follow) }
   }, [])
-  const closeStudy = () => {
+  const closeStudy = (lessonSelected = false) => {
     const url = new URL(window.location.href)
-    if (!url.hash.startsWith('#atlas/')) {
-      navigate(returnView)
-      return
-    }
-    if (returnView === 'journeys') {
-      window.history.back()
-      return
-    }
-    useExperience.getState().pause()
+    if (!url.hash.startsWith('#atlas/')) return navigate('home')
+    if (!lessonSelected && request) return history.back()
     url.searchParams.delete('study')
-    window.history.replaceState(window.history.state, '', url)
+    url.searchParams.delete('from')
+    history.replaceState({ ...history.state, paldawnAnatomy: undefined }, '', url)
     setView('journeys')
   }
   return <Suspense fallback={<main className="fallback"><h1>Opening PalDawn…</h1><button onClick={() => navigate('journeys')}>Continue to disease pathways</button></main>}>
-    {view === 'anatomy' && AnatomyStudy ? <AnatomyStudy onClose={closeStudy} retainedStudy={anatomyStudy} onRetainStudy={setAnatomyStudy} requestedBodyPart={requestedBodyPart}/> : view === 'home' && AnatomyLanding ? <AnatomyLanding onExplore={(sex) => { setRequestedBodyPart(null); setReturnView('home'); navigate('anatomy', sex) }} onJourneys={() => navigate('journeys')}/> : <JourneyApp/>}
+    {view === 'anatomy' && AnatomyStudy ? <AnatomyStudy onClose={closeStudy} retainedStudy={anatomyStudy} onRetainStudy={setAnatomyStudy} requestedBodyPart={request?.bodyPart} requestedConcept={request?.conceptId}/> : <JourneyApp/>}
   </Suspense>
 }
 export default function App() {

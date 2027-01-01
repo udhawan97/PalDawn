@@ -1,3 +1,5 @@
+import { AnatomyFigure } from './AnatomyFigure'
+import { type BodyPartId } from '../data/diseases'
 import { useCallback, useDeferredValue, useEffect, useMemo, useLayoutEffect, useRef, useState } from 'react'
 import {
   JOURNEY,
@@ -158,7 +160,8 @@ function PanelButton({ panel, children }: { panel: Exclude<OpenPanel, null>; chi
   )
 }
 
-function Intro() {
+function Intro({ textVoyage }: { textVoyage: boolean }) {
+  const [organ, setOrgan] = useState<BodyPartId>('lungs')
   const start = useExperience((state) => state.start)
   const resume = useExperience((state) => state.resume)
   const progress = useExperience((state) => state.progress)
@@ -179,47 +182,22 @@ function Intro() {
   }
 
   return (
-    <section className="intro" aria-labelledby="intro-title">
-      <p className="eyebrow">Body systems, with connections</p>
-      <h1 id="intro-title" aria-label="Enter the body. Follow what happens next." tabIndex={-1}>
-        <span>Enter the body.</span>
-        <span className="intro-brand-route" aria-hidden="true">
-          <img
-            src={`${import.meta.env.BASE_URL}${reducedMotion ? 'icon-static.svg' : 'icon.svg'}`}
-            alt=""
-          />
-          <i />
-        </span>
-        <span>Follow what happens next.</span>
-      </h1>
-      <p className="intro-copy">
-        The 3D body is a conceptual learning map, not reviewed anatomy. Choose a body structure, follow a condition mechanism, or return to saved learning.
-      </p>
-      <p className="intro-study-map" aria-label="Study from structure to system to mechanism to source">
-        <span>Structure</span><i aria-hidden="true" />
-        <span>System</span><i aria-hidden="true" />
-        <span>Mechanism</span><i aria-hidden="true" />
-        <span>Source</span>
-      </p>
-      <div className="intro-destinations" aria-label="Choose where to start">
-        <article>
-          <span>Structure first</span>
-          <h2>Explore the body</h2>
-          <p>{import.meta.env.VITE_ANATOMY_PREVIEW ? 'Choose a male or female reference, then select any available structure.' : 'See how the conceptual body and the local male/female Anatomy Lab differ.'}</p>
-          <button className="primary-action" type="button" data-panel="body" onClick={openBody}>Explore the body <span aria-hidden="true">↗</span></button>
-        </article>
-        <article>
-          <span>Condition first</span>
-          <h2>Understand a condition</h2>
-          <p>Open a source-linked pathway with its diagram, explanation, steps, and study controls.</p>
-          <div>
-            <button className="primary-action" type="button" data-atlas-opener="intro-lung" onClick={() => openDisease('lower-respiratory-infection', '[data-atlas-opener="intro-lung"]')}>Open lung infection <span aria-hidden="true">↗</span></button>
-            <button className="secondary-action" type="button" onClick={browseConditions}>Browse conditions</button>
-          </div>
-        </article>
-      </div>
+    <main className="atlas-home" aria-labelledby="intro-title">
+      <section className="intro">
+        <p className="eyebrow">Human anatomy</p>
+        <h1 id="intro-title" tabIndex={-1}>Enter the body. <em>Follow what happens next.</em></h1>
+        <p className="intro-copy">{import.meta.env.VITE_ANATOMY_PREVIEW
+          ? 'Choose a reference, separate its structures, or select an organ to see it up close.'
+          : 'Choose an organ in the drawing. Hide the labels to test yourself, then see what changes in disease.'}</p>
+        <div className="home-routes">
+          <button className="home-primary" type="button" data-panel="body" onClick={openBody}>
+            {import.meta.env.VITE_ANATOMY_PREVIEW ? 'Explore the body' : 'Open 3D Anatomy Lab'} <span aria-hidden="true">↗</span>
+          </button>
+          <button type="button" data-atlas-opener="intro-lung" onClick={() => openDisease('lower-respiratory-infection', '[data-atlas-opener="intro-lung"]')}>Open lung infection <span aria-hidden="true">→</span></button>
+          <button type="button" data-atlas-opener="intro-diabetes" onClick={() => openDisease('diabetes', '[data-atlas-opener="intro-diabetes"]')}>Explore diabetes <span aria-hidden="true">→</span></button>
+          <button type="button" onClick={browseConditions}>Browse conditions <span aria-hidden="true">→</span></button>
+        </div>
       <div className="intro-actions" data-resume-available={resumeAvailable}>
-        <button className="secondary-action" type="button" data-atlas-opener="intro-diabetes" onClick={() => openDisease('diabetes', '[data-atlas-opener="intro-diabetes"]')}>Explore diabetes</button>
         <button className="secondary-action begin-action" type="button" onClick={() => start(reducedMotion)}>
           {reducedMotion ? 'Enter step mode' : 'Begin the voyage'}
         </button>
@@ -230,11 +208,10 @@ function Intro() {
         ) : null}
         <PanelButton panel="mission">Read the mission</PanelButton>
       </div>
-      <p className="synthetic-stamp">
-        <span aria-hidden="true">◇</span>
-        Conceptual systems map · education only · not diagnosis
-      </p>
-    </section>
+      </section>
+      <AnatomyFigure organ={organ} onOrgan={setOrgan} textOnly={textVoyage}/>
+      <TopDiseasesRail />
+    </main>
   )
 }
 
@@ -424,33 +401,28 @@ function ControlDeck() {
 }
 
 function BodyPanel() {
-  const setOpenPanel = useExperience((state) => state.setOpenPanel)
-  const openDisease = useAtlas((state) => state.openDisease)
+  const [notice, setNotice] = useState('')
   return (
     <div className="body-access-panel">
-      <p className="panel-kicker">Explore body</p>
-      <h2 id="panel-title">Two body views, with different jobs.</h2>
-      <p>
-        The public condition map uses project-authored conceptual geometry to explain mechanisms. The detailed male and female reference assemblies remain a separately prepared local Anatomy Lab candidate while qualified anatomy and clinical review is pending.
-      </p>
+      <p className="panel-kicker">3D Anatomy Lab</p>
+      <h2 id="panel-title">Explore the body in 3D</h2>
+      <p>Choose between 2,234 male and 888 female reference meshes. Separate layers, isolate an organ and follow its connections to a condition.</p>
       <div className="body-access-options">
         <article>
-          <span>Available here</span>
-          <h3>Conceptual systems body</h3>
-          <p>Follow ten source-linked condition pathways, focus a named structure, and return to the whole body at any step.</p>
-          <button type="button" onClick={() => {
-            setOpenPanel(null, { resumePlayback: false })
-            openDisease('lower-respiratory-infection', '[data-panel="body"]')
-          }}>Open the whole-body systems map</button>
+          <h3>Start on this computer</h3>
+          <p>With PalDawn downloaded, double-click <b>Open PalDawn.command</b> on Mac. Or run this in the project’s <b>app</b> folder with Node.js 22.12+, Git and curl.</p>
+          <code>npm run lab</code>
+          <button type="button" onClick={async () => setNotice(await copyText('npm run lab') ? 'Command copied.' : 'Select the command above to copy it.')}>Copy command</button>
+          <p role="status">{notice}</p>
+          <p>The first run downloads the models and opens your browser. A website cannot start a program on your computer by itself.</p>
         </article>
         <article>
-          <span>Local review candidate</span>
-          <h3>Male and female reference anatomy</h3>
-          <p>Browse 2,234 male-reference meshes or 888 female-reference meshes, system layers, structures, reading tracks, and explicit pathway links.</p>
-          <a href="https://github.com/udhawan97/PalDawn/blob/main/docs/ANATOMY-LAB.md" target="_blank" rel="noreferrer">Run Anatomy Lab locally ↗</a>
+          <h3>Already running?</h3>
+          <p>Open the lab on its usual local port. If the launcher printed a different address, use that one.</p>
+          <a href="http://127.0.0.1:4318/PalDawn/" target="_blank" rel="noreferrer">Open local lab ↗</a>
         </article>
       </div>
-      <p className="body-access-boundary" role="note">The two reference assemblies are not a matched pair, complete human anatomy, or clinically reviewed course.</p>
+      <p className="body-access-boundary" role="note">The models cover different structures. The female skeleton and muscle layers are partial. Qualified anatomy and clinical review is pending.</p>
     </div>
   )
 }
@@ -1793,7 +1765,10 @@ export function FlightDeck({
       if (next !== null) useExperience.getState().setProgress(next)
     }
     const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
-    if (navigation?.type !== 'reload') followHash()
+    const saved = useExperience.getState()
+    const retry = new URL(window.location.href).searchParams.has('scene-retry')
+    if (retry && stageIdFromHash(window.location.hash) === stageAt(saved.progress).id) saved.resume()
+    else if (navigation?.type !== 'reload') followHash()
     window.addEventListener('hashchange', followHash)
     return () => window.removeEventListener('hashchange', followHash)
   }, [])
@@ -2055,7 +2030,7 @@ export function FlightDeck({
           />
           <span className="wordmark-name">PalDawn</span>
         </a>
-        <p className="build-mark">PAL · DAWN / MECHANISM LENS</p>
+        <p className="build-mark">ANATOMY ATLAS</p>
         <nav className="utility-nav" aria-label="Primary navigation">
           <button className="text-button" type="button" onClick={() => openHome()}>Home</button>
           <button className="text-button" type="button" data-panel="body" aria-expanded={openPanel === 'body'} onClick={() => openBody()}>Explore body</button>
@@ -2133,12 +2108,12 @@ export function FlightDeck({
           ) : null}
         </div>
       </div>
-      <div className="canvas-label" aria-hidden="true">
-        <span>{textVoyage ? 'TEXT VOYAGE' : atlasOpen || !entered ? '3D SYSTEMS MAP' : 'SYNTHETIC MODEL'}</span>
-        <span>{textVoyage ? 'SCENE-FREE ROUTE' : atlasOpen || !entered ? 'CONCEPTUAL / NOT TO SCALE' : 'NO ANATOMICAL SCALE'}</span>
-      </div>
+      {entered && !atlasOpen && <div className="canvas-label" aria-hidden="true">
+        <span>{textVoyage ? 'TEXT VOYAGE' : 'SYNTHETIC MODEL'}</span>
+        <span>{textVoyage ? 'SCENE-FREE ROUTE' : 'NO ANATOMICAL SCALE'}</span>
+      </div>}
       {atlasOpen ? <DiseaseExplorer rendererAvailable={!textVoyage} /> : null}
-      {!atlasOpen && !entered ? <><Intro /><TopDiseasesRail /></> : null}
+      {!atlasOpen && !entered ? <Intro textVoyage={textVoyage} /> : null}
       {!atlasOpen && atlasRouteNotice ? <p className="atlas-route-notice" role="alert">{atlasRouteNotice}</p> : null}
       {!atlasOpen && completed ? (
         <CompletionSummary />

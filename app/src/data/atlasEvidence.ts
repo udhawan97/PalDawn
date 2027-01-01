@@ -1,8 +1,8 @@
 import type { DiseaseDefinition, DiseaseSource } from './diseases'
 
 export const ATLAS_EVIDENCE_STATUS = {
-  sourcesCheckedOn: '2026-08-22',
-  sourcesCheckedLabel: '22 Aug 2026',
+  sourcesCheckedOn: '2027-01-01',
+  sourcesCheckedLabel: '1 Jan 2027',
   reviewStatus: 'pending',
   reviewLabel: 'Named qualified review pending',
 } as const

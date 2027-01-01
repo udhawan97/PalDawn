@@ -1,1422 +1,1467 @@
 {
   "app/package.json": {
-    "mtime": 1797866278.7862887,
-    "ast_hash": "bb236e2e8c6324ed12baecaa6633d512",
+    "mtime": 1798805035.6470068,
+    "ast_hash": "d13104debf05e15cfe6f902b3c7aa456",
     "semantic_hash": ""
   },
   "app/scripts/license-inventory.mjs": {
-    "mtime": 1798718460.3527055,
-    "ast_hash": "e2d98b2f2d404d7f4b8fcbd357f59801",
+    "mtime": 1798805465.3227108,
+    "ast_hash": "7774a68383d556f86c7ed5a843d5ed47",
     "semantic_hash": ""
   },
   "app/src/App.tsx": {
-    "mtime": 1793300870.5374417,
-    "ast_hash": "3c6a361c9de5d777aabe5e475aca372c",
+    "mtime": 1798805517.5660791,
+    "ast_hash": "a59392cc12a6b3b7c19a422ec716278a",
     "semantic_hash": ""
   },
   "app/src/main.tsx": {
-    "mtime": 1793300870.5462673,
+    "mtime": 1798804480.585237,
     "ast_hash": "13f00c23cdfc36d24530eca258fbbf31",
     "semantic_hash": ""
   },
   "app/src/state/settings.ts": {
-    "mtime": 1793300870.549788,
+    "mtime": 1798804480.5884247,
     "ast_hash": "75e8823959932b0f1837e7f44725fd96",
     "semantic_hash": ""
   },
   "app/src/vite-env.d.ts": {
-    "mtime": 1793300870.5522857,
+    "mtime": 1798804480.5902753,
     "ast_hash": "ba96bde96d3f81e99a09d115def7ae3d",
     "semantic_hash": ""
   },
   "app/src/webgl.ts": {
-    "mtime": 1793300870.5524793,
+    "mtime": 1798804480.5904627,
     "ast_hash": "320c821fd038cc4496453e90afeb01ce",
     "semantic_hash": "320c821fd038cc4496453e90afeb01ce"
   },
   "app/third-party-license-inventory.json": {
-    "mtime": 1798718627.3797603,
+    "mtime": 1798806301.1845229,
     "ast_hash": "45cb9790206caa03a98d9eff7158aab4",
     "semantic_hash": ""
   },
   "app/tsconfig.app.json": {
-    "mtime": 1793300870.5601661,
+    "mtime": 1798804480.5962732,
     "ast_hash": "f907385e022c7073789c2256dfe4fee7",
     "semantic_hash": ""
   },
   "app/tsconfig.json": {
-    "mtime": 1793300870.560674,
+    "mtime": 1798804480.5971937,
     "ast_hash": "cebcd0aef9a53b9c724ac53266f03437",
     "semantic_hash": "cebcd0aef9a53b9c724ac53266f03437"
   },
   "app/tsconfig.node.json": {
-    "mtime": 1793300870.560846,
+    "mtime": 1798804480.5973659,
     "ast_hash": "757ac43aab286b5f7e791f6c15a744a4",
     "semantic_hash": ""
   },
   "app/vite.config.ts": {
-    "mtime": 1798718497.230818,
+    "mtime": 1798804480.5974607,
     "ast_hash": "6d45997d07695462a6f4831032c0a9dd",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/ccbync-asset.json": {
-    "mtime": 1793300870.6179216,
+    "mtime": 1798804480.6602216,
     "ast_hash": "1af44a9647a1ef86eda81e184a182918",
     "semantic_hash": "1af44a9647a1ef86eda81e184a182918"
   },
   "pipeline/provenance/fixtures/invalid/code-review-mismatch.json": {
-    "mtime": 1793300870.618199,
+    "mtime": 1798804480.660611,
     "ast_hash": "8c071a366eedd1dc99b573d86b9f594b",
     "semantic_hash": "8c071a366eedd1dc99b573d86b9f594b"
   },
   "pipeline/provenance/fixtures/invalid/gpl-code.json": {
-    "mtime": 1793300870.6183114,
+    "mtime": 1798804480.6607265,
     "ast_hash": "9feec15750f9627b19a8405198cfcacc",
     "semantic_hash": "9feec15750f9627b19a8405198cfcacc"
   },
   "pipeline/provenance/fixtures/invalid/medical-without-review.json": {
-    "mtime": 1793300870.6190646,
+    "mtime": 1798804480.66153,
     "ast_hash": "15671c84cfc4e6682f73d0879bbac42a",
     "semantic_hash": "15671c84cfc4e6682f73d0879bbac42a"
   },
   "pipeline/provenance/fixtures/invalid/missing-license.json": {
-    "mtime": 1793300870.6191664,
+    "mtime": 1798804480.6616378,
     "ast_hash": "a5ba1d89e4027a2609279bc2e703f3da",
     "semantic_hash": "a5ba1d89e4027a2609279bc2e703f3da"
   },
   "pipeline/provenance/fixtures/invalid/premature-used.json": {
-    "mtime": 1793300870.619281,
+    "mtime": 1798804480.6617448,
     "ast_hash": "1d5a0d272bc0e1641ee9f46a38c2f716",
     "semantic_hash": "1d5a0d272bc0e1641ee9f46a38c2f716"
   },
   "pipeline/provenance/fixtures/invalid/sharealike-in-code-zone.json": {
-    "mtime": 1793300870.6193793,
+    "mtime": 1798804480.6618533,
     "ast_hash": "0d40e53e98e04d04612d0a31851ddfac",
     "semantic_hash": "0d40e53e98e04d04612d0a31851ddfac"
   },
   "pipeline/provenance/fixtures/valid/ccbysa-content-planned.json": {
-    "mtime": 1793300870.6197355,
+    "mtime": 1798804480.6622243,
     "ast_hash": "624d17c01cb848b6a830751d866c31d0",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/valid/medical-content-used-reviewed.json": {
-    "mtime": 1793300870.6198328,
+    "mtime": 1798804480.6623313,
     "ast_hash": "5669eb1b5a7289dca364bc223564bfe0",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/valid/mit-code-dependency-used.json": {
-    "mtime": 1793300870.6199334,
+    "mtime": 1798804480.6624439,
     "ast_hash": "d7fc120251a9a7ac32abc5d2d7830201",
     "semantic_hash": "d7fc120251a9a7ac32abc5d2d7830201"
   },
   "pipeline/provenance/records/npm--react--19.2.8.json": {
-    "mtime": 1793300870.621328,
+    "mtime": 1798804480.6639502,
     "ast_hash": "d43f656e87e06c6f214989cca70a7cf8",
     "semantic_hash": "d43f656e87e06c6f214989cca70a7cf8"
   },
   "pipeline/provenance/records/npm--react-dom--19.2.8.json": {
-    "mtime": 1793300870.6215377,
+    "mtime": 1798804480.664077,
     "ast_hash": "18bf85c0e82de850a0f003b0c3fdbfc8",
     "semantic_hash": "18bf85c0e82de850a0f003b0c3fdbfc8"
   },
   "pipeline/provenance/records/npm--react-three-drei--10.7.8.json": {
-    "mtime": 1793300870.6216505,
+    "mtime": 1798804480.664193,
     "ast_hash": "7b26644ed45dab2b7f899f1f3a64e956",
     "semantic_hash": "7b26644ed45dab2b7f899f1f3a64e956"
   },
   "pipeline/provenance/records/npm--react-three-fiber--9.7.0.json": {
-    "mtime": 1793300870.6218517,
+    "mtime": 1798804480.6643252,
     "ast_hash": "25914d847438ee51d5c31cf921f1045f",
     "semantic_hash": "25914d847438ee51d5c31cf921f1045f"
   },
   "pipeline/provenance/records/npm--react-three-postprocessing--3.0.5.json": {
-    "mtime": 1793300870.6219766,
+    "mtime": 1798804480.6644545,
     "ast_hash": "98cca7f126f2f74ba168c145a45b69dd",
     "semantic_hash": "98cca7f126f2f74ba168c145a45b69dd"
   },
   "pipeline/provenance/records/npm--three--0.185.1.json": {
-    "mtime": 1793300870.6220865,
+    "mtime": 1798804480.6645765,
     "ast_hash": "9f123774b9dd1111ff2469199efb2eab",
     "semantic_hash": "9f123774b9dd1111ff2469199efb2eab"
   },
   "pipeline/provenance/records/npm--types-node--26.2.0.json": {
-    "mtime": 1793300870.6222,
+    "mtime": 1798804480.6646984,
     "ast_hash": "5f7062d5ae5c099dad4079636a3bf7eb",
     "semantic_hash": "5f7062d5ae5c099dad4079636a3bf7eb"
   },
   "pipeline/provenance/records/npm--types-react--19.2.18.json": {
-    "mtime": 1793300870.6223035,
+    "mtime": 1798804480.6648088,
     "ast_hash": "cc7c203ca7f01b72baf8a41ed6970df2",
     "semantic_hash": "cc7c203ca7f01b72baf8a41ed6970df2"
   },
   "pipeline/provenance/records/npm--types-react-dom--19.2.4.json": {
-    "mtime": 1793300870.6224256,
+    "mtime": 1798804480.664921,
     "ast_hash": "fa3b7c049d47a983b7fb587410bc1a19",
     "semantic_hash": "fa3b7c049d47a983b7fb587410bc1a19"
   },
   "pipeline/provenance/records/npm--typescript--7.0.2.json": {
-    "mtime": 1793300870.6226413,
+    "mtime": 1798804480.6650264,
     "ast_hash": "84dcb51a6eefc346795703b4a196c2ef",
     "semantic_hash": "84dcb51a6eefc346795703b4a196c2ef"
   },
   "pipeline/provenance/records/npm--vitejs-plugin-react--6.0.5.json": {
-    "mtime": 1793300870.6230164,
+    "mtime": 1798804480.6653087,
     "ast_hash": "cffb39927377d6870e85274ebc760f3f",
     "semantic_hash": "cffb39927377d6870e85274ebc760f3f"
   },
   "pipeline/provenance/records/npm--zustand--5.0.15.json": {
-    "mtime": 1793300870.6232142,
+    "mtime": 1798804480.665519,
     "ast_hash": "ac5d6ca81bba45783af3512f65730221",
     "semantic_hash": "ac5d6ca81bba45783af3512f65730221"
   },
   "pipeline/provenance/run-checks.mjs": {
-    "mtime": 1793300870.624836,
-    "ast_hash": "368836fe20045c5696331ae66e4d9c0c",
+    "mtime": 1798805465.322562,
+    "ast_hash": "5526e16f166fe12d0d4b39547bc1896a",
     "semantic_hash": ""
   },
   "pipeline/provenance/schema.json": {
-    "mtime": 1793300870.624949,
+    "mtime": 1798804480.667163,
     "ast_hash": "ff9fc79c9c38d09c2fe305d592cb80cb",
     "semantic_hash": ""
   },
   "pipeline/provenance/tools/gen-npm-records.mjs": {
-    "mtime": 1793300870.6251938,
+    "mtime": 1798804480.6674616,
     "ast_hash": "617f21ae59c53554813e14985df7c19f",
     "semantic_hash": "617f21ae59c53554813e14985df7c19f"
   },
   "pipeline/provenance/validate.mjs": {
-    "mtime": 1793300870.62536,
+    "mtime": 1798804480.6676815,
     "ast_hash": "baf2d8bcce7669dd0ac5c05c8d399fa6",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/accuracy_report.md": {
-    "mtime": 1793300870.5034993,
+    "mtime": 1798804480.549076,
     "ast_hash": "9002e7effcb3e1938e35d2e67f5d2a00",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/bug_report.md": {
-    "mtime": 1793300870.5036902,
+    "mtime": 1798804480.5492835,
     "ast_hash": "1e4c3830eec3a8f8d94002ab6c72ff61",
     "semantic_hash": "1e4c3830eec3a8f8d94002ab6c72ff61"
   },
   ".github/ISSUE_TEMPLATE/journey_proposal.md": {
-    "mtime": 1793300870.5040927,
+    "mtime": 1798804480.549505,
     "ast_hash": "82538627e7d47c4390de738b18b61c29",
     "semantic_hash": ""
   },
   ".github/workflows/ci.yml": {
-    "mtime": 1793300870.5044444,
+    "mtime": 1798804480.5497808,
     "ast_hash": "8b3cf1f888c97888bdfd122eb25fd5c4",
     "semantic_hash": ""
   },
   ".github/workflows/deploy.yml": {
-    "mtime": 1793300870.504911,
+    "mtime": 1798804480.550197,
     "ast_hash": "a3da1d950fac5cef7863309b2cfc9d6e",
     "semantic_hash": ""
   },
   "CONTRIBUTING.md": {
-    "mtime": 1793300870.5068495,
+    "mtime": 1798804480.5515666,
     "ast_hash": "d1b125a673df960b89167d76f3b71153",
     "semantic_hash": "d1b125a673df960b89167d76f3b71153"
   },
   "CREDITS.md": {
-    "mtime": 1798718580.5471003,
-    "ast_hash": "3b6e4dde997a14d7ebc14dfe52f8f39d",
+    "mtime": 1798806086.9800286,
+    "ast_hash": "6f4cceae89a5ddc6465c539aaa66215c",
     "semantic_hash": ""
   },
   "NOTICE.md": {
-    "mtime": 1798718580.5755424,
+    "mtime": 1798804480.5519679,
     "ast_hash": "309a7294009689899f00855aeed14a94",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1793300870.508124,
-    "ast_hash": "bece76800701a81084c93732416f144d",
-    "semantic_hash": "bece76800701a81084c93732416f144d"
+    "mtime": 1798805956.8000004,
+    "ast_hash": "4f31a72e221bbbeaad76a916ca3cd5fb",
+    "semantic_hash": ""
   },
   "app/README.md": {
-    "mtime": 1793300870.5088758,
-    "ast_hash": "797560cf151a8515458a752de147fc5c",
-    "semantic_hash": "797560cf151a8515458a752de147fc5c"
+    "mtime": 1798805956.8010066,
+    "ast_hash": "8b1d167f932cd4d3d9d1b6b4f0360d5e",
+    "semantic_hash": ""
   },
   "app/THIRD_PARTY_LICENSES.md": {
-    "mtime": 1798718580.6040034,
+    "mtime": 1798804480.5530252,
     "ast_hash": "aa6988d09c8e8e03312d0154a5506820",
     "semantic_hash": ""
   },
   "app/index.html": {
-    "mtime": 1793300870.5230794,
-    "ast_hash": "1de5f2761040fc55e413673059921a33",
+    "mtime": 1798804886.1898615,
+    "ast_hash": "5651778cfa96d9167ed5cf98fdfd31fd",
     "semantic_hash": ""
   },
   "docs/BRIEF-FOR-CODEX.md": {
-    "mtime": 1793300870.590042,
+    "mtime": 1798804480.633754,
     "ast_hash": "689142997262ec0d74c9036977424b70",
     "semantic_hash": ""
   },
   "docs/PLAN.md": {
-    "mtime": 1793300870.5950894,
+    "mtime": 1798804480.6381867,
     "ast_hash": "f1dd21675ddda5eb883b3465ffdc1027",
     "semantic_hash": ""
   },
   "docs/PROMPT-FOR-CODEX.md": {
-    "mtime": 1793300870.595323,
+    "mtime": 1798804480.6384087,
     "ast_hash": "1b75c1f023cc4716164bacb31ebfecc2",
     "semantic_hash": "1b75c1f023cc4716164bacb31ebfecc2"
   },
   "docs/PROMPT-FOR-GPT.md": {
-    "mtime": 1793300870.5955102,
+    "mtime": 1798804480.6385956,
     "ast_hash": "3ebaabd1dbca0d2e5ce2ccfe615ca85f",
     "semantic_hash": "3ebaabd1dbca0d2e5ce2ccfe615ca85f"
   },
   "docs/research/github-recon-evidence.md": {
-    "mtime": 1793300870.6118963,
+    "mtime": 1798804480.654372,
     "ast_hash": "e6e012791e4ffa8022fcb1a21c5e58ba",
     "semantic_hash": ""
   },
   "pipeline/provenance/README.md": {
-    "mtime": 1793300870.6172054,
+    "mtime": 1798804480.6590602,
     "ast_hash": "64b4112dd78d1adf1308de685588b3ba",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--anterior-interventricular-artery--ebdd5edf.json": {
-    "mtime": 1793300870.6233706,
+    "mtime": 1798804480.6658163,
     "ast_hash": "8090f2f076c9769968d8c1bffb53dfb5",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--aortic-root-unavailable--ebdd5edf.json": {
-    "mtime": 1793300870.6235054,
+    "mtime": 1798804480.6659312,
     "ast_hash": "142029e8854b7f4da50370e79b802026",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--ascending-aorta--ebdd5edf.json": {
-    "mtime": 1793300870.6236446,
+    "mtime": 1798804480.6660566,
     "ast_hash": "08b13d7d557b79cce3755b817798295e",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--circumflex-artery-of-heart--ebdd5edf.json": {
-    "mtime": 1793300870.6237876,
+    "mtime": 1798804480.6661763,
     "ast_hash": "f577adbb669a41448ee832bbaed22a4a",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--left-atrium--ebdd5edf.json": {
-    "mtime": 1793300870.6239257,
+    "mtime": 1798804480.6663098,
     "ast_hash": "c714b1133c623c51100d65dd4dc8afb9",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--left-coronary-artery--ebdd5edf.json": {
-    "mtime": 1793300870.6241415,
+    "mtime": 1798804480.666536,
     "ast_hash": "77d9e0c7a7eea9628109290dadb756b5",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--left-ventricle--ebdd5edf.json": {
-    "mtime": 1793300870.6242676,
+    "mtime": 1798804480.6666372,
     "ast_hash": "0bc44ce16cffe4241932729a655f353c",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--right-atrium--ebdd5edf.json": {
-    "mtime": 1793300870.6244915,
+    "mtime": 1798804480.6667397,
     "ast_hash": "2c9653555ed8bb287ab80a67608a7843",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--right-coronary-artery--ebdd5edf.json": {
-    "mtime": 1793300870.624615,
+    "mtime": 1798804480.6668458,
     "ast_hash": "d9592d5e1185b012a11c0c5d3e49e273",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--right-ventricle--ebdd5edf.json": {
-    "mtime": 1793300870.624737,
+    "mtime": 1798804480.6669488,
     "ast_hash": "f0e2337f41cc41d5e35651d2b0464363",
     "semantic_hash": ""
   },
   "docs/research/paldawn-heart-coronary-asset-audit.md": {
-    "mtime": 1793300870.6126547,
+    "mtime": 1798804480.6549797,
     "ast_hash": "6fdd8b92b686ac9edeab9dd54731c4d4",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/blocked-asset-promoted.json": {
-    "mtime": 1793300870.617565,
+    "mtime": 1798804480.6598592,
     "ast_hash": "eb72b16d28764678c86d4581c9861e1e",
     "semantic_hash": ""
   },
   "pipeline/provenance/tools/audit_z_anatomy_blend.py": {
-    "mtime": 1793300870.625092,
+    "mtime": 1798804480.6673467,
     "ast_hash": "0a0070350ef38c53640926b3b983d559",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/medical-asset-bad-output-digest.json": {
-    "mtime": 1793300870.618415,
+    "mtime": 1798804480.6608384,
     "ast_hash": "746c406e78c945c1dfd01dc018800606",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/medical-asset-missing-adoption-evidence.json": {
-    "mtime": 1793300870.6185262,
+    "mtime": 1798804480.6609666,
     "ast_hash": "45cac22bed65ab882ccd5df10cebbaf7",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/medical-asset-missing-object-evidence.json": {
-    "mtime": 1793300870.6186323,
+    "mtime": 1798804480.6610854,
     "ast_hash": "a35cf70e3eec61d1f8ecc7ba7326728d",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/medical-asset-missing-ontology-evidence.json": {
-    "mtime": 1793300870.6189692,
+    "mtime": 1798804480.6614165,
     "ast_hash": "9b8b308934f6d454e4b52b8dee037efc",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/z-anatomy-asset-misclassified-nonmedical.json": {
-    "mtime": 1793300870.6194937,
+    "mtime": 1798804480.6619663,
     "ast_hash": "8632c426806a35c03c6e2b37c5462bcb",
     "semantic_hash": ""
   },
   "pipeline/provenance/fixtures/invalid/z-anatomy-asset-missing-container-evidence.json": {
-    "mtime": 1793300870.6196048,
+    "mtime": 1798804480.6620774,
     "ast_hash": "784cd7966a9da5e8f2bcf3dfe735096b",
     "semantic_hash": ""
   },
   "app/scripts/test-release.mjs": {
-    "mtime": 1798718497.2620847,
-    "ast_hash": "6a11e096fd439409ea1d0c6428dd2976",
+    "mtime": 1798805035.6498406,
+    "ast_hash": "be2e5a994a211d7e958faecad788117b",
     "semantic_hash": ""
   },
   "app/src/data/p0-journey.json": {
-    "mtime": 1793300870.5452518,
+    "mtime": 1798804480.5843277,
     "ast_hash": "5f27761af5bd3f39f240532685875b76",
     "semantic_hash": ""
   },
   "app/src/journey/journey.ts": {
-    "mtime": 1793300870.545815,
+    "mtime": 1798804480.584785,
     "ast_hash": "311744fd845b4ec71716527e4e3c9e43",
     "semantic_hash": ""
   },
   "app/src/journey/route.ts": {
-    "mtime": 1793300870.5459905,
+    "mtime": 1798804480.584987,
     "ast_hash": "87d502df0158914cb168ef29be00046f",
     "semantic_hash": ""
   },
   "app/src/scene/FlowField.tsx": {
-    "mtime": 1793300870.5478206,
+    "mtime": 1798804480.5867715,
     "ast_hash": "0f23647a89fa1b6f2c8500645edc14bf",
     "semantic_hash": ""
   },
   "app/src/scene/VoyageScene.tsx": {
-    "mtime": 1793300870.5486217,
-    "ast_hash": "ee2ab0b55bea6fc9df47cd47b871b6a6",
+    "mtime": 1798804738.3165495,
+    "ast_hash": "baf27e6641ac8201e3c8ea3f45702b2b",
     "semantic_hash": ""
   },
   "app/src/state/experience.ts": {
-    "mtime": 1793301169.7389846,
+    "mtime": 1798804480.5881815,
     "ast_hash": "319e141ab64d8f19600e904dcd1a9ceb",
     "semantic_hash": ""
   },
   "app/src/state/telemetry.ts": {
-    "mtime": 1793300870.5499537,
+    "mtime": 1798804480.5886354,
     "ast_hash": "cee7db6d5a7967e8b04b710def19319d",
     "semantic_hash": ""
   },
   "app/src/ui/FlightDeck.tsx": {
-    "mtime": 1797869103.948349,
-    "ast_hash": "4e178b1d6aa1635e6a04df744d221fc5",
+    "mtime": 1798805217.391207,
+    "ast_hash": "8bc1ffb8a3a00fb0db8ec068d54bedb8",
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1793300870.5061758,
+    "mtime": 1798804480.55108,
     "ast_hash": "e08b9eb20b4bef24423da5e72f95eff4",
     "semantic_hash": "e08b9eb20b4bef24423da5e72f95eff4"
   },
   "CODE_OF_CONDUCT.md": {
-    "mtime": 1793300870.506407,
+    "mtime": 1798804480.5512848,
     "ast_hash": "db247534e606863209aa095a4c46c92f",
     "semantic_hash": ""
   },
   "SECURITY.md": {
-    "mtime": 1793300870.508409,
+    "mtime": 1798804480.5525317,
     "ast_hash": "26420d3650ddfdcbf085084be14e129c",
     "semantic_hash": ""
   },
   "docs/performance/v0.1.0.md": {
-    "mtime": 1793300870.605611,
+    "mtime": 1798804480.649192,
     "ast_hash": "da9fd30a8a96fa3b6881dacc646599ae",
     "semantic_hash": ""
   },
   "docs/releases/v0.1.0.md": {
-    "mtime": 1793300870.6093693,
+    "mtime": 1798804480.651979,
     "ast_hash": "0fac19e7fbf0b315ebf672d261cde823",
     "semantic_hash": ""
   },
   "app/public/icon.svg": {
-    "mtime": 1793300870.5293405,
+    "mtime": 1798804480.5711455,
     "ast_hash": "45eaaff3f29f4a90c78c36117fea87be",
     "semantic_hash": ""
   },
   "app/public/sw.js": {
-    "mtime": 1798697677.3482141,
+    "mtime": 1798804480.5720024,
     "ast_hash": "44c391270e4372ef72d0c574157f1541",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-plus.mjs": {
-    "mtime": 1793300870.5348878,
-    "ast_hash": "d80bd4dffdf86c02f91627fe5fcfde9b",
+    "mtime": 1798805035.6440794,
+    "ast_hash": "d39693aed24a8f1220c6bb24585d8897",
     "semantic_hash": ""
   },
   "app/src/platform/diagnostics.ts": {
-    "mtime": 1793300870.546483,
+    "mtime": 1798804480.5854304,
     "ast_hash": "7ecd597fa84ee173492610ff65110313",
     "semantic_hash": ""
   },
   "app/src/platform/downloads.ts": {
-    "mtime": 1793300870.5466418,
+    "mtime": 1798804480.585609,
     "ast_hash": "aa0a8b8f12b58c9a9a84dee1892d4107",
     "semantic_hash": ""
   },
   "app/src/platform/localData.ts": {
-    "mtime": 1793300870.5470061,
+    "mtime": 1798804480.5859094,
     "ast_hash": "25cb8110828a5418cd1e8badaf7f94b9",
     "semantic_hash": ""
   },
   "app/src/platform/pwa.ts": {
-    "mtime": 1797871038.6718526,
+    "mtime": 1798804480.5860083,
     "ast_hash": "08214c5e9a361f67e1f9b009403fcf19",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS.md": {
-    "mtime": 1793300870.592361,
+    "mtime": 1798804480.6363783,
     "ast_hash": "5588740d507a7ae52969ed9d590cf8ae",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-runtime.mjs": {
-    "mtime": 1793300870.5350964,
+    "mtime": 1798804480.5758958,
     "ast_hash": "95ad463b718fa20fd845ae1eca98b433",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS-QA.md": {
-    "mtime": 1793300870.592028,
+    "mtime": 1798804480.6359723,
     "ast_hash": "e29091517188c250e8d24e1450df2590",
     "semantic_hash": ""
   },
   "app/playwright.config.mjs": {
-    "mtime": 1793300870.5253887,
+    "mtime": 1798804480.5652175,
     "ast_hash": "8f4b3dbc29dfebc1b1ca418375bddd5c",
     "semantic_hash": ""
   },
   "app/tests/foundation-plus.spec.mjs": {
-    "mtime": 1793300870.5544882,
-    "ast_hash": "27bebfdab1f955b9e73762b05520f56d",
+    "mtime": 1798805109.0783026,
+    "ast_hash": "f010c1580d0d2675f3e4ef4955d63984",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/npm--playwright-test--1.62.1.json": {
-    "mtime": 1793300870.621198,
+    "mtime": 1798804480.6638381,
     "ast_hash": "f5558686773928fd64c1d85fa8a23ed5",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-plus-2.mjs": {
-    "mtime": 1793300870.534258,
+    "mtime": 1798804480.5751896,
     "ast_hash": "01c35a7616e3d3a48f901133d3703745",
     "semantic_hash": ""
   },
   "app/src/platform/share.ts": {
-    "mtime": 1793300870.547339,
+    "mtime": 1798804480.5862086,
     "ast_hash": "6be638155e10320d6f80e5f6129b8393",
     "semantic_hash": ""
   },
   "app/tests/foundation-plus-2.spec.mjs": {
-    "mtime": 1793300870.5539212,
-    "ast_hash": "076ae0bab5504f2554e5da5d4dc6d279",
+    "mtime": 1798805613.5940547,
+    "ast_hash": "abb60d4c43bc42c78f1c88f40e1dc56a",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS-2.md": {
-    "mtime": 1793300870.590856,
+    "mtime": 1798804480.634873,
     "ast_hash": "c856bc77ae75f6d3a45a4c26c3f8b966",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS-2-QA.md": {
-    "mtime": 1793300870.5905683,
+    "mtime": 1798804480.6344833,
     "ast_hash": "ff92317f798c09b0b45060203ebf9e8e",
     "semantic_hash": ""
   },
   "app/scripts/test-foundation-plus-3.mjs": {
-    "mtime": 1793300870.534538,
+    "mtime": 1798804480.5754611,
     "ast_hash": "5a72f24f4fc564d1b8e197ea02e09686",
     "semantic_hash": ""
   },
   "app/src/platform/study.ts": {
-    "mtime": 1793300870.5475256,
+    "mtime": 1798804480.586375,
     "ast_hash": "e707bd93692f91d0f0a6a7392b806ab3",
     "semantic_hash": ""
   },
   "app/tests/foundation-plus-3.spec.mjs": {
-    "mtime": 1793300870.5541596,
+    "mtime": 1798804480.591866,
     "ast_hash": "4febf67b616e2b33707e1eaf006f076e",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS-3-QA.md": {
-    "mtime": 1793300870.5911741,
+    "mtime": 1798804480.6353002,
     "ast_hash": "41ec92e75de86a36e11dc532acc31292",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS-3.md": {
-    "mtime": 1793300870.5914934,
+    "mtime": 1798804480.635559,
     "ast_hash": "44bc9dfea6de1786955523b64c6ced2b",
     "semantic_hash": ""
   },
   "app/tests/brand.spec.mjs": {
-    "mtime": 1793300870.5529733,
-    "ast_hash": "a606c789600900c578e7793411667d7e",
+    "mtime": 1798805331.116851,
+    "ast_hash": "73cc270fd30aff680f3cf0d60a8e80a8",
     "semantic_hash": ""
   },
   "paldawn-brand-and-site.html": {
-    "mtime": 1793300870.6164787,
+    "mtime": 1798804480.6582477,
     "ast_hash": "f9af27f746b5dd66a1f2327d3ee74478",
     "semantic_hash": ""
   },
   "app/public/apple-touch-icon.png": {
-    "mtime": 1793300870.525798,
+    "mtime": 1798804480.5661378,
     "ast_hash": "d14a048b2df5c87e1252915416cfdcdf",
     "semantic_hash": ""
   },
   "app/public/icon-192.png": {
-    "mtime": 1793300870.5261455,
+    "mtime": 1798804480.5672724,
     "ast_hash": "559a64838e1216bf242d60f1d42ca29f",
     "semantic_hash": ""
   },
   "app/public/icon-512.png": {
-    "mtime": 1793300870.5268385,
+    "mtime": 1798804480.568983,
     "ast_hash": "a91a8e2f3d9c51686aae3ed0c3574bd2",
     "semantic_hash": ""
   },
   "app/public/icon-maskable-192.png": {
-    "mtime": 1793300870.5272205,
+    "mtime": 1798804480.569653,
     "ast_hash": "80c075bae21e623c5f36b9978e761ad5",
     "semantic_hash": ""
   },
   "app/public/icon-maskable-512.png": {
-    "mtime": 1793300870.5280824,
+    "mtime": 1798804480.5702782,
     "ast_hash": "42c3af124017340ecb50dfb7f5cc590d",
     "semantic_hash": ""
   },
   "app/public/icon-maskable.svg": {
-    "mtime": 1793300870.5284863,
+    "mtime": 1798804480.5705767,
     "ast_hash": "a545c511d70ddd481eddf75bf7eccf8d",
     "semantic_hash": ""
   },
   "app/public/paldawn-social.png": {
-    "mtime": 1793300870.5297668,
+    "mtime": 1798804480.5715644,
     "ast_hash": "c8c76e5d23483c6d5558293f7de87eb1",
     "semantic_hash": ""
   },
   "app/public/paldawn-social.svg": {
-    "mtime": 1793300870.5298755,
+    "mtime": 1798804480.571687,
     "ast_hash": "50f81131ace112add53a439058de1be8",
     "semantic_hash": ""
   },
   "docs/assets/paldawn-first-light.png": {
-    "mtime": 1793300870.6005776,
+    "mtime": 1798804480.6437945,
     "ast_hash": "c3af9dbeb7c18d1c6c3e3fd39cf99969",
     "semantic_hash": ""
   },
   "app/public/icon-static.svg": {
-    "mtime": 1793300870.52866,
+    "mtime": 1798804480.5707545,
     "ast_hash": "1c779bdbcdec1c316af853d06efaaf54",
     "semantic_hash": ""
   },
   "app/tests/userflow-design.spec.mjs": {
-    "mtime": 1793303644.9892733,
-    "ast_hash": "eb44e0053b53a2446e33e506a97005ab",
+    "mtime": 1798805236.6917114,
+    "ast_hash": "0fa3e1160e5705b9b38b98ca7e90e999",
     "semantic_hash": ""
   },
   "app/src/data/diseases.ts": {
-    "mtime": 1793300870.5449338,
-    "ast_hash": "4c8566f88469496f88e96b42de2b5792",
-    "semantic_hash": ""
-  },
-  "app/src/scene/HumanSystemsScene.tsx": {
-    "mtime": 1793300870.5481253,
-    "ast_hash": "1fe3cd0a9a499ff617fb05a2d4b2960c",
+    "mtime": 1798804753.903061,
+    "ast_hash": "e78441c8f369b097c14c8f1ebc4725a5",
     "semantic_hash": ""
   },
   "app/src/state/atlas.ts": {
-    "mtime": 1793300870.549171,
-    "ast_hash": "ac702f4ed0f91ff1bbd8b84109c33e5e",
+    "mtime": 1798804738.3168385,
+    "ast_hash": "e7238675200ed55e1f99882abafd80f9",
     "semantic_hash": ""
   },
   "app/src/ui/DiseaseExplorer.tsx": {
-    "mtime": 1793301169.7411973,
-    "ast_hash": "884d0c018d04135d35b88042f2c5b319",
+    "mtime": 1798805928.3474672,
+    "ast_hash": "d46fb847dab28eb112678a5b6485034b",
     "semantic_hash": ""
   },
   "app/tests/disease-atlas.spec.mjs": {
-    "mtime": 1793300870.5535276,
-    "ast_hash": "0520a579ec48673eb37512885088d1c8",
+    "mtime": 1798805928.34844,
+    "ast_hash": "d78415c39c758735b8e4d4aa585ffa0d",
     "semantic_hash": ""
   },
   "docs/FOUNDATION-PLUS-4.md": {
-    "mtime": 1793300870.5917408,
+    "mtime": 1798804480.6357641,
     "ast_hash": "4db1d2e642af6f1325738a3b3f1978a9",
     "semantic_hash": ""
   },
   "docs/releases/v0.2.0.md": {
-    "mtime": 1793300870.6096785,
+    "mtime": 1798804480.6522791,
     "ast_hash": "eea2574b5795c4989e7a78bce25039fe",
     "semantic_hash": ""
   },
   "app/scripts/test-mechanism-lens.mjs": {
-    "mtime": 1793300870.5357542,
-    "ast_hash": "48ba66480976f7bfea677cb0f546b85f",
+    "mtime": 1798805035.6779165,
+    "ast_hash": "b59d7db8db08026dad8e6727c2996c6f",
     "semantic_hash": ""
   },
   "app/src/scene/SceneCanvas.tsx": {
-    "mtime": 1793300870.548366,
+    "mtime": 1798804480.5873237,
     "ast_hash": "46a0520dc2f3021f73de7c9db7e46d8c",
     "semantic_hash": ""
   },
   "docs/MECHANISM-LENS.md": {
-    "mtime": 1793300870.5942378,
+    "mtime": 1798804480.6377103,
     "ast_hash": "6ad19b4894afa61625017aaf63512bb0",
     "semantic_hash": ""
   },
   "docs/releases/v0.3.0.md": {
-    "mtime": 1793300870.6099923,
+    "mtime": 1798804480.6527686,
     "ast_hash": "a9446dce35181f54d57c5510edb8c5cb",
     "semantic_hash": ""
   },
   "docs/BRAND-SYSTEM.md": {
-    "mtime": 1793300870.5898137,
+    "mtime": 1798804480.633481,
     "ast_hash": "ed934a1d84a2e6b2ca3542b935e078fd",
     "semantic_hash": ""
   },
   "docs/VISION.md": {
-    "mtime": 1793300870.5968342,
+    "mtime": 1798804480.640026,
     "ast_hash": "31e6cb0242dbac7c6a1fc84a04167d7d",
     "semantic_hash": ""
   },
   "app/public/icon-app.svg": {
-    "mtime": 1793300870.5270276,
+    "mtime": 1798804480.5692933,
     "ast_hash": "bce036f34aaa1402887cba50ba34b2fb",
     "semantic_hash": ""
   },
   "app/scripts/test-atlas-wayfinding.mjs": {
-    "mtime": 1793300870.5328608,
+    "mtime": 1798804480.5740874,
     "ast_hash": "ffdd9e9ae1f7deae86b34ef20a42cb9d",
     "semantic_hash": ""
   },
   "app/src/data/atlasSearch.ts": {
-    "mtime": 1793300870.5437863,
+    "mtime": 1798804480.5826259,
     "ast_hash": "d5929680982d32fb61044220051d1c2c",
     "semantic_hash": ""
   },
   "docs/ATLAS-WAYFINDING.md": {
-    "mtime": 1793300870.5895412,
+    "mtime": 1798804480.6331463,
     "ast_hash": "60e2a1cbc142204f15d43e620a42d387",
     "semantic_hash": ""
   },
   "app/scripts/test-atlas-research-lens.mjs": {
-    "mtime": 1793300870.5323226,
-    "ast_hash": "d4a72ab79db61255538430606af5828c",
+    "mtime": 1798804753.9033759,
+    "ast_hash": "33460993d2826d21812a3e8a759be5f9",
     "semantic_hash": ""
   },
   "app/src/data/atlasEvidence.ts": {
-    "mtime": 1793300870.543609,
-    "ast_hash": "6ac0d51779418733689269f4d058a981",
+    "mtime": 1798804700.4035037,
+    "ast_hash": "73fa4670b9a63bf1522dceea29053eab",
     "semantic_hash": ""
   },
   "docs/ATLAS-RESEARCH-LENS.md": {
-    "mtime": 1793300870.589023,
+    "mtime": 1798804480.6326253,
     "ast_hash": "f17a3ced5a9ae1d7c2e3850172ab701b",
     "semantic_hash": ""
   },
   "app/scripts/test-curriculum-catalog.mjs": {
-    "mtime": 1793300870.533333,
+    "mtime": 1798804480.574583,
     "ast_hash": "98586828e0928c4e8879907bce55350c",
     "semantic_hash": ""
   },
   "app/src/data/diseaseCatalog.ts": {
-    "mtime": 1793300870.5443199,
+    "mtime": 1798804480.5830445,
     "ast_hash": "87a7a7df30dfb9b423bf589f8668068b",
     "semantic_hash": ""
   },
   "app/src/ui/CurriculumCatalog.tsx": {
-    "mtime": 1793300870.5511026,
+    "mtime": 1798804480.5893734,
     "ast_hash": "1316e7dc9c1bff1f1c1ee33ed8ff2ac3",
     "semantic_hash": ""
   },
   "app/tests/curriculum-catalog.spec.mjs": {
-    "mtime": 1793300870.5532222,
+    "mtime": 1798804480.5912404,
     "ast_hash": "37d3f4291c0cc056589306610e55d514",
     "semantic_hash": ""
   },
   "docs/CURRICULUM-50.md": {
-    "mtime": 1793300870.590269,
+    "mtime": 1798804480.634196,
     "ast_hash": "02be6566efbf6dd6bb48f7d691fb2477",
     "semantic_hash": ""
   },
   "app/scripts/test-disease-pack.mjs": {
-    "mtime": 1793300870.5335188,
-    "ast_hash": "a4bed3ede50e84ddfcecebbf73976cd4",
+    "mtime": 1798804717.52927,
+    "ast_hash": "78526924ab559e34043753c93cf61562",
     "semantic_hash": ""
   },
   "app/src/data/diseasePack.ts": {
-    "mtime": 1793300870.5445752,
+    "mtime": 1798804480.5833445,
     "ast_hash": "e7098f13dfcca118085ab0158dfc58fe",
     "semantic_hash": ""
   },
   "app/src/data/diseasePackRegistry.ts": {
-    "mtime": 1793300870.5447075,
+    "mtime": 1798804480.583554,
     "ast_hash": "c9116f65cf3edb282b704fe30176b72e",
     "semantic_hash": ""
   },
   "app/src/data/hypertensionPack.ts": {
-    "mtime": 1793300870.5450523,
+    "mtime": 1798804480.584155,
     "ast_hash": "c225a3497bfb66273a11fc82ec631e77",
     "semantic_hash": ""
   },
   "app/src/ui/DiseasePackInspector.tsx": {
-    "mtime": 1793300870.5515485,
+    "mtime": 1798804480.5896785,
     "ast_hash": "6608f88c2d79e804873ec13708610d0f",
     "semantic_hash": ""
   },
   "app/tests/hypertension-pack.spec.mjs": {
-    "mtime": 1793300870.5566382,
+    "mtime": 1798804480.5926526,
     "ast_hash": "7a6da548ac2c00ca2eed93dff2630204",
     "semantic_hash": ""
   },
   "docs/research/hypertension-pack-dossier.md": {
-    "mtime": 1793300870.6123514,
+    "mtime": 1798804480.6547422,
     "ast_hash": "b79ab28ae278ceb3babf82db09e115f5",
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-lifecycle.mjs": {
-    "mtime": 1798697668.1737435,
+    "mtime": 1798804480.5767357,
     "ast_hash": "47bf3fb634fef8068f4ad63021dc4a69",
     "semantic_hash": ""
   },
   "app/scripts/test-pwa-browser-lifecycle.mjs": {
-    "mtime": 1793300870.536264,
+    "mtime": 1798804480.5766213,
     "ast_hash": "21924af424cedbc0665270edb91a9946",
     "semantic_hash": ""
   },
   "app/graphics/HeartWorkbench.tsx": {
-    "mtime": 1793300870.5112803,
+    "mtime": 1798804480.554552,
     "ast_hash": "71ba8d4abe5f387c65a622ec2d981b97",
     "semantic_hash": ""
   },
   "app/graphics/build-heart.mjs": {
-    "mtime": 1793300870.5129757,
+    "mtime": 1798804480.5561364,
     "ast_hash": "221f52fe5fc46401b043b77241af447b",
     "semantic_hash": ""
   },
   "app/graphics/cameraFit.ts": {
-    "mtime": 1793300870.513341,
+    "mtime": 1798804480.5565777,
     "ast_hash": "eb597c96aa3688e6e9de337d15bdb09d",
     "semantic_hash": ""
   },
   "app/graphics/main.tsx": {
-    "mtime": 1793300870.5162814,
+    "mtime": 1798804480.5587742,
     "ast_hash": "de14ec156980cfe59a2b3270f91fb84a",
     "semantic_hash": ""
   },
   "app/graphics/mesh-builder.mjs": {
-    "mtime": 1793300870.516474,
+    "mtime": 1798804480.5589645,
     "ast_hash": "8e19c9002f20024a9a2bd4195defbdc6",
     "semantic_hash": ""
   },
   "app/graphics/tests/workbench.spec.mjs": {
-    "mtime": 1793300870.5194426,
+    "mtime": 1798804480.5618155,
     "ast_hash": "ae1a1ace844513a43e5d4795064e6d2a",
     "semantic_hash": ""
   },
   "app/graphics/verify-heart.mjs": {
-    "mtime": 1793300870.5202184,
+    "mtime": 1798804480.562478,
     "ast_hash": "a973fc5f0766457e3607c84ef2a0ab19",
     "semantic_hash": ""
   },
   "app/playwright.graphics.config.mjs": {
-    "mtime": 1793300870.5255957,
+    "mtime": 1798804480.5655005,
     "ast_hash": "3c085fb4210ae4d71a84666fa9d64745",
     "semantic_hash": ""
   },
   "app/tsconfig.graphics.json": {
-    "mtime": 1793300870.5604994,
+    "mtime": 1798804480.5969903,
     "ast_hash": "30da18209e3a79dab063a97cf944a8db",
     "semantic_hash": ""
   },
   "app/vite.graphics.config.ts": {
-    "mtime": 1793300870.5612793,
+    "mtime": 1798804480.597623,
     "ast_hash": "a5e0034de1a6b162fa69e1ecf0e9bbfd",
     "semantic_hash": ""
   },
   "content/graphics/heart-study/manifest.json": {
-    "mtime": 1793300870.5765884,
+    "mtime": 1798804480.6198647,
     "ast_hash": "1e5067a0060ded81d6646f82c32061ca",
     "semantic_hash": ""
   },
   "content/graphics/heart-study/source.json": {
-    "mtime": 1793300870.5883398,
+    "mtime": 1798804480.6318974,
     "ast_hash": "f1ef8a034ea2b9013edac344e0c97ca7",
     "semantic_hash": ""
   },
   "app/heart-study.html": {
-    "mtime": 1793300870.5218565,
+    "mtime": 1798804480.563408,
     "ast_hash": "3be49e1e412a63a1724df184463d57cd",
     "semantic_hash": ""
   },
   "content/graphics/heart-study/README.md": {
-    "mtime": 1793300870.5615625,
+    "mtime": 1798804480.5978885,
     "ast_hash": "f1f6e1cdcb8c4916915acecf96e23317",
     "semantic_hash": ""
   },
   "docs/GRAPHICS-REBUILD.md": {
-    "mtime": 1793300870.5929217,
+    "mtime": 1798804480.6367924,
     "ast_hash": "a5ec2090cd9f50c2ddcd9da13103cf9a",
     "semantic_hash": "a5ec2090cd9f50c2ddcd9da13103cf9a"
   },
   "docs/HEART-GRAPHICS-WORKBENCH.md": {
-    "mtime": 1793300870.593162,
+    "mtime": 1798804480.637011,
     "ast_hash": "1207c203b112d2aa727a479d7b24180c",
     "semantic_hash": ""
   },
   "content/graphics/heart-study/previews/back-clay.png": {
-    "mtime": 1793300870.580305,
+    "mtime": 1798804480.6242185,
     "ast_hash": "47c95f543aa94caa70cc64b5df7b92bb",
     "semantic_hash": ""
   },
   "content/graphics/heart-study/previews/front-tissue.png": {
-    "mtime": 1793300870.5843728,
+    "mtime": 1798804480.6280549,
     "ast_hash": "3d7bc0a91b5c7f5521a7f3f4c0b6aec1",
     "semantic_hash": ""
   },
   "content/graphics/heart-study/previews/left-clay.png": {
-    "mtime": 1793300870.5880308,
+    "mtime": 1798804480.631658,
     "ast_hash": "e1d68cf9cc20341b6fd1dbfcc388cbf5",
     "semantic_hash": ""
   },
   "app/graphics/FlowWorkbench.tsx": {
-    "mtime": 1793300870.5109694,
+    "mtime": 1798804480.5542898,
     "ast_hash": "965b9dbc266a55d64bd747a60bec0074",
     "semantic_hash": ""
   },
   "app/graphics/SceneBoundary.tsx": {
-    "mtime": 1793300870.5121255,
+    "mtime": 1798804480.555203,
     "ast_hash": "cffc78987877d3e49f6221fd709358e7",
     "semantic_hash": ""
   },
   "app/graphics/flow-main.tsx": {
-    "mtime": 1793300870.5154872,
+    "mtime": 1798804480.5581334,
     "ast_hash": "841cccfb65cdb10f9786d68e2f1695cf",
     "semantic_hash": ""
   },
   "app/graphics/flowModel.ts": {
-    "mtime": 1793300870.5158558,
+    "mtime": 1798804480.5583498,
     "ast_hash": "fab85e38f7f9e2200ef42570389b2df2",
     "semantic_hash": ""
   },
   "app/graphics/tests/flow.spec.mjs": {
-    "mtime": 1793300870.5184135,
+    "mtime": 1798804480.560773,
     "ast_hash": "bc54fb3f3608f9cf6ae33fba4dbec3f5",
     "semantic_hash": ""
   },
   "app/graphics/verify-flow.mjs": {
-    "mtime": 1793300870.5200863,
+    "mtime": 1798804480.5622976,
     "ast_hash": "106da343b11aa9b375d12e5d2119e44d",
     "semantic_hash": ""
   },
   "app/flow-study.html": {
-    "mtime": 1793300870.5103726,
+    "mtime": 1798804480.553731,
     "ast_hash": "1de589a7019c6fc405cdd75b9c4980ce",
     "semantic_hash": ""
   },
   "docs/VESSEL-FLOW-WORKBENCH.md": {
-    "mtime": 1793300870.596543,
+    "mtime": 1798804480.6396854,
     "ast_hash": "6208e1bf77a7e0bb892fa2ca487ab3ea",
     "semantic_hash": "6208e1bf77a7e0bb892fa2ca487ab3ea"
   },
   "app/anatomy-preview.ts": {
-    "mtime": 1793300870.5098975,
-    "ast_hash": "6e17fa88e4613c8c6da4bdd2c4b1eee3",
+    "mtime": 1798804886.190136,
+    "ast_hash": "9c673455608417f313a7158381aced61",
     "semantic_hash": ""
   },
   "app/scripts/prepare-anatomy-reading.mjs": {
-    "mtime": 1793300870.5315275,
+    "mtime": 1798804480.5726116,
     "ast_hash": "d99e3ee634993e9b7a572ac9e78001f1",
     "semantic_hash": ""
   },
   "app/scripts/prepare-anatomy.mjs": {
-    "mtime": 1793300870.5317528,
+    "mtime": 1798804480.572828,
     "ast_hash": "dcc5598375e444d5ca8c16efcdd81e1a",
     "semantic_hash": ""
   },
   "app/scripts/test-anatomy.mjs": {
-    "mtime": 1793300870.5320432,
-    "ast_hash": "1f743ad7aa910db44a18b2eb08b92353",
+    "mtime": 1798804944.9842465,
+    "ast_hash": "bc701c26aefd4b1f556443c144395932",
     "semantic_hash": ""
   },
   "app/src/anatomy/AnatomyStudy.tsx": {
-    "mtime": 1798723166.397328,
-    "ast_hash": "a2d745a3c9dfe6b6523dea248da85039",
+    "mtime": 1798805517.566336,
+    "ast_hash": "3a8686619f95027eb6aa6f51f3064d07",
     "semantic_hash": ""
   },
   "app/src/anatomy/agent-tools.ts": {
-    "mtime": 1793300870.53913,
+    "mtime": 1798804480.5785928,
     "ast_hash": "78b20eb250c82678e76330ed2347ba5f",
     "semantic_hash": ""
   },
   "app/src/anatomy/anatomy.ts": {
-    "mtime": 1793300870.5393136,
-    "ast_hash": "605cfe3748a8d2fedbc15a1ec30d8329",
+    "mtime": 1798805847.454866,
+    "ast_hash": "d5963ccec765070d425f89d527482ba1",
     "semantic_hash": ""
   },
   "app/src/anatomy/explosion-layout.ts": {
-    "mtime": 1793300870.5404513,
+    "mtime": 1798804480.579536,
     "ast_hash": "d2aa064c4a58610c7f0ba263bb5220fb",
     "semantic_hash": ""
   },
   "app/src/anatomy/model-download.ts": {
-    "mtime": 1793300870.5409055,
+    "mtime": 1798804480.5799396,
     "ast_hash": "ebf29632b5bd536fe74015ee48ee6610",
     "semantic_hash": ""
   },
   "app/src/anatomy/pointer-tap.ts": {
-    "mtime": 1793300870.5411558,
+    "mtime": 1798804480.5801396,
     "ast_hash": "3e9bcb01484a610ac1ac73ea825cc3a1",
     "semantic_hash": ""
   },
   "app/src/anatomy/scene.tsx": {
-    "mtime": 1798722266.681821,
-    "ast_hash": "6a0062ac9801e725f6d480221c05e5c8",
+    "mtime": 1798806208.8530035,
+    "ast_hash": "0814df936561f3559339227bf424b60f",
     "semantic_hash": ""
   },
   "app/src/anatomy/studyLinks.ts": {
-    "mtime": 1793300870.5430486,
-    "ast_hash": "2e048b9c87224088451f443aef0b74f2",
+    "mtime": 1798804944.9839885,
+    "ast_hash": "a892fb0493c1ced157516c6a9aa1747e",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/human-atlas--reference--1c38bf35.json": {
-    "mtime": 1793300870.6203816,
+    "mtime": 1798804480.6628664,
     "ast_hash": "0ced041ceedfa8679722f3bd3858a93f",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/human-atlas--viewer--1c38bf35.json": {
-    "mtime": 1793300870.6209714,
+    "mtime": 1798804480.6636252,
     "ast_hash": "36862f685a835ae1ac3ad967f22651ea",
     "semantic_hash": ""
   },
-  "app/src/anatomy/AnatomyLanding.tsx": {
-    "mtime": 1793300870.5377958,
-    "ast_hash": "b232e9217fa9f461fd8b15aac14dac18",
-    "semantic_hash": ""
-  },
   "pipeline/provenance/records/human-atlas--female-reference--d72b4f6.json": {
-    "mtime": 1793300870.6201766,
+    "mtime": 1798804480.662659,
     "ast_hash": "73122ff0e3c6f1990ef7972c664cae3b",
     "semantic_hash": ""
   },
   "app/src/anatomy/UPSTREAM.md": {
-    "mtime": 1793300870.5389068,
+    "mtime": 1798804480.578442,
     "ast_hash": "3597895b06c28714af3963378541609f",
     "semantic_hash": ""
   },
   "docs/ANATOMY-LAB.md": {
-    "mtime": 1793300870.5885944,
-    "ast_hash": "b38f6a4f3d3c180f350665fe8d840a6d",
+    "mtime": 1798805956.8029478,
+    "ast_hash": "5e3ca8032a6c5dd05be76f5ff8cfd158",
     "semantic_hash": ""
   },
   "docs/MAIN-CLEANUP-2026-09-10.md": {
-    "mtime": 1793300870.5938344,
+    "mtime": 1798804480.6374648,
     "ast_hash": "ca5ed5af44773156af1d0bae3edb3004",
     "semantic_hash": ""
   },
   ".github/workflows/release.yml": {
-    "mtime": 1793300870.505353,
+    "mtime": 1798804480.5504665,
     "ast_hash": "04c84c7c940fe26f517de1c9e8d24ccb",
     "semantic_hash": ""
   },
   "docs/releases/v0.4.0.md": {
-    "mtime": 1793300870.6102657,
+    "mtime": 1798804480.6529675,
     "ast_hash": "fdc528442eda02b41cd6f28f336c5e33",
     "semantic_hash": ""
   },
   "app/src/anatomy/ResearchDesk.tsx": {
-    "mtime": 1793300870.538613,
-    "ast_hash": "7d2ef4e09015d0175bd50037ee315cf8",
+    "mtime": 1798804989.7423055,
+    "ast_hash": "b26403ea4c8b62afa907781debef7a8f",
     "semantic_hash": ""
   },
   "app/src/anatomy/research.ts": {
-    "mtime": 1793300870.5417635,
-    "ast_hash": "7dc25424099bf25750bcbb37bb721373",
+    "mtime": 1798804944.983474,
+    "ast_hash": "f59b7e4281ebf1db83da2b47c3be6437",
     "semantic_hash": ""
   },
   "app/src/anatomy/researchCatalog.json": {
-    "mtime": 1793300870.542062,
-    "ast_hash": "879ee378b21af39b44bade03651c43f1",
+    "mtime": 1798805298.3005772,
+    "ast_hash": "dc909d641d47c8bb3b5a0a408674b8af",
     "semantic_hash": ""
   },
   "docs/ANATOMY-RESEARCH-DESK.md": {
-    "mtime": 1793300870.588825,
+    "mtime": 1798804480.6323879,
     "ast_hash": "eee5ecf2a0eaef797fa34297a62f625f",
     "semantic_hash": ""
   },
   "docs/GETTING-STARTED.md": {
-    "mtime": 1793300870.59264,
-    "ast_hash": "8c2a73f1254c3d96c4f99593066be872",
-    "semantic_hash": "8c2a73f1254c3d96c4f99593066be872"
+    "mtime": 1798805934.41389,
+    "ast_hash": "b9d865aea3748db0f8497b5aba582a1b",
+    "semantic_hash": ""
   },
   "docs/PUBLIC-SURFACE-EVIDENCE.md": {
-    "mtime": 1793300870.5958002,
+    "mtime": 1798804480.638908,
     "ast_hash": "8f7a0f003e7de05eff8b124f95b3e53e",
     "semantic_hash": ""
   },
   "docs/assets/paldawn-research-desk.png": {
-    "mtime": 1793300870.6024601,
+    "mtime": 1798804480.645686,
     "ast_hash": "7ca4642366db8c31805a099189f9f6c1",
     "semantic_hash": ""
   },
   "docs/assets/paldawn-web-introduction.png": {
-    "mtime": 1793300870.605219,
-    "ast_hash": "87cefb39c7db0aab0c314efa58956a36",
+    "mtime": 1798806110.4871402,
+    "ast_hash": "92498fc66053ba0b0e60738c673734ea",
     "semantic_hash": ""
   },
   "app/scripts/test-study-continuity.mjs": {
-    "mtime": 1793300870.5370731,
+    "mtime": 1798804480.5771081,
     "ast_hash": "ac118f231bccef306dd4809d250498ae",
     "semantic_hash": ""
   },
   "app/src/journey/atlasRoute.ts": {
-    "mtime": 1793300870.5455687,
+    "mtime": 1798804480.5846124,
     "ast_hash": "7b718c7a635331b5efeb9315736afd20",
     "semantic_hash": ""
   },
   "app/src/state/atlasStudy.ts": {
-    "mtime": 1793300870.5494096,
+    "mtime": 1798804480.5880961,
     "ast_hash": "6c5c3ed908398756d39ec59b9548b0cd",
     "semantic_hash": ""
   },
   "docs/NEXT-PHASE-STUDY-CONTINUITY.md": {
-    "mtime": 1793300870.5944715,
+    "mtime": 1798804480.637939,
     "ast_hash": "31de6aa5be5905ca18a4830ae5177294",
     "semantic_hash": ""
   },
   "docs/STUDY-CONTINUITY.md": {
-    "mtime": 1793300870.596316,
+    "mtime": 1798804480.6394696,
     "ast_hash": "3a10af2fbcba1deac1e4c6112a7c680a",
     "semantic_hash": ""
   },
   "app/src/anatomy/studyStorage.ts": {
-    "mtime": 1793300870.5432374,
+    "mtime": 1798804480.5820513,
     "ast_hash": "e8889757d5aae9c57687da38983f015f",
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1798723166.428046,
-    "ast_hash": "6a990b6d9a7b2536f8deca4980bf1277",
+    "mtime": 1798806229.8263283,
+    "ast_hash": "d6658e81e6383c5aadfafafe32fb74fa",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {
-    "mtime": 1793300870.5251763,
+    "mtime": 1798804480.5649452,
     "ast_hash": "8cc00ea2686f91ad50eeea2f4bf6acab",
     "semantic_hash": ""
   },
   "app/scripts/test-atlas-study-desk.mjs": {
-    "mtime": 1793300870.5324898,
+    "mtime": 1798804480.5737011,
     "ast_hash": "a6c4f782afae1564fba373df6ef65025",
     "semantic_hash": ""
   },
   "app/src/data/atlasDiscovery.ts": {
-    "mtime": 1793300870.543451,
+    "mtime": 1798804480.5822706,
     "ast_hash": "be4fa960eff0db14cedc5f534c5d32de",
     "semantic_hash": ""
   },
   "app/src/data/atlasStudyIndex.ts": {
-    "mtime": 1793300870.5441496,
+    "mtime": 1798804480.5828576,
     "ast_hash": "bb265684dd1b5de66490d2c8fbaa8e76",
     "semantic_hash": ""
   },
   "app/src/ui/AtlasStudyDesk.tsx": {
-    "mtime": 1793300870.5508542,
+    "mtime": 1798804480.589161,
     "ast_hash": "77108db66e8f83b0b45b475fff7a12f7",
     "semantic_hash": ""
   },
   "docs/ATLAS-STUDY-DESK.md": {
-    "mtime": 1793300870.589244,
+    "mtime": 1798804480.6328385,
     "ast_hash": "722a0953716705155e8ff46b2a77a8c7",
     "semantic_hash": ""
   },
   "docs/releases/v0.5.0.md": {
-    "mtime": 1793300870.6105592,
+    "mtime": 1798804480.6531355,
     "ast_hash": "a5bf0f9f869b462f91548730f1a705c2",
     "semantic_hash": ""
   },
   "docs/assets/paldawn-atlas-study-desk.png": {
-    "mtime": 1793300870.598281,
+    "mtime": 1798804480.6415567,
     "ast_hash": "7a177a7b807dd371ab3f33193e666cc0",
     "semantic_hash": ""
   },
   "app/scripts/test-pages-workflow.mjs": {
-    "mtime": 1793300870.535954,
+    "mtime": 1798804480.576394,
     "ast_hash": "e159686b106ab7d87accf26609310a9d",
     "semantic_hash": ""
   },
   "app/tests/study-print-focus.spec.mjs": {
-    "mtime": 1793300870.5583818,
-    "ast_hash": "d905118ef8d6e4de3a0f8c10a2253d48",
+    "mtime": 1798805298.303093,
+    "ast_hash": "899699980ccc4486d64effefc0cda498",
     "semantic_hash": ""
   },
   "docs/releases/v0.5.1.md": {
-    "mtime": 1793300870.6107612,
+    "mtime": 1798804480.6533322,
     "ast_hash": "a66e8631b435db85b9fc6334f251b0ea",
     "semantic_hash": ""
   },
   "app/tests/home-navigation.spec.mjs": {
-    "mtime": 1793300870.556356,
-    "ast_hash": "5d5d871916bfa0510c1d56f17145a908",
+    "mtime": 1798805928.3480453,
+    "ast_hash": "d34ae9fac4d025f49976f2f6881fb0b8",
     "semantic_hash": ""
   },
   "docs/plans/2026-09-27-home-navigation-and-3d-recovery.md": {
-    "mtime": 1793300870.606398,
+    "mtime": 1798804480.6495693,
     "ast_hash": "1a2a76f621d9ffe2033ba879f9df3056",
     "semantic_hash": ""
   },
   "docs/releases/v0.6.0.md": {
-    "mtime": 1793300870.6109285,
+    "mtime": 1798804480.653518,
     "ast_hash": "7f6c0575d27589d908e3a09dd4f826aa",
     "semantic_hash": ""
   },
   "app/scripts/test-atlas-study-safety.mjs": {
-    "mtime": 1793300870.532693,
+    "mtime": 1798804480.5739124,
     "ast_hash": "fc09ff9451d144ef8a203dbfbc20648a",
     "semantic_hash": ""
   },
   "app/scripts/test-backup-size.mjs": {
-    "mtime": 1793300870.5330176,
+    "mtime": 1798804480.5742855,
     "ast_hash": "b2e021c41f24ae395bc43279467db8cb",
     "semantic_hash": ""
   },
   "app/tests/review-atlas-safety.spec.mjs": {
-    "mtime": 1793300870.5568821,
+    "mtime": 1798804480.5928469,
     "ast_hash": "ada2bc2e45153763073ebfa15b9a5f0b",
     "semantic_hash": ""
   },
   "app/tests/review-recovery-modal.spec.mjs": {
-    "mtime": 1798267540.433914,
-    "ast_hash": "a9b2ed0b4ae72963973b632bf52b5c81",
+    "mtime": 1798805109.0784333,
+    "ast_hash": "c90799737a1fdaa1eb4135437e37139c",
     "semantic_hash": ""
   },
   "app/scripts/license-policy.mjs": {
-    "mtime": 1793300870.5312607,
+    "mtime": 1798804480.5724251,
     "ast_hash": "2934f58fda443bdc18cc532792193195",
     "semantic_hash": ""
   },
   "app/scripts/test-export-license-boundaries.mjs": {
-    "mtime": 1798718497.294291,
+    "mtime": 1798804480.5749068,
     "ast_hash": "c268e5b4c73fd8ba2747d3b533fbe676",
     "semantic_hash": ""
   },
   "app/tests/review-reader-feedback.spec.mjs": {
-    "mtime": 1793300870.5572116,
+    "mtime": 1798804480.593519,
     "ast_hash": "393d17429af9e55f246746f5520453a0",
     "semantic_hash": ""
   },
   "app/tests/review-session-recovery.spec.mjs": {
-    "mtime": 1793300870.5581899,
-    "ast_hash": "b23dd53a33c2aa5b877031970b5cf0ae",
+    "mtime": 1798805160.2800112,
+    "ast_hash": "ef1d3b24eb08cf4bedb91018830fadb4",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-08-dev-review-sol-execution.md": {
-    "mtime": 1793300870.606717,
+    "mtime": 1798804480.6499708,
     "ast_hash": "18862592a1482dbdc526c3c6a59c5d6c",
     "semantic_hash": "18862592a1482dbdc526c3c6a59c5d6c"
   },
   "docs/releases/v0.6.1.md": {
-    "mtime": 1793300870.6113677,
+    "mtime": 1798804480.6538448,
     "ast_hash": "e7b4fe6de280176a09d6c9807d331f8e",
     "semantic_hash": "e7b4fe6de280176a09d6c9807d331f8e"
   },
   "app/graphics/JunctionWorkbench.tsx": {
-    "mtime": 1793300870.511618,
+    "mtime": 1798804480.5547986,
     "ast_hash": "78cbb507f2955e47b1d513a2dd0acf13",
     "semantic_hash": ""
   },
   "app/graphics/branchGeometry.ts": {
-    "mtime": 1793300870.5125031,
+    "mtime": 1798804480.555591,
     "ast_hash": "23b72ff12354e912b03d6c4f7ca555a3",
     "semantic_hash": ""
   },
   "app/graphics/branchModel.ts": {
-    "mtime": 1793300870.512779,
+    "mtime": 1798804480.555844,
     "ast_hash": "4929dc2c2e2a69cb29a4922175819a04",
     "semantic_hash": ""
   },
   "app/graphics/junction-main.tsx": {
-    "mtime": 1793300870.5161135,
+    "mtime": 1798804480.5585704,
     "ast_hash": "3e439471a83e090c7ac1d283b7a8a7c3",
     "semantic_hash": ""
   },
   "app/graphics/playback.ts": {
-    "mtime": 1793300870.5173619,
+    "mtime": 1798804480.55988,
     "ast_hash": "d1ede09130c3bfc2d2fd21aa78a3fe8a",
     "semantic_hash": ""
   },
   "app/graphics/sceneFrame.ts": {
-    "mtime": 1793300870.5176625,
+    "mtime": 1798804480.560197,
     "ast_hash": "3c85ed5a8bf40523dcbc5c7dfc078e85",
     "semantic_hash": ""
   },
   "app/graphics/tests/junction.spec.mjs": {
-    "mtime": 1793300870.518712,
+    "mtime": 1798804480.5610723,
     "ast_hash": "e1ee3393853008574b403f65effa5377",
     "semantic_hash": ""
   },
   "app/graphics/tests/scene.spec.mjs": {
-    "mtime": 1793300870.5190153,
+    "mtime": 1798804480.5614083,
     "ast_hash": "768fe38e263d55220aed726bfe5e1b85",
     "semantic_hash": ""
   },
   "app/graphics/verify-branch.mjs": {
-    "mtime": 1793300870.519721,
+    "mtime": 1798804480.562029,
     "ast_hash": "3813e771ff04f057429b26a990518c8f",
     "semantic_hash": ""
   },
   "app/graphics/verify-junction.mjs": {
-    "mtime": 1793300870.5204682,
+    "mtime": 1798804480.5627918,
     "ast_hash": "56f201ccacaab2fb8cd0f84df78c6abe",
     "semantic_hash": ""
   },
   "app/graphics/verify-scene.mjs": {
-    "mtime": 1793300870.5208201,
+    "mtime": 1798804480.5630279,
     "ast_hash": "cfe425a8a4de2866877997b5c34977dc",
     "semantic_hash": ""
   },
   "app/junction-study.html": {
-    "mtime": 1793300870.52386,
+    "mtime": 1798804480.563985,
     "ast_hash": "791a202d2a4eda9a979c2af4541768cd",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-19-scheduled-phases-review.md": {
-    "mtime": 1793300870.6070514,
+    "mtime": 1798804480.6503031,
     "ast_hash": "fdae9fb173aaa783f4387e8894e41d82",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-19-scheduled-phases.md": {
-    "mtime": 1798698076.634149,
-    "ast_hash": "af1aa08b1659866980a41b4d0580b7da",
+    "mtime": 1798806086.9789777,
+    "ast_hash": "fcb07161569a4a834ff214c8c9b2d425",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-execution-record.md": {
-    "mtime": 1798698076.6699286,
+    "mtime": 1798804480.6505604,
     "ast_hash": "7ea3b7e319dc9af3526dbbfec876ac3e",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-next-phases-review.md": {
-    "mtime": 1793300870.608554,
+    "mtime": 1798804480.6508925,
     "ast_hash": "39d44d150e08ac9c3806743da751ee69",
     "semantic_hash": ""
   },
   "docs/plans/2026-10-21-sol-next-phases.md": {
-    "mtime": 1793300870.6088014,
+    "mtime": 1798804480.6512895,
     "ast_hash": "6f68787c28b4c6561428a5df7b49815d",
     "semantic_hash": ""
   },
   "docs/JUNCTION-SCENE-WORKBENCH.md": {
-    "mtime": 1793300870.5933967,
+    "mtime": 1798804480.6372125,
     "ast_hash": "426e30a8e4f79d966357aa8c378f8197",
     "semantic_hash": "426e30a8e4f79d966357aa8c378f8197"
   },
   "docs/releases/v0.6.2.md": {
-    "mtime": 1793300870.611563,
+    "mtime": 1798804480.6540349,
     "ast_hash": "7ade66eb58eef1746f3c40684f9ad527",
     "semantic_hash": "7ade66eb58eef1746f3c40684f9ad527"
   },
   "app/graphics/PackWorkbench.tsx": {
-    "mtime": 1793300870.5119858,
+    "mtime": 1798804480.5550609,
     "ast_hash": "ac5a59a500a2199f998d587e79f37490",
     "semantic_hash": ""
   },
   "app/graphics/fixtures/scene-pack.json": {
-    "mtime": 1793300870.514904,
+    "mtime": 1798804480.5574024,
     "ast_hash": "53b122034734fd4875d7bf44c2295fcc",
     "semantic_hash": ""
   },
   "app/graphics/pack-fixtures.mjs": {
-    "mtime": 1793300870.5167077,
+    "mtime": 1798804480.5592067,
     "ast_hash": "23d2adf72c3b9e3c0ac7e8dc0cc8c6fc",
     "semantic_hash": ""
   },
   "app/graphics/pack-main.tsx": {
-    "mtime": 1793300870.51689,
+    "mtime": 1798804480.559446,
     "ast_hash": "1330ac030df775c6e309457e08bea10b",
     "semantic_hash": ""
   },
   "app/graphics/packCatalog.ts": {
-    "mtime": 1793300870.5170887,
+    "mtime": 1798804480.5595667,
     "ast_hash": "d60f95d1e92ab893984ef37d3fd84f36",
     "semantic_hash": ""
   },
   "app/graphics/scenePack.ts": {
-    "mtime": 1793301077.6855676,
+    "mtime": 1798804480.5603228,
     "ast_hash": "3fdd60bd315475bd0713ffcdc8de5d1b",
     "semantic_hash": ""
   },
   "app/graphics/tests/pack.spec.mjs": {
-    "mtime": 1793300870.518829,
+    "mtime": 1798804480.5612125,
     "ast_hash": "2d873100372d832ac7e29fa0f6a49f69",
     "semantic_hash": ""
   },
   "app/graphics/verify-pack.mjs": {
-    "mtime": 1793301064.5255105,
+    "mtime": 1798804480.5629075,
     "ast_hash": "22b5da4be2db4e24243d44c2bab2bdf5",
     "semantic_hash": ""
   },
   "docs/review/heart-seven-shot.json": {
-    "mtime": 1793300870.6129808,
+    "mtime": 1798804480.6553047,
     "ast_hash": "b494c0e53d3e1061d8b1c50b7e93f551",
     "semantic_hash": ""
   },
   "app/pack-study.html": {
-    "mtime": 1793300870.5242233,
+    "mtime": 1798804480.5641854,
     "ast_hash": "bf92f259896aca7eaf73cb032dc5c744",
     "semantic_hash": "bf92f259896aca7eaf73cb032dc5c744"
   },
   "docs/SCENE-PACK-WORKBENCH.md": {
-    "mtime": 1793300870.5961094,
+    "mtime": 1798804480.639233,
     "ast_hash": "d9b3541be2c910e04658e6cb167cbb7c",
     "semantic_hash": "d9b3541be2c910e04658e6cb167cbb7c"
   },
   "docs/plans/2026-10-22-p3-execution.md": {
-    "mtime": 1793300870.60912,
+    "mtime": 1798804480.651639,
     "ast_hash": "5ca280e80a435ef15d0f313fd22eefb5",
     "semantic_hash": "5ca280e80a435ef15d0f313fd22eefb5"
   },
   "docs/review/heart-seven-shot.md": {
-    "mtime": 1793300870.6131184,
+    "mtime": 1798804480.6555803,
     "ast_hash": "7615b1499dd1196181a5e0ab48f5e12c",
     "semantic_hash": "7615b1499dd1196181a5e0ab48f5e12c"
   },
   "app/tests/review-bookmark-conflict.spec.mjs": {
-    "mtime": 1798267540.434261,
+    "mtime": 1798804480.5929406,
     "ast_hash": "32a173927b7ca6e6c0e314f9416c5d21",
     "semantic_hash": ""
   },
   "app/tests/review-modal-shortcuts.spec.mjs": {
-    "mtime": 1793301137.6596363,
+    "mtime": 1798804480.5930324,
     "ast_hash": "adcb6fb3ebf8da49feb3d448f84bf5d9",
     "semantic_hash": ""
   },
   "app/tests/review-update-cleanup.spec.mjs": {
-    "mtime": 1797871011.8355525,
+    "mtime": 1798804480.5940297,
     "ast_hash": "ef939836282db204fb1977a95771684d",
     "semantic_hash": ""
   },
   "app/tests/review-workspace-selection.spec.mjs": {
-    "mtime": 1793301278.1693578,
+    "mtime": 1798804480.5941272,
     "ast_hash": "501df82753364042005aa9dd1c870996",
     "semantic_hash": ""
   },
   "app/tests/review-pwa-retry-focus.spec.mjs": {
-    "mtime": 1793307314.1110744,
+    "mtime": 1798804480.5931218,
     "ast_hash": "3553050ea6516769392d02441c22ea05",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/npm--vite--8.2.6.json": {
-    "mtime": 1798718598.450318,
+    "mtime": 1798804480.6651108,
     "ast_hash": "82b65be0d75f64456bbd38f6cd59ed13",
+    "semantic_hash": ""
+  },
+  "app/scripts/lab.mjs": {
+    "mtime": 1798804611.8120542,
+    "ast_hash": "d8d1be87385a7f11964470983f6a852d",
+    "semantic_hash": ""
+  },
+  "app/src/anatomy/ReferenceViewer.tsx": {
+    "mtime": 1798806229.8210943,
+    "ast_hash": "345b6f1b3b4154a1751f0b78e1d58529",
+    "semantic_hash": ""
+  },
+  "app/src/data/conditionGuides.ts": {
+    "mtime": 1798806229.8204544,
+    "ast_hash": "1b8014ee14c1d2adbc8fc9ea33e8114e",
+    "semantic_hash": ""
+  },
+  "app/src/scene/AlveoliStudy.tsx": {
+    "mtime": 1798806019.2415123,
+    "ast_hash": "40b166fd7a503b9e247b2d6519ac49c6",
+    "semantic_hash": ""
+  },
+  "app/src/scene/airSacs.ts": {
+    "mtime": 1798805959.5244339,
+    "ast_hash": "979deeb857d82cae1374967bc13c560f",
+    "semantic_hash": ""
+  },
+  "app/src/scene/finish.ts": {
+    "mtime": 1798806019.2411015,
+    "ast_hash": "6f30ca0431425bb28ea4a0b926cc9d39",
+    "semantic_hash": ""
+  },
+  "app/src/scene/orbitKeys.ts": {
+    "mtime": 1798805928.305323,
+    "ast_hash": "63450bd00107c390b9e8305544edce28",
+    "semantic_hash": ""
+  },
+  "app/src/ui/AnatomyFigure.tsx": {
+    "mtime": 1798805928.347769,
+    "ast_hash": "9f8d7312518ffc3a4a12164c8e181238",
+    "semantic_hash": ""
+  },
+  "app/src/ui/OrganPlate.tsx": {
+    "mtime": 1798805688.283229,
+    "ast_hash": "8af09a266ee7f7e50dc3daa76ffed2ac",
+    "semantic_hash": ""
+  },
+  "app/src/ui/Viscera.tsx": {
+    "mtime": 1798805602.8549879,
+    "ast_hash": "094c581f17910f9f1417e2ab3d717565",
+    "semantic_hash": ""
+  },
+  "docs/plans/2027-01-01-anatomy-first.md": {
+    "mtime": 1798806086.77772,
+    "ast_hash": "bfd2f5d4593ab6e521d45d41d6614258",
     "semantic_hash": ""
   }
 }

@@ -1,43 +1,50 @@
 # Start studying with PalDawn
 
-## Open the web app
+This guide covers the [anatomy-first candidate](plans/2027-01-01-anatomy-first.md).
+The [published website](https://udhawan97.github.io/PalDawn/) may differ.
 
-[Open PalDawn](https://udhawan97.github.io/PalDawn/) in a browser with JavaScript.
-Home offers two explicit routes. Choose **Explore the body** to understand the
-public conceptual systems map and the separately prepared local male/female
-candidate. Choose **Open lung infection** or **Browse conditions** for an
-authored disease pathway. **My study** opens saved First Light and condition
-work. The five-stage First Light route remains available below the two primary
-choices; with reduced motion its action is **Enter step mode**.
+## Start with an organ
 
-In the disease explorer, move through steps, switch between **Plain English**
-and **Clinical terms**, select a highlighted structure for close focus, and open
-**Research Lens** for source-to-step links. Atlas Wayfinder searches existing
-routes. The 50-condition curriculum includes ten previews and forty planned
-entries; unavailable entries cannot open a lesson.
+On web Home, choose the lungs, heart, pancreas, brain or kidneys. **Enlarge**
+the drawing and **Hide labels** to test yourself. Search the 162 readings
+across 30 areas by entering a term such as *insulin*.
+
+Choose **Open lung infection** and switch between **Drawing** and
+**Air sacs · 3D**. Compare the air space with a pneumonia example, then
+follow the steps in **Plain English** or **Clinical terms**. Open
+**Research lens** to trace a step to its sources.
+
+**Browse conditions** includes ten guides with 47 steps in total and forty
+planned entries. **My study** opens saved condition and First Light work.
+Start First Light with **Begin the voyage** or, with reduced motion,
+**Enter step mode**.
 
 Open **My condition study** from the starting-journeys rail or **My study** to search local condition work,
 filter saved/open/studied steps, continue the next open saved step, browse exact
 authored pathways by body structure, or search the bundled evidence library.
 Complete-study export excludes private notes until you opt in.
 
-The public 3D map is conceptual and not to scale. Its content and geometry have
-not received named qualified clinical review. Use it for exploration, not
-clinical decisions or a substitute for your course materials.
+The drawings and cutaway are illustrative. Qualified review is pending.
+Use them for study only.
 
 ## Study with reference anatomy
 
-[Anatomy Lab](ANATOMY-LAB.md) is a separate **local preview**, excluded from the
-public website. Follow that guide to prepare its reference packs and start it.
+**Open 3D Anatomy Lab** on web Home shows setup instructions and a link to
+a running lab. A website cannot launch a local program by itself.
 
-Choose the male or female assembly, enter the lab, and search a structure.
+From this checkout, double-click **Open PalDawn.command** on macOS or run
+`npm run lab` from `app/`. See [Anatomy Lab](ANATOMY-LAB.md) for prerequisites.
+On local Home, choose **Male** or **Female**, then **Rotate** or **Expand**.
+Select a structure to isolate it. Choose **Explore the body** for the full
+viewer and structure search.
+
 The research desk offers **How it works**, **Conditions**, and a reading queue.
 Choose any area; use **Locate** only where the current reference has a mapped
 source concept. Suggestions can describe a broader system instead of the exact
 selected structure, and are labeled accordingly.
 
 Save the questions or topics you want to investigate. Turn on search across all
-areas to search all 113 condition topics. Use compact cards or **Focus on
+areas to search all 162 reading topics. Use compact cards or **Focus on
 research** for more reading space. The queue, read marks, saved source IDs, and
 last validated selection persist locally across reloads and reference switches.
 Use the separate JSON backup for restoration; Markdown is a readable plan, not
@@ -81,10 +88,10 @@ browser actions; export first and consult your browser's controls.
 | 3D is preparing for more than ten seconds | Choose **Continue without 3D**. Your local study data is unchanged. |
 | 3D unavailable or WebGL recovery | Choose **Use text voyage**. The disease guides also remain available without the scene. |
 | Motion feels uncomfortable | Open Settings and enable reduced motion; choose text voyage or stage controls. |
-| Anatomy reference preview unavailable | Confirm `npm run anatomy:prepare` completed, then restart `anatomy:dev`. Reference files are not in a normal source checkout or default build. |
+| Anatomy reference preview unavailable | Run `npm run lab` in `app/` and open the address it prints. Check the internet connection for first launch. |
 | A structure has no lesson/locator | Coverage is incomplete. Browse an independent research area or source directory; the viewer does not invent a mapping. |
 | Anatomy study work is missing | Restore a JSON Anatomy backup from **Saved Anatomy study & backup**. Markdown reading plans cannot be imported. If storage was blocked, export before reloading. |
-| Local build fails | Use Node.js 22+, run `npm ci` in `app/`, then the documented test command. Keep the first error when reporting a problem. |
+| Local build fails | Use Node.js 22.12+, run `npm ci` in `app/`, then the documented test command. Keep the first error when reporting a problem. |
 
 [Report a reproducible problem](https://github.com/udhawan97/PalDawn/issues).
 Include the browser, the action, and the visible error; exclude patient data,

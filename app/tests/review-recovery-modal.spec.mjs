@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test'
 
 test.describe.configure({ timeout: 40_000 })
 const atlasKey = 'paldawn:atlas-study:v1'
-const bodyName = 'Two body views, with different jobs.'
+const bodyName = 'Explore the body in 3D'
 test.beforeEach(async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.addInitScript(() => {
@@ -150,7 +150,7 @@ for (const width of [375, 1440]) {
     test(`Body dialog has its name and restores focus at ${width}px (${direct ? 'direct' : 'Home'})`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 })
       await page.goto(direct ? './#body' : './')
-      const opener = page.getByRole('button', { name: 'Explore the body', exact: true }).first()
+      const opener = page.getByRole('button', { name: 'Open 3D Anatomy Lab', exact: true })
       if (!direct) {
         // macOS WebKit pointer clicks do not establish button focus. Exercise
         // the keyboard-origin return contract with an explicitly focused opener.

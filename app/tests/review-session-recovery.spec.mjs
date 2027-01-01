@@ -27,15 +27,16 @@ async function openDraft(page) {
   await page.getByLabel('Private note for Approach').focus()
 }
 
-test('initial scene-chunk failure returns focus to the usable text introduction', async ({ page }) => {
+test('first voyage chunk failure returns focus to usable text controls', async ({ page }) => {
   await installSession(page)
   await page.route(/SceneCanvas-[^/]+\.js(?:\?|$)/, route => route.abort('failed'))
   await page.goto('./')
+  await page.getByRole('button', { name: 'Enter step mode', exact: true }).click()
   await expect(page.getByRole('alertdialog')).toBeVisible()
   await expect(page.getByRole('button', { name: 'Reload the scene', exact: true })).toBeFocused()
   await page.getByRole('button', { name: 'Continue without 3D', exact: true }).click()
-  await expect(page.locator('#intro-title')).toBeFocused()
-  await expect(page.getByRole('button', { name: 'Enter step mode', exact: true })).toBeVisible()
+  await expect(page.locator('#flight-controls')).toBeFocused()
+  await expect(page.getByRole('button', { name: 'Advance stage', exact: true })).toBeVisible()
 })
 
 test('scene recovery pauses an animated voyage and never resumes it implicitly', async ({ page }) => {
@@ -55,6 +56,11 @@ test('scene recovery pauses an animated voyage and never resumes it implicitly',
 
 async function loseContext(page) {
   await expect(page.locator('canvas')).toBeVisible()
+  // The lazy canvas mounts before the renderer attaches its context-loss listener.
+  await page.waitForFunction(() => {
+    const gl = document.querySelector('canvas[data-engine]')?.getContext('webgl2')
+    return Boolean(gl?.getParameter(gl.CURRENT_PROGRAM))
+  })
   const lost = await page.evaluate(() => {
     const context = document.querySelector('canvas')?.getContext('webgl2')
     const extension = context?.getExtension('WEBGL_lose_context')
@@ -63,7 +69,7 @@ async function loseContext(page) {
     return true
   })
   expect(lost, 'Pinned browser must support actual WebGL context-loss acceptance').toBe(true)
-  await expect(page.getByRole('heading', { name: 'The 3D map could not start.' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'The 3D voyage could not start.' })).toBeVisible()
 }
 
 for (const action of ['Retry the scene', 'Continue without 3D']) {

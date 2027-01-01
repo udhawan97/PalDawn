@@ -13,7 +13,8 @@ export const ORGAN_ANCHORS: { id: string; part: BodyPartId }[] = [
   { id: 'HRA:VH_F_heart', part: 'heart' },
   { id: 'HRA:VH_F_lungs', part: 'lungs' }, { id: 'HRA:Allen_brain', part: 'brain' }, { id: 'HRA:VH_F_eyes', part: 'eyes' }, { id: 'HRA:VH_F_liver', part: 'liver' },
   { id: 'HRA:VH_F_pancreas', part: 'pancreas' }, { id: 'HRA:VH_F_kidney', part: 'kidneys' },
-  { id: 'HRA:VH_F_urinary_bladder', part: 'bladder' }, { id: 'HRA:VH_F_small_intestine', part: 'intestines' },
+  { id: 'HRA:VH_F_urinary_bladder', part: 'bladder' },
+  { id: 'HRA:VH_F_small_intestine', part: 'intestines' }, { id: 'HRA:VH_F_colon', part: 'intestines' },
 ]
 export const hasAnatomyAnchor = (part: BodyPartId): boolean =>
   ORGAN_ANCHORS.some((anchor) => anchor.part === part)

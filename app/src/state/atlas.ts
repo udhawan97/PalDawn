@@ -19,8 +19,6 @@ interface AtlasState {
   selectedDiseaseId: string
   stepIndex: number
   narration: AtlasNarration
-  exploded: boolean
-  rotationPaused: boolean
   guideOpen: boolean
   researchOpen: boolean
   selectedBodyPart: string | null
@@ -32,8 +30,6 @@ interface AtlasState {
   setStep: (index: number) => void
   moveStep: (direction: -1 | 1) => void
   setNarration: (narration: AtlasNarration) => void
-  toggleExploded: () => void
-  toggleRotation: () => void
   setGuideOpen: (open: boolean) => void
   setResearchOpen: (open: boolean) => void
   setSelectedBodyPart: (id: string | null) => void
@@ -115,8 +111,6 @@ export const useAtlas = create<AtlasState>()((set, get) => ({
   selectedDiseaseId: 'diabetes',
   stepIndex: 0,
   narration: 'plain',
-  exploded: false,
-  rotationPaused: false,
   guideOpen: false,
   researchOpen: false,
   selectedBodyPart: null,
@@ -185,8 +179,6 @@ export const useAtlas = create<AtlasState>()((set, get) => ({
     set({ stepIndex, selectedBodyPart: null })
   },
   setNarration: (narration) => set({ narration }),
-  toggleExploded: () => set((state) => ({ exploded: !state.exploded })),
-  toggleRotation: () => set((state) => ({ rotationPaused: !state.rotationPaused })),
   setGuideOpen: (guideOpen) => set({ guideOpen }),
   setResearchOpen: (researchOpen) => set({ researchOpen }),
   setSelectedBodyPart: (requestedBodyPart) => {

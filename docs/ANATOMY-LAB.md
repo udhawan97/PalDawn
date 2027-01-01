@@ -1,21 +1,51 @@
 # Anatomy Lab — local review candidate
 
-This candidate is available in current source on `main`. It is not a released
-or deployed medical atlas. The existing Mechanism Lens public build remains separate.
+## Start the local lab
 
-## Run the complete candidate
-
-From `app/`, with the repository's supported Node.js runtime, Git and curl:
+On macOS, double-click **Open PalDawn.command** in the repository. On any
+platform, open a terminal in `app/` and run the same launcher with one command.
 
 ```sh
-npm ci
-npm run anatomy:prepare
-VITE_BASE_PATH=/PalDawn/ npm run anatomy:dev -- --host 127.0.0.1 --port 4318
+npm run lab
 ```
 
-Open `http://127.0.0.1:4318/PalDawn/` for the redesigned website. Select
-**Explore Anatomy Lab** to carry the selected reference into the study mode.
-The direct study URL is `http://127.0.0.1:4318/PalDawn/?study=anatomy`.
+Use Node.js 22.12 or newer with npm. The first launch needs Git, curl, and an
+internet connection. The launcher installs missing dependencies with `npm ci`,
+prepares both reference models and reading links, and checks the cached files
+on subsequent launches. It opens the lab in your default browser. Keep the
+terminal open and press Control+C to stop the server.
+
+The default address is [http://127.0.0.1:4318/PalDawn/](http://127.0.0.1:4318/PalDawn/).
+If the browser stays closed, open the address printed in the terminal. A busy
+port makes Vite pick another local port. Saved study records stay with the
+original browser and port. Stop the other server and restart to return to 4318.
+
+## Explore the body
+
+1. Choose **Male** or **Female** on Home. Drag to orbit, or choose **Rotate**.
+   **Expand** separates the structures. **Reassemble** returns them to position.
+   Reduced motion turns off automatic rotation.
+2. Select an organ, pick a visible piece and choose **Isolate**. Use **Restore
+   view** to see it in context or **Explore the body** for the full lab.
+3. Choose **Open lung infection**. Switch between the reference, **Drawing**
+   and **Air sacs · 3D** to compare scales. Select **Pneumonia** to add fluid
+   to the cutaway and **Air space** to clear it. Use **Capillaries** to
+   toggle the surrounding vessels. The colors, textures and fluid amount are
+   illustrative.
+
+The guided male lung view shows airways and vessels. The source lacks outer
+lung surfaces. Two arterial fragments (`FJ2041` and `FJ2044`) sit below the
+chest in the source coordinates. Only this guided view omits them. Both
+remain accessible in the full lab. The female reference includes lung
+segments and has partial muscle and skeleton coverage.
+
+See the [implementation plan](plans/2027-01-01-anatomy-first.md) for remaining
+coverage and review work.
+
+## Developer checks
+
+To refresh the references and reading links manually, run `npm run anatomy:prepare`
+in `app/`. Then verify both builds.
 
 ```sh
 VITE_BASE_PATH=/PalDawn/ npm test
@@ -46,7 +76,7 @@ No deploy, tag, release or medical approval is implied by a local build.
 | Optional WebMCP | Upstream search and inspect tools with registration lifecycle cleanup |
 | PalDawn learning | Explicit organ-level links into existing disease steps with their source links |
 | Condition return | A candidate condition step can open its explicitly mapped male/female source concept and return to the exact pathway; no label-based ID substitution |
-| Further reading | Full MedlinePlus system directories plus 20 body-area research tracks and 113 curated condition topics |
+| Further reading | Full MedlinePlus system directories plus 30 body-area research tracks and 162 reading topics |
 | Research desk | Source-linked function explanations, comparative research questions, PubMed searches and source-ID organ locators |
 | Personal reading | Persistent cross-reference queue, read/unread filters and counts, next-unread continuation, personal read marks, ordering, condition search, compact cards, Markdown export, JSON backup and scoped clear controls |
 | Recall | Identify a visible mesh, reveal its name, next card; unscored self-study |
@@ -55,7 +85,7 @@ No deploy, tag, release or medical approval is implied by a local build.
 | Graphics | Physical tissue materials, soft shadows, rim selection, high/standard detail, smooth camera framing |
 | Animation | Pauseable guided system tour, optional rotation, scrubbed explosion; reduced motion snaps framing and advances tour manually |
 | Dissection | Visual clipping and body-surface opacity; exposed cuts are uncapped, not histology |
-| Website | Live reference preview, reference selector, study/disease calls to action, source/coverage and credit sections |
+| Local Home | Interactive references, organ selector, five labeled drawings, reading search and ten condition guides with 47 steps |
 
 A mesh is not necessarily a whole organ, and a named concept may contain many
 meshes. The female assembly has **partial skeleton and muscle coverage** and

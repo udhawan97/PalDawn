@@ -13,9 +13,15 @@ import { shareOrCopy } from '../platform/share'
 import { atlasStudyMarkdown } from '../platform/study'
 import { CurriculumCatalog } from './CurriculumCatalog'
 import { AtlasStudyDesk } from './AtlasStudyDesk'
+import { ALL_CONDITIONS, RESEARCH_TRACKS, searchReading } from '../anatomy/research'
+import { conditionGuides } from '../data/conditionGuides'
+import { AnatomyFigure } from './AnatomyFigure'
+import { plateOrgans } from './OrganPlate'
 import { hasAnatomyAnchor } from '../anatomy/studyLinks'
 
 export function TopDiseasesRail() {
+  const [query, setQuery] = useState('')
+  const matches = query.trim() ? searchReading(ALL_CONDITIONS, query) : null
   const [catalogOpen, setCatalogOpen] = useState(false)
   const [studyDeskOpen, setStudyDeskOpen] = useState(false)
   const catalogButtonRef = useRef<HTMLButtonElement>(null)
@@ -85,6 +91,17 @@ export function TopDiseasesRail() {
             >Browse 50</button>
           </div>
         </div>
+        <label className="reading-search">Search {ALL_CONDITIONS.length} readings · {RESEARCH_TRACKS.length} areas
+          <input type="search" value={query} placeholder="Try pneumonia or insulin" onChange={e => setQuery(e.target.value)} />
+        </label>
+        {matches ? <div className="reading-results">
+          <p role="status">{matches.length} matching readings</p>
+          <button type="button" onClick={() => setQuery('')}>Return to journeys</button>
+          {matches.map(topic => <article key={topic.id}>
+            <h3>{topic.title}</h3><p>{topic.summary}</p>
+            <a href={topic.url} target="_blank" rel="noreferrer">MedlinePlus ↗</a>
+          </article>)}
+        </div> : <>
         <ol>
           {DISEASES.map((disease) => (
             <li key={disease.id}>
@@ -103,6 +120,7 @@ export function TopDiseasesRail() {
         <p>
           Ranked causes of death, not personal risk. Each route is an educational preview.
         </p>
+        </>}
         {lastPosition ? <button className="atlas-resume" type="button" onClick={() => {
           const disease = DISEASES.find((candidate) => candidate.id === lastPosition.diseaseId)
           const stepIndex = disease?.steps.findIndex((step) => step.id === lastPosition.stepId) ?? -1
@@ -202,7 +220,7 @@ function AtlasReadingView({
         return <li key={step.id} data-current={index === activeStepIndex}>
           <div className="atlas-reading-step-heading">
             <span>{String(index + 1).padStart(2, '0')} · {step.phase}</span>
-            <button type="button" onClick={() => { onSelectStep(index); onClose() }}>Open in systems map</button>
+            <button type="button" onClick={() => { onSelectStep(index); onClose() }}>Open this step</button>
           </div>
           <h3>{step.label}</h3>
           <div className="atlas-reading-columns">
@@ -237,17 +255,17 @@ function ExplorerGuide({ returnFocusTo }: { returnFocusTo: RefObject<HTMLButtonE
       <div className="atlas-guide-heading">
         <div>
           <p className="eyebrow">Seven controls · one learning loop</p>
-          <h2 id="atlas-guide-title">How to use the systems map</h2>
+          <h2 id="atlas-guide-title">How to study a condition</h2>
         </div>
         <button ref={closeButtonRef} type="button" autoFocus aria-label="Close how-to guide" onClick={() => setGuideOpen(false)}>×</button>
       </div>
       <ol>
-        <li><b>Search the map.</b><span>Find an existing condition, phase, or highlighted structure. Results only route through this preview’s current content.</span></li>
+        <li><b>Search the library.</b><span>Find an existing condition, phase, or highlighted structure. Results only route through this preview’s current content.</span></li>
         <li><b>Choose a condition.</b><span>The condition index follows WHO’s 2021 global ranking; it does not estimate your risk.</span></li>
-        <li><b>Advance the mechanism.</b><span>Use the numbered timeline or the Previous and Next controls. Highlighted organs change at each step.</span></li>
-        <li><b>Inspect the body.</b><span>Select a highlighted structure to enter close focus. The lens reveals layered geometry and the current phase signal; choose Whole body to return.</span></li>
+        <li><b>Advance the mechanism.</b><span>Use the numbered timeline or the Previous and Next controls. The list of related structures changes with each step.</span></li>
+        <li><b>Inspect the body.</b><span>Select a structure for context. Hide labels on the drawing to practise recall. The local lab adds two 3D references.</span></li>
         <li><b>Change reading depth.</b><span>Plain English explains the idea; Clinical terms adds vocabulary without turning this into professional training.</span></li>
-        <li><b>Open the evidence.</b><span>Source links go directly to WHO and NIH/NIDDK pages. The synthesis itself has not received qualified medical review.</span></li>
+        <li><b>Open the evidence.</b><span>Source links go directly to the cited publications. The synthesis itself has not received qualified medical review.</span></li>
         <li><b>Keep the boundary.</b><span>This experience cannot diagnose symptoms, calculate personal risk, or recommend treatment. Urgent warnings direct you to real care.</span></li>
       </ol>
       <div className="atlas-guide-shortcuts">
@@ -430,8 +448,6 @@ export function DiseaseExplorer({ rendererAvailable }: { rendererAvailable: bool
   const selectedDiseaseId = useAtlas((state) => state.selectedDiseaseId)
   const stepIndex = useAtlas((state) => state.stepIndex)
   const narration = useAtlas((state) => state.narration)
-  const exploded = useAtlas((state) => state.exploded)
-  const rotationPaused = useAtlas((state) => state.rotationPaused)
   const guideOpen = useAtlas((state) => state.guideOpen)
   const researchOpen = useAtlas((state) => state.researchOpen)
   const selectedBodyPart = useAtlas((state) => state.selectedBodyPart)
@@ -440,8 +456,6 @@ export function DiseaseExplorer({ rendererAvailable }: { rendererAvailable: bool
   const setStep = useAtlas((state) => state.setStep)
   const moveStep = useAtlas((state) => state.moveStep)
   const setNarration = useAtlas((state) => state.setNarration)
-  const toggleExploded = useAtlas((state) => state.toggleExploded)
-  const toggleRotation = useAtlas((state) => state.toggleRotation)
   const setGuideOpen = useAtlas((state) => state.setGuideOpen)
   const setResearchOpen = useAtlas((state) => state.setResearchOpen)
   const setSelectedBodyPart = useAtlas((state) => state.setSelectedBodyPart)
@@ -453,8 +467,14 @@ export function DiseaseExplorer({ rendererAvailable }: { rendererAvailable: bool
   const disease = diseaseById(selectedDiseaseId)
   const step = disease.steps[stepIndex]
   const finalStep = stepIndex === disease.steps.length - 1
-  const focusPart = (rendererAvailable ? selectedBodyPart ?? step.bodyParts[0] : step.bodyParts[0]) as BodyPartId
+  const guide = conditionGuides[disease.id]
+  const focusPart = (rendererAvailable && selectedBodyPart || guide.organ) as BodyPartId
+  const hasFigure = plateOrgans.includes(focusPart) || (import.meta.env.VITE_ANATOMY_PREVIEW && hasAnatomyAnchor(focusPart))
   const focusLabel = BODY_PART_LABELS[focusPart]
+  const detailRef = useRef<HTMLElement>(null)
+  useLayoutEffect(() => {
+    if (detailRef.current) detailRef.current.scrollTop = 0
+  }, [step.id, disease.id])
   const searching = searchQuery.trim().length > 0
   const searchResults = searching ? searchAtlas(searchQuery) : []
   const recordId = atlasStudyRecordId(disease.id, step.id)
@@ -559,67 +579,36 @@ export function DiseaseExplorer({ rendererAvailable }: { rendererAvailable: bool
 
       <section
         className="atlas-stage"
-        aria-label={rendererAvailable ? 'Interactive 3D systems map' : 'Scene-free mechanism guide'}
+        aria-label={rendererAvailable ? 'Organ study' : 'Scene-free mechanism guide'}
         data-renderer={rendererAvailable ? 'available' : 'unavailable'}
         data-phase-detail={step.id}
-        data-focus-part={rendererAvailable ? selectedBodyPart ?? 'whole-body' : undefined}
+        data-focus-part={rendererAvailable ? focusPart : undefined}
       >
-        <div className="atlas-stage-heading">
-          <div>
-            <p className="eyebrow">
-              {rendererAvailable ? 'Conceptual 3D diagram · visibly synthetic' : 'Scene-free mechanism guide'}
-            </p>
-            <p>{disease.pathwayLabel}</p>
-          </div>
-          {rendererAvailable ? <div className="atlas-view-actions" role="group" aria-label="3D view controls">
-            <button type="button" aria-pressed={exploded} onClick={toggleExploded}>
-              {exploded ? 'Assemble body' : 'Explode systems'}
-            </button>
-            <button type="button" aria-pressed={rotationPaused} onClick={toggleRotation}>
-              {rotationPaused ? 'Resume drift' : 'Pause drift'}
-            </button>
-            {selectedBodyPart ? (
-              <button type="button" onClick={() => setSelectedBodyPart(null)}>Whole body</button>
-            ) : null}
+        {rendererAvailable ? <>
+          <AnatomyFigure key={disease.id} organ={hasFigure ? focusPart : guide.organ} pneumonia={disease.id === 'lower-respiratory-infection'}/>
+          <div className="phase-parts" role="group" aria-label="Structures in this step">
+            {step.bodyParts.map(part => <button key={part} aria-pressed={selectedBodyPart === part}
+              onClick={() => setSelectedBodyPart(selectedBodyPart === part ? null : part)}>{BODY_PART_LABELS[part]}</button>)}
             <button ref={guideTriggerRef} type="button" onClick={() => setGuideOpen(true)}>How to use</button>
-          </div> : null}
-        </div>
-        {rendererAvailable ? <><div className="atlas-active-parts">
-          <span>Phase detail</span>
-          {step.bodyParts.map((part) => (
-            <button
-              key={part}
-              type="button"
-              data-active="true"
-              aria-pressed={selectedBodyPart === part}
-              onClick={() => setSelectedBodyPart(selectedBodyPart === part ? null : part)}
-            >
-              {BODY_PART_LABELS[part]}
-            </button>
-          ))}
-        </div>
-        <p className="atlas-structure-status" aria-live="polite">
-          {selectedBodyPart
-            ? `${focusLabel} in close focus. Layered geometry and phase signals are conceptual, not anatomical scale.`
-            : `${focusLabel} anchors this phase. Select any highlighted structure for close detail.`}
-        </p></> : (
-          <p className="atlas-scene-free-note" role="note">
-            <strong>Scene-free route</strong>
-            <span>3D body controls are unavailable. Continue through the mechanism steps, Research Lens, and source links.</span>
-          </p>
-        )}
+          </div>
+          {!hasFigure && <p role="status">{focusLabel} is part of this step. The {BODY_PART_LABELS[guide.organ].toLowerCase()} view stays open because there is no separate figure for this structure.</p>}
+        </> : <div className="text-study" role="note">
+          <h2>{BODY_PART_LABELS[guide.organ]}</h2>
+          <p>3D body controls are unavailable in text mode.</p>
+          <p>{guide.normal}</p><p>{guide.change}</p>
+        </div>}
       </section>
 
-      <article className="atlas-detail">
+      <article ref={detailRef} className="atlas-detail">
         <div className="atlas-detail-topline">
-          <span style={{ color: disease.accent }}>WHO #{disease.rank}</span>
+          <span style={{ color: disease.accent }}>WHO 2021 · #{disease.rank}</span>
           <div className="atlas-detail-actions">
             <button ref={researchTriggerRef} type="button" onClick={() => setResearchOpen(true)}>Research lens</button>
             <button type="button" onClick={() => close()}>Back to overview <span aria-hidden="true">×</span></button>
           </div>
         </div>
         {import.meta.env.VITE_ANATOMY_PREVIEW && hasAnatomyAnchor(focusPart) ? <button className="anatomy-return" type="button" onClick={() => window.dispatchEvent(new CustomEvent('paldawn:open-anatomy', { detail: { bodyPart: focusPart } }))}>Explore {focusLabel.toLowerCase()} in Anatomy Lab ↗</button> : null}
-        <p className="atlas-category">{disease.category} · source-backed preview</p>
+        <p className="atlas-category">{disease.category} · Educational preview</p>
         <h1 id="atlas-title" tabIndex={-1}>{disease.title}</h1>
         <p className="atlas-summary">{disease.summary}</p>
         <ul className="atlas-system-list" aria-label="Affected systems">
@@ -640,27 +629,15 @@ export function DiseaseExplorer({ rendererAvailable }: { rendererAvailable: bool
           </div>
           <p>{step.phase}</p>
           <h2 id="atlas-step-title" aria-live="polite">{step.label}</h2>
-          <aside className="atlas-mechanism-lens" aria-label={rendererAvailable ? 'Mechanism lens' : 'Mechanism context'} aria-live="polite">
-            <div>
-              <span>{rendererAvailable ? 'Mechanism lens' : 'Mechanism context'}</span>
-              <strong>{rendererAvailable
-                ? `${focusLabel} · ${selectedBodyPart ? 'close focus' : 'phase anchor'}`
-                : `${step.bodyParts.length} structure${step.bodyParts.length === 1 ? '' : 's'} named`}</strong>
-            </div>
-            <p>
-              {rendererAvailable
-                ? selectedBodyPart
-                  ? 'The 3D view is holding this structure close while the current phase route remains visible.'
-                  : 'Select a highlighted structure in the 3D view to reveal its layered detail.'
-                : 'These conceptual structures are named by the current authored step; no body view or visual highlight is active.'}
-            </p>
-            <ul aria-label={rendererAvailable ? 'Structures shown in this phase' : 'Structures named in this phase'}>
-              {step.bodyParts.map((part) => (
-                <li key={part} data-primary={rendererAvailable && part === focusPart ? 'true' : undefined}>{BODY_PART_LABELS[part]}</li>
-              ))}
-            </ul>
-          </aside>
           <p className="atlas-step-copy">{step[narration]}</p>
+          <aside className="organ-guide" aria-label={rendererAvailable ? 'Anatomy and function' : 'Mechanism context'}>
+            <h3>{BODY_PART_LABELS[guide.organ]}</h3>
+            <h4>Normal function</h4><p>{guide.normal}</p>
+            <h4>What changes</h4><p>{guide.change}</p>
+            <h4>What to look for</h4><p>{guide.inspect}</p>
+            <a href={guide.source.url} target="_blank" rel="noreferrer">{guide.source.organization} · {guide.source.title} ↗</a>
+            <p>Structures in this step · {step.bodyParts.map(part => BODY_PART_LABELS[part]).join(', ')}</p>
+          </aside>
           {step.caution ? <p className="atlas-caution"><b>Care boundary</b>{step.caution}</p> : null}
           <SourceLinks sourceIds={step.sourceIds} />
           <section className="atlas-study-card" aria-labelledby="atlas-study-title">

@@ -6,6 +6,14 @@ separately from **candidates and influences** (nothing incorporated). Adoption
 rules: `docs/PLAN.md` §7 and `pipeline/provenance/README.md`. Do not move an
 item to "Used" before it is present, recorded, and verified.
 
+## Original illustrations and models
+
+PalDawn's five annotated organ drawings in `OrganPlate.tsx` and `Viscera.tsx`
+and its air sac cutaway in `airSacs.ts` are original procedural illustrations.
+The cutaway depicts a simplified teaching example of [gas exchange](https://www.nhlbi.nih.gov/health/lungs/breathing-benefits)
+and [pneumonia](https://www.nhlbi.nih.gov/health/pneumonia). See the [design sources](docs/plans/2027-01-01-anatomy-first.md)
+and separate [reference model attribution](app/src/anatomy/UPSTREAM.md).
+
 ## Used — direct npm dependencies (code, MIT/Apache-2.0)
 
 Pinned exact versions; integrity digests in `app/package-lock.json`; one

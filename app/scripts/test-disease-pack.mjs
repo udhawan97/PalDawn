@@ -11,6 +11,20 @@ const server = await createServer({
 })
 
 try {
+  const { DISEASES } = await server.ssrLoadModule('/src/data/diseases.ts')
+  const { conditionGuides } = await server.ssrLoadModule('/src/data/conditionGuides.ts')
+  const { hasAnatomyAnchor } = await server.ssrLoadModule('/src/anatomy/studyLinks.ts')
+  assert.deepEqual(Object.keys(conditionGuides).sort(), DISEASES.map(({ id }) => id).sort())
+  for (const disease of DISEASES) {
+    const { organ, normal, change, inspect, source } = conditionGuides[disease.id]
+    assert.ok(hasAnatomyAnchor(organ), `${disease.id} needs a mapped organ`)
+    assert.ok([normal, change, inspect, source.title, source.organization].every(text => text.trim()), disease.id)
+    assert.equal(new URL(source.url).protocol, 'https:')
+    assert.ok(disease.sources.includes(source), `${disease.id} must list the guide source in the evidence library`)
+    assert.ok(disease.steps.some(step => step.bodyParts.includes(organ) && step.sourceIds.includes(source.id)),
+      `${disease.id} needs a step linking its organ and guide source`)
+  }
+
   const {
     DISEASE_PACK_GATE_ORDER,
     SEMANTIC_SCALES,
@@ -69,4 +83,4 @@ try {
   await server.close()
 }
 
-console.log('disease-pack checks: 1 gated proposal · 3 official sources · 5 pending claims · L0–L5 draft · publication blocked')
+console.log('disease-pack checks: linked condition guides · 1 gated proposal · 3 official sources · 5 pending claims · L0–L5 draft · publication blocked')

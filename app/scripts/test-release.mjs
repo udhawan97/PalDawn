@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url'
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
@@ -10,7 +11,7 @@ const packageJson = JSON.parse(read('package.json'))
 const journey = JSON.parse(read('src/data/p0-journey.json'))
 
 assert.equal(packageJson.version, '0.6.2', 'package version must match the release')
-assert.match(packageJson.description, /Mechanism Lens/, 'package description must match the release identity')
+assert.match(packageJson.description, /Anatomy Atlas/, 'package description must match the release identity')
 assert.equal(journey.release, packageJson.version, 'journey and package versions must match')
 assert.equal(journey.content_status, 'synthetic_engineering_only')
 assert.equal(journey.published_medical_claims, false)
@@ -39,7 +40,7 @@ const walk = (directory) => {
     else sourceFiles.push(path)
   }
 }
-walk(new URL('src', ROOT).pathname)
+walk(fileURLToPath(new URL('src', ROOT)))
 const source = sourceFiles.map((path) => readFileSync(path, 'utf8')).join('\n')
 assert.doesNotMatch(source, /\.(glb|gltf|fbx|obj|blend)(?:[?"'])/i, 'unreviewed anatomy/binary assets are not allowed in v0.5')
 assert.doesNotMatch(source, /[\u0900-\u097f]/u, 'the v0.5 application surface must remain English-only')
@@ -54,10 +55,10 @@ const distHtml = read('dist/index.html')
 for (const path of readdirSync(new URL('dist', ROOT), { recursive: true })) {
   assert.doesNotMatch(path, /lightningcss|\.node$|(?:^|[/\\])node_modules(?:[/\\]|$)/i, 'Do not publish build tools or native bindings')
 }
-assert.match(distHtml, /PalDawn — Mechanism Lens/)
+assert.match(distHtml, /PalDawn — Anatomy Atlas/)
 assert.doesNotMatch(distHtml, /\/src\/main\.tsx/, 'production HTML must not reference source modules')
 
-const assetsDirectory = new URL('dist/assets', ROOT).pathname
+const assetsDirectory = fileURLToPath(new URL('dist/assets', ROOT))
 const javascriptAssets = readdirSync(assetsDirectory).filter((name) => name.endsWith('.js'))
 assert.ok(javascriptAssets.length > 0, 'production JavaScript asset missing')
 const gzipBytes = javascriptAssets.reduce((total, name) => {

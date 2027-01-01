@@ -798,6 +798,7 @@ test('a rejected scene chunk offers a reload that makes a fresh request', async 
     else await route.continue()
   })
   await page.goto('./')
+  await page.getByRole('button', { name: 'Resume at Surface trace' }).click()
   const reload = page.getByRole('button', { name: 'Reload the scene' })
   await expect(reload).toBeVisible()
   const beforeReload = sceneChunkRequests
@@ -815,6 +816,7 @@ test('a rejected scene chunk offers a reload that makes a fresh request', async 
 test('a failed recovery stays honest and keeps the text voyage available', async ({ page }) => {
   await page.route(/SceneCanvas-[^/]+\.js(?:\?|$)/, (route) => route.abort('failed'))
   await page.goto('./')
+  await page.getByRole('button', { name: 'Begin the voyage' }).click()
   const reloadScene = page.getByRole('button', { name: 'Reload the scene' })
   await expect(reloadScene).toBeVisible()
   await Promise.all([page.waitForNavigation(), reloadScene.click()])

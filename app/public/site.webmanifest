@@ -1,7 +1,7 @@
 {
-  "name": "PalDawn — Mechanism Lens",
+  "name": "PalDawn — Anatomy Atlas",
   "short_name": "PalDawn",
-  "description": "Trace source-linked disease mechanisms through a conceptual 3D systems map, step by step.",
+  "description": "Trace source-linked disease mechanisms with labeled organ drawings, step by step.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#07121b",
