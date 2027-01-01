@@ -1,10 +1,11 @@
-# PalDawn app — anatomy-first candidate
+# PalDawn app — anatomy-first educational preview
 
 The app is a static WebGL2 learning experience built with the locked
 Vite + React + TypeScript + Three.js + React Three Fiber + drei + Zustand +
 postprocessing stack.
 
-The [web candidate](../docs/plans/2027-01-01-anatomy-first.md) includes five
+The [web preview](https://udhawan97.github.io/PalDawn/) combines interactive
+male and female reference models with five
 zoomable organ drawings, a 3D air sac cutaway, ten guides across 47 steps,
 and search across 162 readings in 30 areas. Qualified review is pending.
 
@@ -12,7 +13,7 @@ and search across 162 readings in 30 areas. Qualified review is pending.
 
 Use Node.js 22.12+ with npm. For the local [Anatomy Lab](../docs/ANATOMY-LAB.md),
 run `npm run lab` from this directory with Git and curl installed. The launcher
-prepares the male and female references and opens a browser. The standard
+prepares the male and female references and opens a browser. The lightweight
 `dist/` build excludes the reference files and full Anatomy Lab viewer.
 
 For web development, run `npm ci` first. The [getting-started guide](../docs/GETTING-STARTED.md)
@@ -37,15 +38,15 @@ derivatives; do not hand-edit them.
 | `npm run lab` | Check or prepare both local references and open the lab in a browser |
 | `npm run dev` | Start the Vite development server |
 | `npm run typecheck` | Check app and Vite configuration types |
-| `npm run build` | Build `dist/` for production |
+| `npm run build` | Build the lightweight version in `dist/` |
 | `npm test` | Type-check, build, validate journey/release invariants, and enforce the gzip budget |
-| `npm run preview` | Serve the current production build locally |
+| `npm run preview` | Serve the lightweight build locally |
 | `npm run anatomy:prepare` | Download and verify separate local reference packs; requires Git and curl |
-| `npm run anatomy:dev` | Open the local anatomy candidate after preparation |
-| `npm run anatomy:test` | Validate reference mappings, research content contracts, and public-build exclusion |
-| `npm run anatomy:build` | Build the local review artifact in `dist-anatomy/` |
-| `npm run anatomy:preview` | Serve that review artifact locally |
-| `npm run anatomy:test:browser` | Run the Anatomy candidate browser suite against `dist-anatomy/` |
+| `npm run anatomy:dev` | Start the full viewer after preparation |
+| `npm run anatomy:test` | Validate reference mappings, research content contracts, and exclusion from the lightweight build |
+| `npm run anatomy:build` | Build the Pages educational preview in `dist-anatomy/` |
+| `npm run anatomy:preview` | Serve the Pages build locally |
+| `npm run anatomy:test:browser` | Run the anatomy browser suite against `dist-anatomy/` |
 | `npm run licenses` | Rebuild the transitive dependency license inventory |
 | `npm run graphics:dev` | Open the separate local heart, flow, connected-junction and scene-pack studies |
 | `npm run graphics:verify` | Check generated geometry, deterministic frames, playback and public-build exclusion |
@@ -65,7 +66,7 @@ the public build.
 - `src/data/diseases.ts` defines the WHO-ranked condition library, claim-level
   source routing, affected systems, and the eleven-stage diabetes journey.
 - `src/ui/AnatomyFigure.tsx` connects the organ selector to the drawings and
-  view controls. `src/anatomy/ReferenceViewer.tsx` adds the local 3D models.
+  view controls. `src/anatomy/ReferenceViewer.tsx` loads the selected 3D model.
 - `src/data/conditionGuides.ts` links organ function, disease changes and
   observation prompts to a source for each guide.
 - `src/scene/SceneCanvas.tsx` keeps the WebGL dependency graph lazy so the
@@ -107,17 +108,14 @@ Formal measurements belong in `../docs/performance/`.
 
 ## GitHub Pages
 
-Local builds default to `/`. The release workflow checks the GitHub Pages base path with the following command.
-
-```bash
-VITE_BASE_PATH=/PalDawn/ npm test
-```
-
-This keeps manifest, icon, JavaScript, and CSS URLs valid for the project-site
-deployment at `https://udhawan97.github.io/PalDawn/`.
+The Pages workflow targets `dist-anatomy/` at `/PalDawn/`. Run the
+[developer checks](../docs/ANATOMY-LAB.md#developer-checks) to verify the
+lightweight build first, then prepare and test the browser preview. Model
+data streams separately from the app shell. The 3D references need a network connection.
 
 ## Licensing
 
+See [reference attribution](src/anatomy/UPSTREAM.md) for the CC BY 4.0 datasets.
 Application code is MIT licensed. Direct dependency notices are in
 `THIRD_PARTY_LICENSES.md`; the transitive inventory is
 `third-party-license-inventory.json`; dependency provenance records live in

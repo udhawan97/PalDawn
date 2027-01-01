@@ -1,15 +1,17 @@
 # Start studying with PalDawn
 
-This guide covers the [anatomy-first candidate](plans/2027-01-01-anatomy-first.md).
-The [published website](https://udhawan97.github.io/PalDawn/) may differ.
+[Open PalDawn](https://udhawan97.github.io/PalDawn/) in a WebGL2 browser.
+Choose **Male** or **Female** and wait for the selected reference to load.
+Use **Expand** to separate its pieces and **Reassemble** to put them back.
+Keep an internet connection for model data. No installation is required.
 
 ## Start with an organ
 
-On web Home, choose the lungs, heart, pancreas, brain or kidneys. **Enlarge**
-the drawing and **Hide labels** to test yourself. Search the 162 readings
+On Home, select the lungs, heart, pancreas, brain or kidneys. Choose **Drawing**,
+then **Enlarge** and **Hide labels** to test yourself. Search the 162 readings
 across 30 areas by entering a term such as *insulin*.
 
-Choose **Open lung infection** and switch between **Drawing** and
+Choose **Open lung infection** and switch between **3D model**, **Drawing** and
 **Air sacs · 3D**. Compare the air space with a pneumonia example, then
 follow the steps in **Plain English** or **Clinical terms**. Open
 **Research lens** to trace a step to its sources.
@@ -29,14 +31,10 @@ Use them for study only.
 
 ## Study with reference anatomy
 
-**Open 3D Anatomy Lab** on web Home shows setup instructions and a link to
-a running lab. A website cannot launch a local program by itself.
-
-From this checkout, double-click **Open PalDawn.command** on macOS or run
-`npm run lab` from `app/`. See [Anatomy Lab](ANATOMY-LAB.md) for prerequisites.
-On local Home, choose **Male** or **Female**, then **Rotate** or **Expand**.
-Select a structure to isolate it. Choose **Explore the body** for the full
-viewer and structure search.
+Drag the model or choose **Rotate**. Select a visible piece to isolate it.
+For keyboard access, choose **Explore the body** and search for a structure by
+name or source ID. See the [Anatomy Lab guide](ANATOMY-LAB.md) for controls,
+coverage limits and optional local development.
 
 The research desk offers **How it works**, **Conditions**, and a reading queue.
 Choose any area; use **Locate** only where the current reference has a mapped
@@ -88,7 +86,7 @@ browser actions; export first and consult your browser's controls.
 | 3D is preparing for more than ten seconds | Choose **Continue without 3D**. Your local study data is unchanged. |
 | 3D unavailable or WebGL recovery | Choose **Use text voyage**. The disease guides also remain available without the scene. |
 | Motion feels uncomfortable | Open Settings and enable reduced motion; choose text voyage or stage controls. |
-| Anatomy reference preview unavailable | Run `npm run lab` in `app/` and open the address it prints. Check the internet connection for first launch. |
+| Reference unavailable | Check the connection and retry. Switch to **Drawing** where available, or use **Text study** in the lab when 3D is unavailable. |
 | A structure has no lesson/locator | Coverage is incomplete. Browse an independent research area or source directory; the viewer does not invent a mapping. |
 | Anatomy study work is missing | Restore a JSON Anatomy backup from **Saved Anatomy study & backup**. Markdown reading plans cannot be imported. If storage was blocked, export before reloading. |
 | Local build fails | Use Node.js 22.12+, run `npm ci` in `app/`, then the documented test command. Keep the first error when reporting a problem. |

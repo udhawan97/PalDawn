@@ -17,7 +17,7 @@ test.describe.configure({ timeout: 60_000 })
 // These storage journeys select Text study on every visit. Let the real click
 // finish before the atlas can start a competing 3D load on history traversal.
 async function deferAtlasUntilTextStudy(page) {
-  await page.route('**/anatomy/models/atlas.json', async route => {
+  await page.route('**/anatomy/models/atlas.json*', async route => {
     await page.getByRole('button', { name: 'Enable 3D', exact: true }).waitFor()
     await route.continue()
   })
@@ -164,7 +164,64 @@ test('a restored full reading queue refuses additions and permits them after a r
 })
 
 
+// Exercise the production preparation listeners without installing a worker in the test browser.
+async function observeUpdatePreparation(page) {
+  await page.addInitScript(() => {
+    class Worker {
+      scriptURL = new URL('sw.js', location.href).href
+      postMessage(message) { window.updateReply = message }
+    }
+    const worker = new Worker()
+    const serviceWorker = Object.assign(new EventTarget(), {
+      controller: worker, register: async () => ({ waiting: null, addEventListener() {} }),
+    })
+    Object.defineProperty(window, 'ServiceWorker', { configurable: true, value: Worker })
+    Object.defineProperty(navigator, 'serviceWorker', { configurable: true, value: serviceWorker })
+    window.sendUpdateMessage = data => {
+      const event = new Event('message')
+      Object.defineProperties(event, { data: { value: data }, source: { value: worker } })
+      serviceWorker.dispatchEvent(event)
+    }
+  })
+}
+
+async function expectVeto(page) {
+  await page.evaluate(() => window.sendUpdateMessage({ type: 'PALDAWN_PREPARE_UPDATE', requestId: 'handoff' }))
+  await expect.poll(() => page.evaluate(() => window.updateReply)).toEqual({
+    type: 'PALDAWN_UPDATE_PREPARED', requestId: 'handoff', ready: false,
+  })
+  await page.evaluate(() => window.sendUpdateMessage({ type: 'PALDAWN_UPDATE_BLOCKED', requestId: 'handoff', reason: 'unsaved' }))
+}
+
+test('unsaved First Light notes veto an update from Anatomy and survive the return trip', async ({ page }) => {
+  await observeUpdatePreparation(page)
+  await deferAtlasUntilTextStudy(page)
+  await page.addInitScript(() => {
+    localStorage.setItem('paldawn:settings:v1', JSON.stringify({ version: 1, state: { textVoyagePreferred: true } }))
+    const setItem = Storage.prototype.setItem
+    Storage.prototype.setItem = function (name, value) {
+      if (name === 'paldawn:workspace:v1') throw new DOMException('blocked', 'QuotaExceededError')
+      return setItem.call(this, name, value)
+    }
+  })
+  await page.goto('./')
+  const myStudy = page.getByRole('button', { name: 'My study', exact: true })
+  const note = page.getByLabel('Private note for Approach')
+  await myStudy.click()
+  await note.fill('Fictional draft kept in this tab')
+  await expect(page.getByRole('button', { name: 'Retry saving', exact: true })).toBeVisible()
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: 'Explore the body', exact: true }).click()
+  await openTextStudy(page)
+  await expectVeto(page)
+  await page.getByRole('button', { name: /Back to PalDawn/ }).click()
+  await myStudy.click()
+  await expect(note).toHaveValue('Fictional draft kept in this tab')
+  await expect(page.getByRole('button', { name: 'Retry saving', exact: true })).toBeVisible()
+})
+
 test('unsaved Anatomy work survives Back and a disease-pathway round trip', async ({ page }) => {
+  await observeUpdatePreparation(page)
   await deferAtlasUntilTextStudy(page)
   await seedStudy(page, { queue: [], saved: { male: [], female: [] }, lastSelection: { male: 'FMA7088', female: null } })
   await page.goto('./?study=anatomy&reference=male')
@@ -182,8 +239,11 @@ test('unsaved Anatomy work survives Back and a disease-pathway round trip', asyn
   await page.getByRole('button', { name: 'Queue (1)', exact: true }).click()
   await page.getByRole('button', { name: 'Mark read', exact: true }).click()
   for (const exit of ['back', 'disease']) {
-    if (exit === 'back') await page.getByRole('button', { name: 'Back to PalDawn', exact: false }).click()
-    else {
+    if (exit === 'back') {
+      await page.getByRole('button', { name: 'Back to PalDawn', exact: false }).click()
+      await expect(page.getByRole('button', { name: 'Explore the body', exact: true })).toBeVisible()
+      await expectVeto(page)
+    } else {
       await page.getByText(/Existing PalDawn disease pathways/).click()
       await page.locator('.study-lesson button').first().click()
     }

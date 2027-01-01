@@ -27,13 +27,13 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
   useEffect(() => {
     const abort = new AbortController()
     const file = sex === 'female' ? 'atlas-female.json' : 'atlas.json'
-    fetch(`${import.meta.env.BASE_URL}anatomy/models/${file}`, { signal: abort.signal })
+    fetch(`${import.meta.env.BASE_URL}anatomy/models/${file}?v=${import.meta.env.VITE_PACK_REVISION}`, { signal: abort.signal })
       .then(response => {
-        if (!response.ok) throw new Error('The reference files are unavailable. Run npm run lab from the app folder.')
+        if (!response.ok) throw new Error('Reference data unavailable.')
         return response.json()
       })
       .then(data => { if (!abort.signal.aborted) setAtlas(data) })
-      .catch(() => { if (!abort.signal.aborted) setError('Could not load the reference. Check that the local lab is running.') })
+      .catch(() => { if (!abort.signal.aborted) setError('Could not load the 3D reference. Check your connection and retry.') })
     return () => abort.abort()
   }, [sex, attempt])
   useLayoutEffect(() => { setExplode(0); setPicked(''); setIsolated(false) }, [organ])
@@ -91,7 +91,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
         <output>{Math.round(explode * 100)}%</output>
       </label>}
       {organ === 'lungs' && <small>{sex === 'male' ? 'Airways and vessels · No lung surfaces · Two unplaced fragments omitted' : 'Airways and lung segments'}</small>}
-      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : 'HRA · Browne & Schlehlein · Partial coverage'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
+      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : 'HRA · Browne & Schlehlein · Partial skeleton and muscles'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
     </div>
   </>
 }

@@ -57,7 +57,7 @@
       }
     },
     "landing_zone": { "enum": ["app", "pipeline", "content"], "description": "app/pipeline are MIT code zones (share-alike material forbidden); content is the CC BY-SA zone" },
-    "usage_status": { "enum": ["planned", "used"], "description": "used = actually incorporated in the repository/build. Never mark used before incorporation" },
+    "usage_status": { "enum": ["planned", "educational_preview", "used"], "description": "educational_preview identifies the two pinned unreviewed reference datasets served for study. used requires full adoption approval." },
     "approval": {
       "type": "object",
       "required": ["status"],

@@ -1,7 +1,7 @@
 {
   "record_id": "human-atlas--reference--1c38bf35",
   "subject": {
-    "name": "BodyParts3D reference via Human Atlas, local review candidate",
+    "name": "BodyParts3D reference via Human Atlas, public educational preview",
     "type": "dataset"
   },
   "medical_scope": true,
@@ -18,7 +18,7 @@
     "source_url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
     "object_level_status": "resolved"
   },
-  "lineage": "BodyParts3D 4.0 -> Human Atlas pinned simplified binary geometry -> ignored local PalDawn preview pack.",
+  "lineage": "BodyParts3D 4.0 -> Human Atlas pinned simplified binary geometry -> PalDawn browser preview with attribution and original identifiers.",
   "reproduction": {
     "tools": [
       "git",
@@ -29,13 +29,13 @@
     ]
   },
   "modifications": "No geometry changes; runtime URLs are rebased. No TA2 equivalences inferred.",
-  "output_digest": null,
+  "output_digest": "sha256:c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee",
   "attribution": {
     "required_text": "BodyParts3D, \u00a9 The Database Center for Life Science licensed under CC Attribution 4.0 International",
     "source_pack_url": "https://github.com/ashemag/human-atlas/tree/1c38bf35c254a891200d3cedecfd57abebe83d8d/public/models"
   },
   "landing_zone": "content",
-  "usage_status": "planned",
+  "usage_status": "educational_preview",
   "approval": {
     "status": "pending"
   },
@@ -49,6 +49,6 @@
     "blockers": [
       "Named qualified anatomy and clinical review pending."
     ],
-    "validator_pass_meaning": "Pending record only; does not approve local preview assets for publication."
+    "validator_pass_meaning": "Owner-requested public educational preview only. Qualified clinical adoption remains blocked."
   }
 }

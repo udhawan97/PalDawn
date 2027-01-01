@@ -186,8 +186,8 @@ function Intro({ textVoyage }: { textVoyage: boolean }) {
       <section className="intro">
         <p className="eyebrow">Human anatomy</p>
         <h1 id="intro-title" tabIndex={-1}>Enter the body. <em>Follow what happens next.</em></h1>
-        <p className="intro-copy">{import.meta.env.VITE_ANATOMY_PREVIEW
-          ? 'Choose a reference, separate its structures, or select an organ to see it up close.'
+        <p className="intro-copy">{import.meta.env.VITE_ANATOMY_PREVIEW && !textVoyage
+          ? 'Choose Male or Female, then Expand to separate the structures. Select an organ for a closer look.'
           : 'Choose an organ in the drawing. Hide the labels to test yourself, then see what changes in disease.'}</p>
         <div className="home-routes">
           <button className="home-primary" type="button" data-panel="body" onClick={openBody}>
@@ -435,11 +435,13 @@ function MissionPanel() {
       <p>
         First light validates camera ownership, a semantic portal, a shared
         route lookup, GPU-driven flow markers, reduced motion, and keyboard
-        operation. Every visible form is authored in code by PalDawn.
+        operation. {import.meta.env.VITE_ANATOMY_PREVIEW ? 'PalDawn created every shape in this voyage.' : 'Every visible form is authored in code by PalDawn.'}
       </p>
       <dl className="boundary-list">
         <div><dt>On board</dt><dd>Synthetic geometry and engineering narration</dd></div>
-        <div><dt>Held ashore</dt><dd>Anatomy assets, pathology, symptoms, and clinical teaching</dd></div>
+        {import.meta.env.VITE_ANATOMY_PREVIEW
+          ? <div><dt>Outside this voyage</dt><dd>Reference anatomy and condition guides</dd></div>
+          : <div><dt>Held ashore</dt><dd>Anatomy assets, pathology, symptoms, and clinical teaching</dd></div>}
         <div><dt>Gate</dt><dd>Per-object provenance plus named qualified-human review</dd></div>
       </dl>
       <a
@@ -1390,7 +1392,7 @@ function Drawer({
         ) : null}
       </div>
       <div className="drawer-scroll">
-        {openPanel === 'body' && <BodyPanel />}
+        {!import.meta.env.VITE_ANATOMY_PREVIEW && openPanel === 'body' && <BodyPanel />}
         {openPanel === 'mission' && <MissionPanel />}
         {openPanel === 'transcript' && <TranscriptPanel bookmarks={bookmarks} onToggleBookmark={onToggleBookmark} />}
         {openPanel === 'workspace' && (
@@ -1460,7 +1462,9 @@ function CompletionSummary() {
     >
       <p className="eyebrow">Route complete · five synthetic stages</p>
       <h2 id="completion-title">First light reached.</h2>
-      <p>You completed the {narrationMode} track. Anatomy and clinical teaching remain locked behind separate evidence and review.</p>
+      <p>You completed the {narrationMode} track. {import.meta.env.VITE_ANATOMY_PREVIEW
+        ? 'Return home to explore anatomy and condition guides. Qualified clinical review is pending.'
+        : 'Anatomy and clinical teaching remain locked behind separate evidence and review.'}</p>
       <div className="completion-actions">
         <button type="button" onClick={() => replay(reducedMotion)}>Replay voyage</button>
         <button type="button" onClick={() => setOpenPanel('transcript')}>Open transcript</button>
@@ -1482,11 +1486,20 @@ function CompletionSummary() {
   )
 }
 
+export type JourneyDrafts = {
+  bookmarks?: string[]
+  bookmarkConflict?: boolean
+  workspace?: LearnerWorkspace
+  workspaceConflict?: boolean
+}
+
 export function FlightDeck({
+  drafts,
   textVoyage,
   recoveryActive = false,
   onTextVoyageChange,
 }: {
+  drafts?: React.RefObject<JourneyDrafts>
   textVoyage: boolean
   recoveryActive?: boolean
   onTextVoyageChange: (enabled: boolean) => void
@@ -1514,16 +1527,23 @@ export function FlightDeck({
   const [online, setOnline] = useState(navigator.onLine)
   const [visibilityPaused, setVisibilityPaused] = useState(false)
   const [systemNoticesOpen, setSystemNoticesOpen] = useState(false)
-  const [bookmarks, setBookmarks] = useState(() => orderedBookmarks(loadStageBookmarks()))
-  const [bookmarksPersisted, setBookmarksPersisted] = useState(true)
-  const bookmarksPersistedRef = useRef(true)
-  const [bookmarkConflict, setBookmarkConflict] = useState(false)
-  const bookmarkConflictRef = useRef(false)
-  const [workspace, setWorkspace] = useState(loadLearnerWorkspace)
-  const [workspacePersisted, setWorkspacePersisted] = useState(true)
-  const workspacePersistedRef = useRef(true)
-  const [workspaceConflict, setWorkspaceConflict] = useState(false)
-  const workspaceConflictRef = useRef(false)
+  const [bookmarks, setBookmarks] = useState(() => drafts?.current.bookmarks ?? orderedBookmarks(loadStageBookmarks()))
+  const [bookmarksPersisted, setBookmarksPersisted] = useState(() => !drafts?.current.bookmarks)
+  const bookmarksPersistedRef = useRef(bookmarksPersisted)
+  const [bookmarkConflict, setBookmarkConflict] = useState(() => drafts?.current.bookmarkConflict ?? false)
+  const bookmarkConflictRef = useRef(bookmarkConflict)
+  const [workspace, setWorkspace] = useState(() => drafts?.current.workspace ?? loadLearnerWorkspace())
+  const [workspacePersisted, setWorkspacePersisted] = useState(() => !drafts?.current.workspace)
+  const workspacePersistedRef = useRef(workspacePersisted)
+  const [workspaceConflict, setWorkspaceConflict] = useState(() => drafts?.current.workspaceConflict ?? false)
+  const workspaceConflictRef = useRef(workspaceConflict)
+  // The full anatomy viewer unmounts this deck. Keep only memory-only changes across that handoff.
+  useLayoutEffect(() => {
+    if (drafts) drafts.current = {
+      bookmarks: bookmarksPersisted ? undefined : bookmarks, bookmarkConflict,
+      workspace: workspacePersisted ? undefined : workspace, workspaceConflict,
+    }
+  }, [drafts, bookmarks, bookmarksPersisted, bookmarkConflict, workspace, workspacePersisted, workspaceConflict])
   const [failedStorageKeys, setFailedStorageKeys] = useState<string[]>([])
   const [bookmarkStatus, setBookmarkStatus] = useState('')
   const [atlasRouteNotice, setAtlasRouteNotice] = useState('')
@@ -2078,7 +2098,7 @@ export function FlightDeck({
                   : updateBlocked.reason === 'changed'
                     ? 'Update paused because the set of open PalDawn tabs changed while saving. Keep the tabs you need open, then retry.'
                     : 'Update paused because an open PalDawn tab could not verify that its local work was saved. Keep that tab open, restore browser storage or copy its private work, close older tabs, then retry.'
-                : 'A new local build is ready.'}
+                : import.meta.env.VITE_ANATOMY_PREVIEW ? 'A PalDawn update is ready.' : 'A new local build is ready.'}
               {updateBlocked?.reason === 'committed-changed' ? null : (
                 <button id="pwa-update-action" type="button" disabled={updatePreparing} onClick={activatePwaUpdate}>{updateBlocked ? 'Retry update and reload' : 'Update and reload open tabs'}</button>
               )}

@@ -1,8 +1,8 @@
-import { createReadStream, existsSync, cpSync } from 'node:fs'
+import { createReadStream, existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 import type { Plugin, Connect } from 'vite'
 
-// The unreviewed pack lives outside public/. It cannot enter a normal release build.
+// Only the development server reads the preparation folder. Preview serves the built artifact.
 export function anatomyPreview(enabled: boolean): Plugin {
   const pack = resolve(process.cwd(), '../output/anatomy')
   const middleware: Connect.NextHandleFunction = (req, res, next) => {
@@ -16,17 +16,11 @@ export function anatomyPreview(enabled: boolean): Plugin {
     createReadStream(file).pipe(res)
   }
   return {
-    name: 'paldawn-local-anatomy-preview',
+    name: 'paldawn-anatomy-preview',
     transformIndexHtml(html) {
       if (!enabled) return html
-      return html.replace(/<title>.*?<\/title>/, '<title>PalDawn — Anatomy Lab</title>').replace(/(<meta (?:property|name)="(?:og|twitter):title" content=")[^"]*/g, '$1PalDawn — Anatomy Lab local preview').replace(/(<meta (?:name|property)="(?:(?:og|twitter):)?description" content=")[^"]*/g, '$1Explore reference anatomy, organ research and source-linked condition pathways. Local preview with qualified review pending.')
+      return html.replace(/<title>.*?<\/title>/, '<title>PalDawn — Anatomy Lab</title>').replace(/(<meta (?:property|name)="(?:og|twitter):title" content=")[^"]*/g, '$1PalDawn — Anatomy Lab').replace(/(<meta (?:name|property)="(?:(?:og|twitter):)?description" content=")[^"]*/g, '$1Explore reference anatomy, organ research and source-linked condition pathways. Educational preview with qualified review pending.')
     },
     configureServer(server) { server.middlewares.use(middleware) },
-    configurePreviewServer(server) { server.middlewares.use(middleware) },
-    closeBundle() {
-      if (!enabled) return
-      if (!existsSync(resolve(pack, 'models/atlas.json'))) throw new Error('Run npm run anatomy:prepare before building the local candidate.')
-      cpSync(pack, resolve(process.cwd(), 'dist-anatomy/anatomy'), { recursive: true })
-    },
   }
 }

@@ -20,7 +20,7 @@
     "lab": "node scripts/lab.mjs",
     "anatomy:prepare": "node scripts/prepare-anatomy.mjs",
     "anatomy:dev": "PALDAWN_ANATOMY_PREVIEW=1 vite",
-    "anatomy:build": "PALDAWN_ANATOMY_PREVIEW=1 vite build",
+    "anatomy:build": "PALDAWN_ANATOMY_PREVIEW=1 vite build && node scripts/package-anatomy.mjs",
     "anatomy:preview": "PALDAWN_ANATOMY_PREVIEW=1 vite preview",
     "anatomy:test": "node --experimental-strip-types scripts/test-anatomy.mjs",
     "anatomy:test:browser": "playwright test --config playwright.anatomy.config.mjs"

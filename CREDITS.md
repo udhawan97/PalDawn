@@ -48,7 +48,7 @@ match the [upstream MPL 2.0](https://github.com/parcel-bundler/lightningcss/blob
 with SHA-256 `5eba353fe5076ac3432177f8ab1cf75e3afcd0584251e37c3bfead5f447d040e`.
 
 This review covers build-only use under [Mozilla’s guidance, Q5](https://www.mozilla.org/en-US/MPL/2.0/FAQ/).
-Pages publishes `app/dist`. The stylesheet can contain generated CSS variable
+Pages targets `app/dist-anatomy/`. The stylesheet can contain generated CSS variable
 names such as `--lightningcss-light`. The build rejects Lightning CSS modules
 in browser chunks and the release checks reject native bindings in the public
 files. Source releases omit `node_modules`. Recheck distribution obligations
@@ -94,8 +94,8 @@ unlicensed, license-ambiguous, GPL/AGPL, or simply studied as prior art:
 
 ## 3D assets
 
-No third-party 3D asset is incorporated in the normal public build. First Light's visible model is
-procedural project code, not an anatomy asset. See `NOTICE.md`.
+First Light uses procedural project code. The separate reference viewer uses
+the datasets credited below. See [NOTICE.md](NOTICE.md).
 
 ## Original heart graphics workbench
 
@@ -105,18 +105,22 @@ profiles, generated mesh, and artwork renders are CC BY-SA 4.0; generator and
 viewer code are MIT. No upstream anatomy mesh or patient data was used.
 Anatomical review is pending, and the pack is excluded from the public app.
 
-## Anatomy Lab — local candidate
+## Anatomy Lab — public educational preview
 
-The candidate adapts [Human Atlas](https://github.com/ashemag/human-atlas),
+The viewer adapts [Human Atlas](https://github.com/ashemag/human-atlas),
 © 2026 ashemag, MIT. Its full license and adaptation details are preserved in
 [the viewer source](app/src/anatomy/UPSTREAM.md).
 
-The locally prepared, unreviewed reference packs are separate from the public
-build: BodyParts3D, © The Database Center for Life Science licensed under CC
-Attribution 4.0 International; and Kristen Browne and Heidi Schlehlein,
-Human Reference Atlas / HuBMAP, *3D Reference Organ Set for Female v1.5* (2023),
-CC BY 4.0. Full source lineage, adaptations and coverage limits are linked in
-the candidate website and study interface. Medical approval remains pending.
+- BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+  [Database license](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html).
+- Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP,
+  [*3D Reference Organ Set for Female v1.5*](https://doi.org/10.48539/HBM352.BTSQ.586)
+  (2023), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Web adaptations by ashemag. The Pages build includes the
+[adaptation history](https://udhawan97.github.io/PalDawn/anatomy/ATTRIBUTION.md)
+and [software notices](https://udhawan97.github.io/PalDawn/anatomy/NOTICES.txt).
+Qualified anatomy and clinical review remain pending.
 
 Source reading titles/links: MedlinePlus, National Library of Medicine.
 No linked medical articles or images are copied. See [Anatomy Lab](docs/ANATOMY-LAB.md).

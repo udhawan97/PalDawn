@@ -1,24 +1,9 @@
-# Anatomy Lab — local review candidate
+# Anatomy Lab — public educational preview
 
-## Start the local lab
-
-On macOS, double-click **Open PalDawn.command** in the repository. On any
-platform, open a terminal in `app/` and run the same launcher with one command.
-
-```sh
-npm run lab
-```
-
-Use Node.js 22.12 or newer with npm. The first launch needs Git, curl, and an
-internet connection. The launcher installs missing dependencies with `npm ci`,
-prepares both reference models and reading links, and checks the cached files
-on subsequent launches. It opens the lab in your default browser. Keep the
-terminal open and press Control+C to stop the server.
-
-The default address is [http://127.0.0.1:4318/PalDawn/](http://127.0.0.1:4318/PalDawn/).
-If the browser stays closed, open the address printed in the terminal. A busy
-port makes Vite pick another local port. Saved study records stay with the
-original browser and port. Stop the other server and restart to return to 4318.
+[Open PalDawn](https://udhawan97.github.io/PalDawn/) in a WebGL2 browser.
+The selected reference streams from the site. Keep a network connection.
+[Explore the body](#explore-the-body) directly without starting a local server.
+Qualified anatomy and clinical reviews are pending.
 
 ## Explore the body
 
@@ -42,27 +27,49 @@ segments and has partial muscle and skeleton coverage.
 See the [implementation plan](plans/2027-01-01-anatomy-first.md) for remaining
 coverage and review work.
 
-## Developer checks
+## Start the local lab
 
-To refresh the references and reading links manually, run `npm run anatomy:prepare`
-in `app/`. Then verify both builds.
+Local setup is optional. On macOS, double-click **Open PalDawn.command** in the repository. On any
+platform, open a terminal in `app/` and run the same launcher with one command.
 
 ```sh
+npm run lab
+```
+
+Use Node.js 22.12 or newer with npm. The first launch needs Git, curl, and an
+internet connection. The launcher installs missing dependencies with `npm ci`,
+prepares both reference models and reading links, and checks the cached files
+on subsequent launches. It opens the lab in your default browser. Keep the
+terminal open and press Control+C to stop the server.
+
+The default address is [http://127.0.0.1:4318/PalDawn/](http://127.0.0.1:4318/PalDawn/).
+If the browser stays closed, open the address printed in the terminal. A busy
+port makes Vite pick another local port. Saved study records stay with the
+original browser and port. Stop the other server and restart to return to 4318.
+
+## Developer checks
+
+From `app/`, install dependencies and check both builds.
+
+```sh
+npm ci
 VITE_BASE_PATH=/PalDawn/ npm test
+npm run anatomy:prepare
 npm run anatomy:test
 VITE_BASE_PATH=/PalDawn/ npm run anatomy:build
 VITE_BASE_PATH=/PalDawn/ npm run anatomy:test:browser
 VITE_BASE_PATH=/PalDawn/ npm run anatomy:preview -- --host 127.0.0.1 --port 4319
 ```
 
-`anatomy:build` writes `app/dist-anatomy/`, a **local review artifact**. The
-normal `npm run build` writes `app/dist/`, excludes all reference packs and
-Anatomy Lab chunks, and remains the only GitHub Pages workflow artifact.
-No deploy, tag, release or medical approval is implied by a local build.
+`npm run anatomy:build` writes the full Pages preview to `app/dist-anatomy/`.
+It includes both references, the [model credits](https://udhawan97.github.io/PalDawn/anatomy/ATTRIBUTION.md)
+and [software notices](https://udhawan97.github.io/PalDawn/anatomy/NOTICES.txt).
+The lightweight `npm run build` option writes `app/dist/` without the full viewer
+or reference packs.
 
 ## Coverage and upstream parity
 
-| Capability | Candidate behavior |
+| Capability | Preview behavior |
 |---|---|
 | Male reference | All 2,234 upstream meshes; 3,432 named concepts; 15 display systems |
 | Female reference | All 888 historical upstream meshes; 1,073 source nodes; 14 available display systems including optional pregnancy reference |
@@ -75,7 +82,7 @@ No deploy, tag, release or medical approval is implied by a local build.
 | Mobile | Stacked model and library/inspector, persistent panel navigation |
 | Optional WebMCP | Upstream search and inspect tools with registration lifecycle cleanup |
 | PalDawn learning | Explicit organ-level links into existing disease steps with their source links |
-| Condition return | A candidate condition step can open its explicitly mapped male/female source concept and return to the exact pathway; no label-based ID substitution |
+| Condition return | A condition step can open its explicitly mapped male/female source concept and return to the exact pathway; no label-based ID substitution |
 | Further reading | Full MedlinePlus system directories plus 30 body-area research tracks and 162 reading topics |
 | Research desk | Source-linked function explanations, comparative research questions, PubMed searches and source-ID organ locators |
 | Personal reading | Persistent cross-reference queue, read/unread filters and counts, next-unread continuation, personal read marks, ordering, condition search, compact cards, Markdown export, JSON backup and scoped clear controls |
@@ -85,7 +92,7 @@ No deploy, tag, release or medical approval is implied by a local build.
 | Graphics | Physical tissue materials, soft shadows, rim selection, high/standard detail, smooth camera framing |
 | Animation | Pauseable guided system tour, optional rotation, scrubbed explosion; reduced motion snaps framing and advances tour manually |
 | Dissection | Visual clipping and body-surface opacity; exposed cuts are uncapped, not histology |
-| Local Home | Interactive references, organ selector, five labeled drawings, reading search and ten condition guides with 47 steps |
+| Home | Interactive references, organ selector, five labeled drawings, reading search and ten condition guides with 47 steps |
 
 A mesh is not necessarily a whole organ, and a named concept may contain many
 meshes. The female assembly has **partial skeleton and muscle coverage** and
@@ -100,7 +107,7 @@ Structures without authored lesson links have a clear empty state and source
 reading. Further-reading topics include conditions and other health topics;
 they are **not hundreds of newly authored lessons or disease animations**.
 
-In the candidate build, an open condition can also choose **Explore [structure]
+From a condition, choose **Explore [structure]
 in Anatomy Lab**. PalDawn selects only a recorded source anchor for the current
 reference, opens that structure, and keeps the disease-step hash as the return
 destination. Switching references resolves that reference's own source ID.
@@ -114,19 +121,19 @@ destination. Switching references resolves that reference's own source ID.
   *3D Reference Organ Set for Female v1.5*, CC BY 4.0. Source:
   <https://lod.humanatlas.io/ref-organ/united-female/v1.5/>.
 - MedlinePlus: National Library of Medicine; only source titles and links,
-  with source URL and retrieval date. No protected article/image copying. The research desk adds short, attributed educational summaries and authored study questions; both remain unreviewed within the candidate.
+  with source URL and retrieval date. No protected article/image copying. The research desk adds short, attributed educational summaries and authored study questions; both remain unreviewed.
 - Preparation writes `output/anatomy/manifest.json` with both immutable
   upstream pins and SHA-256 hashes for every prepared file.
 
-Named qualified anatomy/clinical review remains pending under `docs/PLAN.md`
-§§6–7. Candidate preparation is the user's authorized local evaluation, not
-public asset adoption. Pending provenance records are not approval receipts.
-The assistant cannot invent signoffs or certify anatomical correctness.
+The public educational preview carries unreviewed materials. Qualified anatomy
+and clinical review remain pending under [the project plan](PLAN.md). Neither
+model is cleared for clinical use.
 
-Runtime searches stay in memory. The reading queue, personal read marks, per-reference saved structure IDs, and last validated source concept use the preview-scoped `paldawn:anatomy-study:v1` browser record and survive reloads. The queue is shared across references; structure IDs and resume targets remain reference-specific. JSON backup schema v2 restores those scopes and continues to accept v1 backups. Scoped clear controls are separate from the Markdown reading-plan export. Removed topic, structure, or resume IDs remain recoverable or fail closed instead of being remapped by name. A failed write keeps the current in-memory study with an honest unsaved warning, and the preview joins the existing PWA update save gate. The candidate serves its
-reference data locally. Opening a source link contacts that external site.
-Preparation downloads public GitHub snapshots and MedlinePlus pages. The
-candidate does not add telemetry, accounts, patient data or persisted notes.
+Runtime searches stay in memory. The reading queue, personal read marks, per-reference saved structure IDs, and last validated source concept use the preview-scoped `paldawn:anatomy-study:v1` browser record and survive reloads. The queue is shared across references; structure IDs and resume targets remain reference-specific. JSON backup schema v2 restores those scopes and continues to accept v1 backups. Scoped clear controls are separate from the Markdown reading-plan export. Removed topic, structure, or resume IDs remain recoverable or fail closed instead of being remapped by name. A failed write keeps the current in-memory study with an honest unsaved warning, and the preview joins the existing PWA update save gate.
+
+Model data loads from the same site as the viewer. Opening a source link
+contacts that external site. Build preparation downloads public GitHub snapshots
+and MedlinePlus pages. The viewer adds no telemetry or accounts.
 
 ## Acceptance evidence
 

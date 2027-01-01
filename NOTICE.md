@@ -14,7 +14,20 @@ to exact versions in `app/package.json` / `app/package-lock.json`.
 - Vite uses Lightning CSS 1.33.0 under MPL 2.0 during builds.
   See [build-only scope and upstream license](CREDITS.md#transitive-dependency-reviews).
 
-**No third-party 3D anatomy assets or medical datasets are incorporated in the normal public build.**
+**Public educational preview.** The Pages build includes two CC BY 4.0
+reference datasets with web adaptations by ashemag. See the [dataset credits
+and modifications](https://udhawan97.github.io/PalDawn/anatomy/ATTRIBUTION.md)
+and [software notices](https://udhawan97.github.io/PalDawn/anatomy/NOTICES.txt).
+
+- BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
+- Kristen Browne and Heidi Schlehlein, *3D Reference Organ Set for Female v1.5*
+  (2023), Human Reference Atlas / HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  [Dataset DOI](https://doi.org/10.48539/HBM352.BTSQ.586).
+
+[Human Atlas](app/src/anatomy/UPSTREAM.md) viewer code is MIT licensed.
+Qualified anatomy and clinical review remain pending. The lightweight build
+excludes both datasets.
+
 The separate, unpublished heart graphics workbench contains original,
 unreviewed geometric artwork in `content/graphics/heart-study/`, including its
 editable source and generated GLB, licensed CC BY-SA 4.0. Its renderer and
@@ -26,12 +39,11 @@ First Light's synthetic shell, route,
 corridor, portal preview, flow markers, SPD mark, and icon are generated from
 project-authored code and vector markup; they are not imported asset files.
 
-## Planned / not yet incorporated
+## Separate planned Z-Anatomy lineage
 
-The project *intends* to derive anatomical meshes from the following chain.
-**Nothing from this chain has been imported.** The statements below describe
-obligations that will attach **only if and when specific, individually
-approved objects land** (each with a passing provenance record):
+This older chain concerns possible Z-Anatomy derivatives only. The preview
+uses the [current BodyParts3D license](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html)
+and includes no Z-Anatomy assets.
 
 1. **BodyParts3D** — © The Database Center for Life Science (DBCLS),
    CC BY-SA 2.1 Japan. https://lifesciencedb.jp/bp3d/
@@ -59,18 +71,9 @@ clinical content. Future PalDawn-authored medical-education content in
 `content/` will be CC BY-SA 4.0, with
 claim-level citations, and remains clearly marked as unpublished placeholder
 material until reviewed by a named qualified human (see `docs/PLAN.md`,
-Medical guardrails). MedlinePlus material, if used, follows MedlinePlus
-content rules with the exact credit: `Source: MedlinePlus, National Library
-of Medicine.`
+Medical guardrails). For the reading directories,
+`Source: MedlinePlus, National Library of Medicine.`
 
 ## Code
 
 Application and pipeline code is MIT — see `LICENSE`.
-
-
-The unpublished Anatomy Lab candidate prepares separately attributed
-BodyParts3D and HRA female reference packs in an ignored local directory for
-review. These packs and the candidate website are excluded from `app/dist/`.
-Human Atlas viewer code is MIT; its notice is preserved at
-`app/src/anatomy/LICENSE`. See `docs/ANATOMY-LAB.md` and `CREDITS.md` for
-source-specific attribution and pending qualified-review status.

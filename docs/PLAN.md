@@ -22,7 +22,11 @@ Scope of the uniqueness claim: a bounded GitHub reconnaissance (2026-08-16, `doc
 
 - **License:** code MIT · PalDawn-authored and compatible derived content/asset packs CC BY-SA 4.0; upstream material additionally retains its exact source license and lineage record
 - **Hosting:** 100% free tier — static GitHub Pages; immutable versioned GLB packs later streamed from GitHub Releases; no backend, no paid services
-- **Status:** v0.6.0 Clear Routes release, retaining Recovery Integrity, Study Navigation and Mechanism Lens: the ten source-linked disease
+- **Public educational preview (January 2027).** The [anatomy-first plan](plans/2027-01-01-anatomy-first.md)
+  adds direct browser access to the pinned male and female references and disease
+  guides. The owner authorized this unreviewed educational preview. Qualified
+  anatomy and clinical review remain pending.
+- **Earlier milestone:** v0.6.0 Clear Routes release, retaining Recovery Integrity, Study Navigation and Mechanism Lens: the ten source-linked disease
   previews and eleven-step diabetes mechanism now drive high-detail procedural
   body layers, phase signals, and organ close focus alongside the preserved
   First Light voyage. No reviewed anatomy, patient data, diagnosis, or
@@ -116,7 +120,7 @@ content/
 
 **Journey schema v0 (minimal linear; backlog item 9):** schema version; immutable pack IDs + digests; prefetch list; entry/exit actions; timeline/rail reference; scene parameters; two-depth narration; **claim-level references**; deterministic gates/`next`; and a **reduced-motion route** (a non-fly-through path through the same beats). **Deferred:** branches, variables, choices, quizzes, assessment, general checkpointing.
 
-**Content state:** every factual beat is a clearly marked **unpublished placeholder** until reviewed by a named qualified human — recording reviewer, date, status, claim scope, and sources. **Citations do not constitute medical approval.** The assistant building this project cannot self-certify medical or anatomical accuracy.
+**Content state.** The public educational preview labels its materials as unreviewed. New clinical journey packs remain unpublished until a named qualified human records the reviewer, date, status, claim scope and sources. **Citations do not constitute medical approval.** The assistant building this project cannot self-certify medical or anatomical accuracy.
 
 ---
 
@@ -132,6 +136,11 @@ content/
 | **OpenStax A&P** (CC BY 4.0) | With attribution | — |
 
 ### 3D assets — per-object approval only
+
+The educational preview uses BodyParts3D 4.0 and HRA united-female v1.5 through
+pinned Human Atlas revisions. Both carry CC BY 4.0 attribution and an adaptation
+history in the [reference credits](../app/src/anatomy/UPSTREAM.md). Clinical
+adoption remains blocked pending qualified review.
 
 **Z-Anatomy is not approved wholesale:** its repository-level CC BY-SA declaration coexists with listed **CC BY-NC / NC-SA third-party models** (e.g., inner ear, kidney). Objects are approved **individually**, each with a provenance record tracing to BodyParts3D CC BY-SA 2.1 JP, Z-Anatomy's own CC BY-SA 4.0 work, or another compatible license. Because no audited v0.1 target passed, First Light uses the permitted **from-scratch, visibly synthetic/non-anatomical engineering placeholder**, labeled as such and excluded from anatomical/clinical claims.
 
@@ -270,7 +279,7 @@ learning boundary, and publication gates.
 
 - **Education only; never diagnosis or personalized triage.**
 - Any user-facing context about a suspected heart attack directs the person to **contact local emergency services immediately**.
-- **Citations ≠ medical approval.** Factual beats stay clearly-marked unpublished placeholders until a **named qualified human** reviews them (reviewer, date, status, claim scope, sources recorded).
+- **Citations ≠ medical approval.** Clinical adoption requires a **named qualified human** to review factual beats (reviewer, date, status, claim scope, sources recorded).
 - The AI assistant may not self-certify medical or anatomical accuracy.
 - MedlinePlus usage follows its content rules with the exact credit line; PubMed/Bookshelf/StatPearls/A.D.A.M./ASHP prose is never ingested — metadata and canonical links only.
 - Anatomy is presented as representative; variation is stated.
@@ -279,7 +288,7 @@ learning boundary, and publication gates.
 
 ## 10. GitHub plan
 
-Repo layout, immutable-action workflows (`ci.yml`, `deploy.yml`), owner CODEOWNERS routing over `content/`, `data/`, provenance, and workflows, and issue templates (bug / journey proposal / accuracy report) are implemented for v0.1. Hosted run status is evidenced by GitHub Actions rather than this static plan. Discussions for recruiting medical reviewers, big-binary GLB packs on Releases, branch protection, and the later launch sequence (three.js showcase → Show HN → med-ed channels) remain planned. CODEOWNERS is not a medical-review gate: a qualified-reviewer team and branch-protection requirement must be configured before medical content can publish.
+Repo layout, immutable-action workflows (`ci.yml`, `deploy.yml`), owner CODEOWNERS routing over `content/`, `data/`, provenance, and workflows, and issue templates (bug / journey proposal / accuracy report) are implemented for v0.1. Hosted run status is evidenced by GitHub Actions rather than this static plan. Discussions for recruiting medical reviewers, big-binary GLB packs on Releases, branch protection, and the later launch sequence (three.js showcase → Show HN → med-ed channels) remain planned. CODEOWNERS is not a medical-review gate: a qualified-reviewer team and branch-protection requirement must be configured before publication as reviewed clinical content.
 
 ---
 
@@ -292,7 +301,7 @@ Repo layout, immutable-action workflows (`ci.yml`, `deploy.yml`), owner CODEOWNE
 | Medical-accuracy reputation | Named-reviewer gate; placeholder status until approved; emergency-services directive; accuracy issue template. |
 | WebGPU churn | Locked WebGL2 for P0; WebGPU/TSL deferred. |
 | Fresh-major-version stack (Vite 8, TS 7) | Exact pins + lockfile; typecheck/build verified this pass; upgrade deliberately. |
-| GH Pages bandwidth | Assets on Releases/CDN; Pages carries only code+content. |
+| GH Pages bandwidth | Stream the selected model from Pages. Monitor bandwidth before adding more packs. |
 | Solo burnout | Recruit shader artist + medical reviewer during P0–P1. |
 
 ---

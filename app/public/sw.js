@@ -448,6 +448,8 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
+  // Large versioned references use the browser HTTP cache, never the offline shell.
+  if (url.href.startsWith(self.registration.scope + 'anatomy/')) return
 
   if (request.mode === 'navigate') {
     event.respondWith((async () => {

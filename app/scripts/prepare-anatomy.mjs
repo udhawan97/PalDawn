@@ -26,4 +26,4 @@ const atlas = JSON.parse(readFileSync(join(pack, 'models/atlas.json')))
 const female = JSON.parse(readFileSync(join(pack, 'models/atlas-female.json')))
 const files = ['models/atlas.json', 'models/atlas-female.json', 'context.json', 'ATTRIBUTION.md', ...[...atlas.chunks, ...female.chunks].flatMap(c => [c.url, c.gzip].filter(Boolean).map(url => 'models/' + url.split('/').pop()))]
 writeFileSync(join(pack, 'manifest.json'), JSON.stringify({ upstream: pin, femaleUpstream: femalePin, review: 'pending', files: Object.fromEntries(files.map(file => [file, createHash('sha256').update(readFileSync(join(pack, file))).digest('hex')])) }, null, 2))
-console.log(`Prepared ${atlas.parts.length} meshes and ${atlas.concepts.length} concepts for LOCAL REVIEW ONLY at ${pack}.`)
+console.log(`Prepared ${atlas.parts.length} meshes and ${atlas.concepts.length} concepts for the educational preview at ${pack}.`)

@@ -118,10 +118,13 @@ const prepareSourceTrees = async (tempRoot) => {
   await archiveRevision(BASE_REVISION, baseSource)
   await cp(APP_ROOT, join(candidateSource, 'app'), {
     recursive: true,
-    filter: (source) => !['node_modules', 'dist', 'test-results'].includes(source.split(sep).at(-1)),
+    filter: (source) => !['node_modules', 'dist', 'dist-anatomy', 'dist-graphics', 'test-results', 'test-results-anatomy'].includes(source.split(sep).at(-1)),
   })
   for (const source of [baseSource, candidateSource]) {
     await symlink(join(APP_ROOT, 'node_modules'), join(source, 'app', 'node_modules'))
+  }
+  if (process.env.PALDAWN_ANATOMY_PREVIEW === '1') {
+    await symlink(join(REPO_ROOT, 'output'), join(candidateSource, 'output'))
   }
   return {
     baseApp: join(baseSource, 'app'),
@@ -130,6 +133,7 @@ const prepareSourceTrees = async (tempRoot) => {
 }
 
 const buildInto = async (sourceApp, target, salt) => {
+  const full = process.env.PALDAWN_ANATOMY_PREVIEW === '1' && salt !== 'pwa-browser-lifecycle-base'
   await runCommand('npm', ['run', 'build'], {
     cwd: sourceApp,
     env: {
@@ -139,6 +143,7 @@ const buildInto = async (sourceApp, target, salt) => {
       HTTPS_PROXY: 'http://127.0.0.1:9',
       NO_PROXY: '127.0.0.1,localhost',
       PALDAWN_BUILD_SALT: salt,
+      PALDAWN_ANATOMY_PREVIEW: full ? '1' : '0',
       VITE_BASE_PATH: BASE_PATH,
       npm_config_audit: 'false',
       npm_config_fund: 'false',
@@ -146,7 +151,7 @@ const buildInto = async (sourceApp, target, salt) => {
       npm_config_update_notifier: 'false',
     },
   })
-  await cp(join(sourceApp, 'dist'), target, { recursive: true })
+  await cp(join(sourceApp, full ? 'dist-anatomy' : 'dist'), target, { recursive: true })
   const worker = await readFile(join(target, 'sw.js'), 'utf8')
   const buildId = worker.match(/const BUILD_ID = '([a-f0-9]{12})'/)?.[1]
   assert.ok(buildId, `service worker for ${salt} must contain a stamped build ID`)

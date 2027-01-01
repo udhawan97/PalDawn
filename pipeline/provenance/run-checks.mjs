@@ -56,7 +56,14 @@ for (const f of list('fixtures/invalid')) {
 }
 
 for (const f of list('records')) {
-  const errors = validateRecord(load(join(HERE, 'records', f)))
+  const record = load(join(HERE, 'records', f))
+  const errors = validateRecord(record)
+  if (record.usage_status === 'educational_preview') {
+    for (const change of [{ usage_status: 'used' }, { record_id: 'unknown' }, { output_digest: null },
+      { license: { ...record.license, object_level_status: 'unresolved' } }, { review: { ...record.review, status: 'approved' } }]) {
+      report(validateRecord({ ...record, ...change }).length > 0, `reject preview change ${Object.keys(change)[0]}: ${f}`)
+    }
+  }
   report(errors.length === 0, `live record passes: ${f}`, errors.join('; '))
 }
 

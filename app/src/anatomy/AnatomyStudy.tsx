@@ -85,11 +85,8 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
   const reducedMotion = useSettings(s => s.reducedMotion)
   const deferred = useDeferredValue(query)
   useEffect(() => { sessions[sex] = { state, chosen, query }; lastSex = sex }, [sex, state, chosen, query])
-  useEffect(() => registerPwaUpdatePreparation(() => {
-    const persisted = saveAnatomyStudy(studyDataRef.current)
-    retainStudy(studyDataRef.current, persisted, persisted ? '' : 'Update paused because Anatomy study data could not be saved. Copy or export your work before reloading.')
-    return persisted
-  }), [retainStudy])
+  // Edits already persist synchronously. Never overwrite a sibling tab with a failed draft on update.
+  useEffect(() => registerPwaUpdatePreparation(() => studyPersistedRef.current), [])
   useEffect(() => {
     const followStoredStudy = (event: StorageEvent) => {
       if (event.key !== PALDAWN_ANATOMY_STUDY_KEY) return
@@ -125,8 +122,8 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
     const abort = new AbortController()
     setError('')
     Promise.all([sex === 'female' ? 'models/atlas-female.json' : 'models/atlas.json', 'context.json'].map(async path => {
-      const response = await fetch(`${import.meta.env.BASE_URL}anatomy/${path}`, { signal: abort.signal })
-      if (!response.ok) throw new Error('The local anatomy pack is unavailable. Retry after preparing the preview pack.')
+      const response = await fetch(`${import.meta.env.BASE_URL}anatomy/${path}?v=${import.meta.env.VITE_PACK_REVISION}`, { signal: abort.signal })
+      if (!response.ok) throw new Error('Reference data unavailable.')
       return response.json()
     })).then(([data, explanations]) => {
       if (abort.signal.aborted) return
@@ -159,7 +156,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
         setState(current => ({ ...current, selected: remembered.elements, explode: 0, rotate: false }))
       }
     })
-      .catch(e => { if (!abort.signal.aborted) setError(e instanceof Error ? e.message : 'Could not load anatomy.') })
+      .catch(() => { if (!abort.signal.aborted) setError('Could not load anatomy. Check your connection and retry.') })
     return () => abort.abort()
   }, [attempt, requestedBodyPart, requestedConcept, sex])
   const parts = useMemo(() => new Map(atlas?.parts.map(p => [p.id, p])), [atlas])
@@ -216,7 +213,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
   }
   return <main className="anatomy-study">
     <header className="study-header"><div><p className="study-kicker">PALDAWN / ANATOMY LAB</p><h1>Know the body.<br className="mobile-break"/> Follow the connections.</h1></div><div className="study-header-controls"><div className="study-reference-switch" role="group" aria-label="Reference anatomy"><button aria-pressed={sex === 'male'} onClick={() => changeSex('male')}>Male reference</button><button aria-pressed={sex === 'female'} onClick={() => changeSex('female')}>Female reference</button></div><button className="study-layout-toggle" aria-pressed={researchFocus} onClick={() => setResearchFocus(v => !v)}>{researchFocus ? 'Show library' : 'Focus on research'}</button><button onClick={() => onClose()}>Back to PalDawn ↗</button></div></header>
-    <div className="study-scope">Local study candidate · Qualified anatomy and clinical review pending · {sex === 'male' ? 'BodyParts3D adult male reference · Anatomical variations are not fully represented.' : 'HRA female reference assembly · Skeleton and muscle coverage are partial; pregnancy structures are optional.'}</div>
+    <div className="study-scope">Educational preview · Qualified anatomy and clinical review pending · {sex === 'male' ? 'BodyParts3D adult male reference · Anatomical variations are not fully represented.' : 'HRA female reference assembly · Skeleton and muscle coverage are partial. Pregnancy structures are optional.'}</div>
     {studyStatus ? <p className="study-storage-status" role="status" data-persisted={studyPersisted}>{studyStatus}</p> : null}
     {bridgeStatus ? <p className="study-storage-status" role="status">{bridgeStatus}</p> : null}
     <div className={`study-workspace ${researchFocus ? 'research-focus' : ''}`}>
@@ -238,7 +235,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
         {atlas && !textOnly && !sceneError ? <Suspense fallback={<p className="study-loading">Starting viewer…</p>}><AnatomyScene key={attempt} atlas={atlas} state={{ ...state, quality, rotate: state.rotate && !reducedMotion, reducedMotion, inspectorOpen: false, concealNames: concealed }} onSelect={choosePart} onProgress={setProgress} onError={setSceneError}/></Suspense> : null}
         <div className="study-stage-top"><span>{atlas?.parts.length.toLocaleString() ?? '…'} MESHES / {sex.toUpperCase()} / {state.isolate ? 'ISOLATED' : 'REFERENCE ANATOMY'}</span><button onClick={() => { setTour(false); setProgress(0); setTextOnly(v => !v) }}>{textOnly ? 'Enable 3D' : 'Text study'}</button></div>
         {textOnly ? <div className="study-empty"><h2>Study without 3D</h2><p>Search every named concept, explore its pieces, and follow source-linked reading in the study panel.</p></div> : null}
-        {error || sceneError ? <div role="alert" className="study-empty"><h2>Let’s recover the atlas.</h2><p>{error || sceneError}</p><button onClick={() => { setSceneError(''); setProgress(0); setAttempt(a => a + 1) }}>Retry loading</button><button onClick={() => { setSceneError(''); setTextOnly(true) }}>Continue with text</button></div> : null}
+        {error || sceneError ? <div role="alert" className="study-empty"><h2>Let’s recover the atlas.</h2><p>{error || sceneError}</p><button onClick={() => { setSceneError(''); setProgress(0); setAttempt(a => a + 1) }}>Retry loading</button>{!error && <button onClick={() => { setSceneError(''); setTextOnly(true) }}>Continue with text</button>}</div> : null}
         {!textOnly && !error && !sceneError && progress < 100 ? <p className="study-loading" role="status">Loading reference anatomy · {progress}%</p> : null}
         {tour ? <div className="study-tour-caption" role="status"><span>GUIDED SYSTEM TOUR / {tourStep + 1} OF {tourSystems.length}</span><h2>{tourSystems[tourStep % tourSystems.length]?.name}</h2><p>{activeContext?.[tourSystems[tourStep % tourSystems.length]?.id]}</p></div> : null}
         <div className="study-stage-bottom"><div className="study-render-controls"><button aria-pressed={tour} disabled={!atlas || progress < 100 || textOnly} onClick={() => { setTour(v => !v); setTourStep(0); setChosen(null); setState(s => ({ ...s, rotate: false })) }}>{tour ? 'Stop tour' : 'Guided tour'}</button>{tour ? <button onClick={() => setTourStep(step => (step + 1) % tourSystems.length)}>Next system</button> : null}<button aria-pressed={quality === 'high'} onClick={() => setQuality(q => q === 'high' ? 'standard' : 'high')}>{quality === 'high' ? 'High detail' : 'Standard detail'}</button></div><nav aria-label="Anatomy camera">{(['three-quarter', 'front', 'back', 'side'] as View[]).map(view => <button key={view} aria-pressed={state.view === view} onClick={() => setState(s => ({ ...s, view, reset: s.reset + 1 }))}>{view === 'three-quarter' ? '3/4' : view}</button>)}<button disabled={reducedMotion || state.explode >= .4} aria-pressed={state.rotate} onClick={() => setState(s => ({ ...s, rotate: !s.rotate }))}>{state.rotate ? 'Pause' : 'Rotate'}</button><button onClick={reset}>Reset</button></nav>
@@ -306,7 +303,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
           </div>
         </details>
         <div className="study-recall"><h3>Practice recall</h3><p>Identify one visible structure, then reveal its source name. This is self-study, not an assessed exam.</p><button disabled={!atlas || !state.visible.length || textOnly || Boolean(sceneError) || progress < 100} onClick={recall}>Identify a structure</button></div>
-        <details className="study-credits"><summary>Coverage, sources & credits</summary><p>{atlas?.concepts.length.toLocaleString() ?? '…'} named concepts can group multiple meshes. {sex === 'male' ? 'The adult male reference does not cover female-specific anatomy.' : 'The female reference assembly has partial skeleton and muscle coverage. Eight pregnancy reference meshes are hidden by default.'} Developmental stages and many variations remain outside these datasets. Ailment coverage is incomplete.</p><p>Viewer adapted from <a href="https://github.com/ashemag/human-atlas" target="_blank" rel="noreferrer">Human Atlas by ashemag</a> (MIT). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Female reference: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, 3D Reference Organ Set for Female v1.5 (2023), CC BY 4.0.</p><a href={`${import.meta.env.BASE_URL}anatomy/ATTRIBUTION.md`} target="_blank" rel="noreferrer">Full anatomy attribution and adaptations</a><p>PalDawn adds its own study interface, recall practice, local study lists and disease-pathway navigation. Education only; not diagnosis or clinical guidance.</p></details>
+        <details className="study-credits"><summary>Coverage, sources & credits</summary><a href={`${import.meta.env.BASE_URL}anatomy/NOTICES.txt`} target="_blank" rel="noreferrer">Software licenses ↗</a><p>{atlas?.concepts.length.toLocaleString() ?? '…'} named concepts can group multiple meshes. {sex === 'male' ? 'The adult male reference does not cover female-specific anatomy.' : 'The female reference assembly has partial skeleton and muscle coverage. Eight pregnancy reference meshes are hidden by default.'} Developmental stages and many variations remain outside these datasets. Ailment coverage is incomplete.</p><p>Viewer adapted from <a href="https://github.com/ashemag/human-atlas" target="_blank" rel="noreferrer">Human Atlas by ashemag</a> (MIT). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Female reference: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, 3D Reference Organ Set for Female v1.5 (2023), CC BY 4.0.</p><a href={`${import.meta.env.BASE_URL}anatomy/ATTRIBUTION.md`} target="_blank" rel="noreferrer">Full anatomy attribution and adaptations</a><p>PalDawn adds its own study interface, recall practice, local study lists and disease-pathway navigation. Education only; not diagnosis or clinical guidance.</p></details>
       </aside>
     </div>
     <nav className="study-mobile-nav" aria-label="Study panels"><button aria-pressed={tab === 'structures'} onClick={() => setTab('structures')}>Search</button><button aria-pressed={tab === 'systems'} onClick={() => setTab('systems')}>Systems</button><button aria-pressed={tab === 'study'} onClick={() => setTab('study')}>Study</button></nav>

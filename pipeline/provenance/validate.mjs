@@ -31,7 +31,11 @@ const SUBJECT_TYPES = new Set(['code_dependency', 'vendored_code', 'tooling', 'a
 const CODE_TYPES = new Set(['code_dependency', 'vendored_code', 'tooling'])
 const MEDICAL_CONTENT_TYPES = new Set(['asset', 'dataset', 'content'])
 const MAPPING_STATUS = new Set(['pending_medical_review', 'approved', 'rejected'])
-const USAGE = new Set(['planned', 'used'])
+const USAGE = new Set(['planned', 'educational_preview', 'used'])
+const PREVIEW_DATASETS = new Map([
+  ['human-atlas--reference--1c38bf35', 'sha256:c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee'],
+  ['human-atlas--female-reference--d72b4f6', 'sha256:1525c07d2ed46263c086d1c6b2e52eb9b8f8985746e9a8259036bd6e1d9a1ced'],
+])
 const APPROVAL = new Set(['pending', 'approved', 'rejected'])
 const REVIEW_APPLICABILITY = new Set(['required', 'not_applicable'])
 
@@ -113,6 +117,15 @@ export function validateRecord(r) {
 
   const adoptionBlocked = get(r, 'adoption_gate.status') === 'blocked'
   const objectEvidenceUnresolved = get(r, 'license.object_level_status') === 'unresolved'
+  if (r.usage_status === 'educational_preview') {
+    const pin = PREVIEW_DATASETS.get(r.record_id)
+    if (!pin || pin !== r.output_digest || pin !== get(r, 'upstream.source_digest') ||
+        get(r, 'subject.type') !== 'dataset' || r.medical_scope !== true || r.landing_zone !== 'content' ||
+        get(r, 'license.spdx') !== 'CC-BY-4.0' || get(r, 'license.object_level_status') !== 'resolved' ||
+        !adoptionBlocked || get(r, 'approval.status') !== 'pending' || get(r, 'review.status') !== 'pending') {
+      err('BAD_PREVIEW', 'Only the pinned, credited educational reference datasets qualify. Clinical adoption remains blocked.')
+    }
+  }
   const promotionRequested = r.usage_status === 'used' || get(r, 'approval.status') === 'approved'
   if (promotionRequested && adoptionBlocked) {
     err('ADOPTION_BLOCKED', 'a record with adoption_gate.status = "blocked" cannot be approved or used')

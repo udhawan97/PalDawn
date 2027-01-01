@@ -6,6 +6,8 @@ on:
 permissions:
   contents: read
 jobs:
+  regression:
+    uses: ./.github/workflows/browser.yml
   provenance:
     runs-on: ubuntu-latest
     steps:
@@ -26,8 +28,6 @@ jobs:
         working-directory: app
       - run: npx playwright install --with-deps chromium webkit
         working-directory: app
-      - run: npm run test:browser
-        working-directory: app
       - run: npm run pwa:test:browser
         working-directory: app
       - run: npm run graphics:build
@@ -37,6 +37,8 @@ jobs:
       - run: npm run licenses
         working-directory: app
   anatomy-candidate:
+    env:
+      VITE_BASE_PATH: /PalDawn/
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

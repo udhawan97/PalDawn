@@ -1,5 +1,8 @@
 import { Component, lazy, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ErrorInfo, type ReactNode } from 'react'
-import { FlightDeck } from './ui/FlightDeck'
+import { FlightDeck, type JourneyDrafts } from './ui/FlightDeck'
+import { registerPwaUpdatePreparation } from './platform/pwa'
+import { PALDAWN_ATLAS_STUDY_KEY, PALDAWN_BOOKMARKS_KEY, PALDAWN_WORKSPACE_KEY } from './platform/localData'
+import { useAtlasStudy } from './state/atlasStudy'
 import { useExperience } from './state/experience'
 import { useAtlas } from './state/atlas'
 import { resolveTier, TIER_DPR, useSettings } from './state/settings'
@@ -159,7 +162,7 @@ function RenderFallback({
   )
 }
 
-function JourneyApp() {
+function JourneyApp({ drafts }: { drafts?: React.RefObject<JourneyDrafts> }) {
   // Probe once at mount; locked decision: P0 requires WebGL2.
   const [webgl2, setWebgl2] = useState(webgl2Available)
   const [sceneIssue, setSceneIssue] = useState<string | null>(null)
@@ -257,7 +260,7 @@ function JourneyApp() {
           />
         </Suspense>
       </SceneBoundary>}
-      <FlightDeck textVoyage={textVoyage} recoveryActive={recoveryActive} onTextVoyageChange={changeTextVoyagePreference} />
+      <FlightDeck drafts={drafts} textVoyage={textVoyage} recoveryActive={recoveryActive} onTextVoyageChange={changeTextVoyagePreference} />
       {recoveryActive && <RenderFallback
         reason={sceneIssue ?? 'This browser or device did not provide the WebGL2 context required by this release.'}
         reducedMotion={reducedMotion}
@@ -284,6 +287,23 @@ const candidateView = (url: URL): string => {
 function AnatomyCandidate() {
   const [view, setView] = useState(() => candidateView(new URL(window.location.href)))
   const [anatomyStudy, setAnatomyStudy] = useState<AnatomyStudySession | null>(null)
+  const drafts = useRef<JourneyDrafts>({})
+  useEffect(() => {
+    if (view !== 'anatomy') {
+      if (anatomyStudy?.persisted === false) return registerPwaUpdatePreparation(() => false)
+      return
+    }
+    // Keep the inactive deck's conflict guards in force while studying anatomy.
+    const onStorage = (event: StorageEvent) => {
+      if (event.key === PALDAWN_BOOKMARKS_KEY && drafts.current.bookmarks) drafts.current.bookmarkConflict = true
+      if (event.key === PALDAWN_WORKSPACE_KEY && drafts.current.workspace) drafts.current.workspaceConflict = true
+      if (event.key === PALDAWN_ATLAS_STUDY_KEY) useAtlasStudy.getState().replaceFromStorage()
+    }
+    window.addEventListener('storage', onStorage)
+    const unregister = drafts.current.bookmarks || drafts.current.workspace || !useAtlasStudy.getState().persisted
+      ? registerPwaUpdatePreparation(() => false) : undefined
+    return () => { unregister?.(); window.removeEventListener('storage', onStorage) }
+  }, [view, anatomyStudy?.persisted])
   type Request = { bodyPart?: BodyPartId; conceptId?: string }
   const request: Request | undefined = history.state?.paldawnAnatomy
   const navigate = (next: string, detail?: Request) => {
@@ -315,7 +335,7 @@ function AnatomyCandidate() {
     setView('journeys')
   }
   return <Suspense fallback={<main className="fallback"><h1>Opening PalDawn…</h1><button onClick={() => navigate('journeys')}>Continue to disease pathways</button></main>}>
-    {view === 'anatomy' && AnatomyStudy ? <AnatomyStudy onClose={closeStudy} retainedStudy={anatomyStudy} onRetainStudy={setAnatomyStudy} requestedBodyPart={request?.bodyPart} requestedConcept={request?.conceptId}/> : <JourneyApp/>}
+    {view === 'anatomy' && AnatomyStudy ? <AnatomyStudy onClose={closeStudy} retainedStudy={anatomyStudy} onRetainStudy={setAnatomyStudy} requestedBodyPart={request?.bodyPart} requestedConcept={request?.conceptId}/> : <JourneyApp drafts={drafts}/>}
   </Suspense>
 }
 export default function App() {

@@ -9,8 +9,12 @@ hand-authored records.
 - `schema.json` — record shape (documentation).
 - `validate.mjs` — deterministic validator, Node built-ins only. `node validate.mjs records/` or any file/dir list.
 - `run-checks.mjs` — full check suite: valid fixtures must pass, invalid fixtures must fail (with the expected error codes), and every record in `records/` must pass. Run: `node run-checks.mjs`.
-- `records/` — 24 live records: 14 used direct npm dependencies plus 10
-  planned/pending/adoption-blocked Z-Anatomy audit drafts.
+- `records/` — dependency, viewer, dataset and anatomy audit records. The two
+  digest-pinned Human Atlas datasets have an explicit `educational_preview`
+  status for public study. This requires resolved CC BY 4.0 attribution,
+  pending approval and review, and a blocked clinical adoption gate. The
+  Pages build also checks the hashes of all model chunks. The requirements
+  for `used` and `approved` are unchanged.
 - `fixtures/valid/`, `fixtures/invalid/` — synthetic test records. Reviewer names in fixtures are clearly-marked fake test data, never real approvals.
 - `tools/gen-npm-records.mjs` — regenerates npm dependency records from `app/package-lock.json`.
 

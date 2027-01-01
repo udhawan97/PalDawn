@@ -100,7 +100,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
   const batches:{mesh:T.Mesh;parts:number[]}[]=[];
   let loaded=0;
   const loadChunk=async(ci:number)=>{
-   const chunk=atlas.chunks[ci],compressed=!!chunk.gzip&&typeof DecompressionStream!=='undefined';const response=await fetch(`${import.meta.env.BASE_URL}anatomy/models/${(compressed?chunk.gzip!:chunk.url).split('/').pop()}`,{signal:abort.signal});const buffer=await decodeModelResponse(response,chunk.bytes,compressed);if(disposed)return;
+   const chunk=atlas.chunks[ci],compressed=!!chunk.gzip&&typeof DecompressionStream!=='undefined';const response=await fetch(`${import.meta.env.BASE_URL}anatomy/models/${(compressed?chunk.gzip!:chunk.url).split('/').pop()}?v=${import.meta.env.VITE_PACK_REVISION}`,{signal:abort.signal});const buffer=await decodeModelResponse(response,chunk.bytes,compressed);if(disposed)return;
    const groups=new Map<string,T.BufferGeometry[]>();
    atlas.parts.forEach((p,i)=>{
     if(p.chunk!==ci)return;

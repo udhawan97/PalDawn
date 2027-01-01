@@ -58,7 +58,12 @@ function stampServiceWorker() {
 // VITE_BASE_PATH=/PalDawn/. Default '/' keeps local dev/preview simple.
 export default defineConfig({
   base: process.env.VITE_BASE_PATH ?? '/',
-  define: { 'import.meta.env.VITE_ANATOMY_PREVIEW': JSON.stringify(anatomyEnabled) },
+  define: {
+    'import.meta.env.VITE_ANATOMY_PREVIEW': JSON.stringify(anatomyEnabled),
+    'import.meta.env.VITE_PACK_REVISION': JSON.stringify(anatomyEnabled
+      ? createHash('sha256').update(readFileSync('../output/anatomy/manifest.json')).digest('hex').slice(0, 16)
+      : ''),
+  },
   plugins: [react(), stampServiceWorker(), anatomyPreview(anatomyEnabled), {
     name: 'paldawn-build-only-licenses',
     apply: 'build',

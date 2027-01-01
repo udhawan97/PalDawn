@@ -7,7 +7,7 @@ const serviceWorkerSource = readFileSync(new URL('../public/sw.js', import.meta.
 const cacheKey = (request) => typeof request === 'string' ? request : request.url
 
 async function runFetchCacheFailureTests() {
-  const dispatchFetch = ({ mode = 'cors', failure, offline = false, cached, status = 200, method = 'GET', origin = 'https://example.test' } = {}) => {
+  const dispatchFetch = ({ path = 'asset.js', mode = 'cors', failure, offline = false, cached, status = 200, method = 'GET', origin = 'https://example.test' } = {}) => {
     const listeners = new Map()
     const writes = []
     let fetchCount = 0
@@ -39,10 +39,14 @@ async function runFetchCacheFailureTests() {
     }, { filename: 'sw.js' })
     let response
     listeners.get('fetch')({
-      request: { url: `${origin}/PalDawn/asset.js`, method, mode },
+      request: { url: `${origin}/PalDawn/${path}`, method, mode },
       respondWith: (promise) => { response = promise },
     })
     return { response, writes, fetchCount: () => fetchCount }
+  }
+
+  for (const path of ['anatomy/models/atlas.json?v=1', 'anatomy/models/body-0.bin.gz', 'anatomy/ATTRIBUTION.md']) {
+    assert.equal(dispatchFetch({ path }).response, undefined, 'The worker must leave reference requests to the browser')
   }
 
   for (const mode of ['navigate', 'cors']) {

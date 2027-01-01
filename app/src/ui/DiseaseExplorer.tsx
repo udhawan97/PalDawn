@@ -263,7 +263,7 @@ function ExplorerGuide({ returnFocusTo }: { returnFocusTo: RefObject<HTMLButtonE
         <li><b>Search the library.</b><span>Find an existing condition, phase, or highlighted structure. Results only route through this preview’s current content.</span></li>
         <li><b>Choose a condition.</b><span>The condition index follows WHO’s 2021 global ranking; it does not estimate your risk.</span></li>
         <li><b>Advance the mechanism.</b><span>Use the numbered timeline or the Previous and Next controls. The list of related structures changes with each step.</span></li>
-        <li><b>Inspect the body.</b><span>Select a structure for context. Hide labels on the drawing to practise recall. The local lab adds two 3D references.</span></li>
+        <li><b>Inspect the body.</b><span>Select a structure for context. Hide labels on the drawing to practise recall. {import.meta.env.VITE_ANATOMY_PREVIEW ? 'Switch between the male and female models. Choose Expand to separate structures, or isolate a piece by tapping it and choosing Isolate.' : 'The local lab adds two 3D references.'}</span></li>
         <li><b>Change reading depth.</b><span>Plain English explains the idea; Clinical terms adds vocabulary without turning this into professional training.</span></li>
         <li><b>Open the evidence.</b><span>Source links go directly to the cited publications. The synthesis itself has not received qualified medical review.</span></li>
         <li><b>Keep the boundary.</b><span>This experience cannot diagnose symptoms, calculate personal risk, or recommend treatment. Urgent warnings direct you to real care.</span></li>
