@@ -79,8 +79,8 @@ and have separate backup and clear controls.*
 
 The male reference contains 2,234 meshes. The [female view](https://udhawan97.github.io/PalDawn/?reference=female)
 keeps all 2,493 meshes. Choose [Female sources only](https://udhawan97.github.io/PalDawn/?reference=female&layers=female)
-for 1,088 meshes from the Human Reference Atlas (HRA), Visible Human Female
-and female CT data. Full detail adds 1,405 pieces fitted from the male
+for 1,133 meshes from the Human Reference Atlas (HRA), Visible Human Female
+and female CT data. Full detail adds 1,360 pieces fitted from the male
 BodyParts3D reference. Placements across datasets are approximate.
 See the [Anatomy Lab guide](docs/ANATOMY-LAB.md) for sources and limitations.
 

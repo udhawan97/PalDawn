@@ -18,7 +18,7 @@ export const SYSTEMS: {id:SystemId;name:string;color:string}[] = [
  {id:'pregnancy',name:'Pregnancy reference',color:'#b88380'},
  {id:'connective',name:'Connective tissue',color:'#aec3bb'},
 ];
-export interface Part {graft?:'bp3d-male'|'bonehub'|'hra-1.10'|'denver'|'ct'|'utah'|'vienna';sourcePart?:string;id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
+export interface Part {graft?:'bp3d-male'|'bonehub'|'hra-1.10'|'denver'|'ct'|'utah'|'vienna'|'ct-neck'|'hvm';sourcePart?:string;id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
 export interface Concept {id:string;name:string;elements:string[]}
 export interface Atlas {version:string;sex?:'male'|'female';source?:string;scope?:string;parts:Part[];concepts:Concept[];chunks:{url:string;bytes:number;gzip?:string;gzipBytes?:number}[];triangles:number}
 export type View = 'three-quarter'|'front'|'back'|'side';
@@ -29,6 +29,13 @@ export function applyAtlasLabels(atlas: Atlas) {
   // The BodyParts3D left little finger group also lists the ring finger's proximal phalanx.
   const littleFinger = atlas.concepts.find(c => c.id === 'FMA60328')
   if (littleFinger) littleFinger.elements = littleFinger.elements.filter(id => id !== 'FJ3317' && id !== 'G_FJ3317')
+
+  // Two aggregate iliac selections in BodyParts3D include unrelated foot arteries.
+  for (const group of atlas.concepts) {
+    if (group.id === 'FMA14764' || group.id === 'FMA18805') {
+      group.elements = group.elements.filter(id => !/^(G_)?FJ(2058|2064|2096|2206)$/.test(id))
+    }
+  }
 
   // The pinned HRA v1.5 export assigns artery labels to two venous meshes.
   // Follow their source node IDs and the matching HRA v1.10 surfaces.

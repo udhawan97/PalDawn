@@ -22,6 +22,10 @@ def build():
         ("viscera", "ct"),
         ("thorax", None),
         ("upper_limb", None),
+        ("neck", None),
+        ("vessels", None),
+        ("ct_muscles", None),
+        ("hepatic", None),
     ]:
         for row in json.loads((BASE / (stem + ".json")).read_bytes()):
             (key,) = row["ids"]
@@ -52,8 +56,10 @@ def build():
         "denver": 74,
         "bonehub": 107,
         "utah": 2,
-        "vienna": 4,
-        "ct": 4,
+        "vienna": 18,
+        "ct": 16,
+        "ct-neck": 13,
+        "hvm": 6,
         "hra-1.10": 9,
         "bp3d-male": 17,
     }

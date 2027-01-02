@@ -144,6 +144,11 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
   renderer.domElement.addEventListener('pointerdown',down);renderer.domElement.addEventListener('pointermove',move);renderer.domElement.addEventListener('pointerup',up);renderer.domElement.addEventListener('pointercancel',cancel);
   const enabled=new Uint8Array(atlas.parts.length);
   const fitted=atlas.parts.some(p=>p.graft==='bp3d-male');
+  // Cardiac and arterial layers each carry a descending aorta. Keep both
+  // study cards and expansion cells but show one copy when assembled.
+  const aortaPairs = [['VH_F_descending_aorta_a', 'G_FJ1931'], ['VH_F_descending_aorta_b', 'G_FJ1932']]
+    .map(ids => ids.map(id => atlas.parts.findIndex(p => p.id === id))).filter(pair => pair.every(i => i >= 0))
+  const alternate = new Set<number>()
   // The fitted abdominal wall intersects native viscera. Reveal those interiors
   // on separation, dissection, selection, or when muscles are switched off.
   const interior=atlas.parts.map(p=>fitted&&['digestive','lymphatic','urinary'].includes(p.system));
@@ -170,6 +175,10 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
       enabled[i]=selected||(!s.isolate&&visible.has(p.system))?1:0;
       selectedData[i*4]=!s.presentation&&selected?255:0;selectedData[i*4+1]=s.picked===p.id?255:0;
      });
+     alternate.clear()
+     for(const [hra,ct] of aortaPairs){
+      if(enabled[hra]&&enabled[ct])alternate.add(selectedData[ct*4]?hra:ct)
+     }
      hasSolid=partMaterials.some((material,i)=>enabled[i]&&material!==surface);
      // Fade the life-size shell before packing, unless explicitly studying it.
      fadeShell=shell>=0&&!!enabled[shell]&&hasSolid&&!selection.has(atlas.parts[shell].id);
@@ -185,11 +194,11 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
      if(s.isolate){dx=(destination.x-c.x)*amount;dy=(destination.y-c.y)*amount;dz=-c.z*amount;}
      else if(amount<=.45){const t=amount/.45;const group=SYSTEMS.findIndex(sys=>sys.id===p.system);const angle=group/SYSTEMS.length*Math.PI*2;dx=Math.sin(angle)*t*.48;dy=(c.y-.85)*t*.28;dz=Math.cos(angle)*t*.48;}
      else {const t=(amount-.45)/.55,group=SYSTEMS.findIndex(sys=>sys.id===p.system),angle=group/SYSTEMS.length*Math.PI*2;dx=T.MathUtils.lerp(Math.sin(angle)*.48,destination.x-c.x,t);dy=T.MathUtils.lerp((c.y-.85)*.28,destination.y-c.y,t);dz=T.MathUtils.lerp(Math.cos(angle)*.48,-c.z,t);}
-     const covered=assembled&&interior[i]&&!selectedData[i*4]&&!selectedData[i*4+1];
+     const covered=(assembled&&interior[i]&&!selectedData[i*4]&&!selectedData[i*4+1])||(amount<.08&&alternate.has(i));
      data.set([dx,dy,dz,covered||(fadeShell&&i===shell&&amount>=.45)?0:enabled[i]],i*4);
      markerPositions.set(data[i*4+3]>.5?[c.x+dx,c.y+dy,c.z+dz]:[10000,10000,10000],i*3);const mesh=pickers[i];if(mesh){mesh.position.set(dx,dy,dz);mesh.updateMatrix();mesh.updateMatrixWorld(true);}
     });
-    if(changed||(fitted&&(lastExtent<.08)!==(amount<.08))||(fadeShell&&(lastExtent>=.45)!==(amount>=.45)))for(const batch of batches)batch.mesh.visible=batch.parts.some(i=>data[i*4+3]>.5);
+    if(changed||((fitted||aortaPairs.length>0)&&(lastExtent<.08)!==(amount<.08))||(fadeShell&&(lastExtent>=.45)!==(amount>=.45)))for(const batch of batches)batch.mesh.visible=batch.parts.some(i=>data[i*4+3]>.5);
     partTexture.needsUpdate=true;markerGeometry.attributes.position.needsUpdate=true;lastState=s;lastExtent=amount;dirty=true;
    }
    const opacity=(s.surfaceOpacity??(fitted&&fadeShell?0:.1))*(fadeShell?Math.max(0,1-amount/.45):1);

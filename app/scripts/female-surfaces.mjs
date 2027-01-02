@@ -7,7 +7,7 @@ import { gzipSync } from 'three/addons/libs/fflate.module.js'
 
 const digest = data => createHash('sha256').update(data).digest('hex')
 const asset = name => readFileSync(new URL('../../pipeline/anatomy/' + name, import.meta.url))
-export const surfacePin = '6b8bd28dbabcaf8f8cd969284d2f6d22f65fc7050d05ec0676573de4db45eeed'
+export const surfacePin = '5939e0f58d76c13cc18762f8e2961b1d9b8875f22cb65ef1ae34a55696b5008d'
 export const credits = asset('CREDITS.md')
 
 // Pack by source so excluding male fits also excludes those bytes from downloads.
@@ -21,6 +21,8 @@ export function replaceSurfaces(pack, model, native, buffers) {
   const data = gunzipSync(compressed, { maxOutputLength: 16 * 1024 * 1024 })
   const additions = model.parts.slice(native.parts.length)
   for (const p of additions) {
+    // The source lists four pairs of muscles with the bones.
+    if (/^G_FJ(1409|1411|1504|1532)M?$/.test(p.id)) p.system = 'muscular'
     const update = updates[p.id]
     if (!update) continue
     Object.assign(p, update)
@@ -28,6 +30,24 @@ export function replaceSurfaces(pack, model, native, buffers) {
     if (p.graft === 'hra-1.10' && /045[67]/.test(p.sourcePart)) p.system = 'digestive'
   }
   assert.equal(additions.filter(p => updates[p.id]).length, Object.keys(updates).length)
+  // The original FMA18886 group also includes three fitted tributaries.
+  // Preserve it for saved studies and give the CT trunk its own direct card.
+  const trunk = additions.find(p => p.id === 'G_FJ3484')
+  trunk.conceptId = 'PalDawn:iliac-vein-left'
+  model.concepts.push({ id: trunk.conceptId, name: 'Left external iliac vein (main segment)', elements: [trunk.id] })
+  const region = (key, name, keys, hra = []) => {
+    const elements = [...keys.map(k => 'G_FJ' + k), ...hra.map(k => 'VH_F_' + k)]
+    model.concepts.push({ id: 'Region:' + key, name, elements })
+  }
+  region('neck', 'Neck muscles and vessels',
+    [1573,1595,1570,1592,1571,1593,1572,1594,1575,1597,1577,1599,3485,3564,3579,3482,3583],
+    ['superior_vena_cava'])
+  region('shoulder', 'Left shoulder muscles and bones',
+    ['1467M','1468M','1513M','1500M','1506M',3279,3237,3262])
+  region('iliac', 'Abdominal aorta and iliac vessels', [1932,3464,3565,3466,3567,3484,3568],
+    ['left_common_iliac_vein','right_common_iliac_vein'])
+  region('portal', 'Portal vein and selected liver branches', [3073,3074,3111,3112,3113,3126],
+    ['hepatic_portal_vein','right_branch_of_portal_vein','left_branch_of_portal_vein'])
   model.chunks = [...native.chunks]
   let pieces = [], bytes = 0
   function flush() {
@@ -61,6 +81,7 @@ export function replaceSurfaces(pack, model, native, buffers) {
       const parts = model.parts.filter(p => p.graft !== 'bp3d-male')
       const ids = new Set(parts.map(p => p.id))
       const concepts = model.concepts.filter(c => c.elements.every(id => ids.has(id)))
+      assert.equal(concepts.filter(c => c.id.startsWith('Region:')).length, 4)
       const female = { ...native, source: 'HRA, Visible Human Female and female CT', scope: 'Partial coverage with approximate registration.',
         parts, concepts, chunks: model.chunks, triangles: triangles(parts) }
       writeFileSync(join(pack, 'models/atlas-female-only.json'), JSON.stringify(female))

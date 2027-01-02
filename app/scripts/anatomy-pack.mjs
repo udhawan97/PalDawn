@@ -10,7 +10,7 @@ export function packReady() {
     // Pin all input revisions, attribution and every model hash. MedlinePlus context varies by retrieval date.
     const { 'context.json': context, ...models } = files
     const pin = sha(JSON.stringify([upstream, femaleUpstream, fittedUpstream, surfacePin, Object.entries(models).sort()]))
-    return pin === '8b83e815c024f930adc72465793ed45b3303ea0f3d3d6eedc72b6bcb38bcc21e'
+    return pin === '0000f2a9d0fb0ea6fb81fd19ed9b5c890ae9b47e900b047d931dc630cb2f6229'
       && sha(read('context.json')) === context
       && Object.entries(models).every(([file, hash]) => sha(read(file)) === hash)
   } catch (error) {

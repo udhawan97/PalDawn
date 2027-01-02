@@ -15,7 +15,7 @@ hand-authored records.
   pending approval and review, and a blocked clinical adoption gate. The
   Pages build also checks the hashes of all model chunks. The requirements
   for `used` and `approved` are unchanged.
-- [Female-source additions](../anatomy/CREDITS.md) replace 200 fitted
+- [Female-source additions](../anatomy/CREDITS.md) replace 245 fitted
   meshes. Their record pins the input inventory (including the compressed
   geometry digest) and the female-only output. Every source and conversion
   method is identified in the [conversion guide](../anatomy/README.md).

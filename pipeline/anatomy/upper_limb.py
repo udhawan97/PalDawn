@@ -13,7 +13,17 @@ from hashlib import sha256
 
 import numpy as np
 import trimesh
-from distal import BASE, CACHE, PREFIX, align, center, download, endpoints, simplify, target
+from distal import (
+    BASE,
+    CACHE,
+    PREFIX,
+    align,
+    center,
+    download,
+    endpoints,
+    simplify,
+    target,
+)
 from scipy import ndimage
 from scipy.optimize import linprog
 from scipy.spatial import cKDTree
@@ -25,9 +35,9 @@ UTAH = "18705106/files/database_v1.1.zip"
 VIENNA = "16588733/files/QUADRA_HC.zip"
 
 
-def member(archive, name, offset, size, digest):
+def member(archive, name, offset, size, digest, folder=ARM, max_bytes=16 * 1024 * 1024):
     """Read a pinned member by ZIP local header, without retrieving other scans."""
-    dest = ARM / name
+    dest = folder / name
     if not dest.exists():
         url = f"https://zenodo.org/records/{archive}?download=1"
         raw = subprocess.check_output(
@@ -50,7 +60,7 @@ def member(archive, name, offset, size, digest):
         if raw[:4] != b"PK\x03\x04" or raw[30 : 30 + length].split(b"/")[-1].decode() != name:
             raise ValueError("Wrong archive member")
         stream = zlib.decompressobj(-15)
-        data = stream.decompress(raw[start : start + size], 16 * 1024 * 1024)
+        data = stream.decompress(raw[start : start + size], max_bytes)
         if not stream.eof:
             raise ValueError(f"Invalid ZIP payload for {name}")
     else:
@@ -186,7 +196,7 @@ def phalanges(parts):
             d = v @ axis
             d -= d.min()
 
-            def station(h):
+            def station(h, v=v, d=d):
                 return center(v[abs(d - h) < 1.6])
 
             bones = []

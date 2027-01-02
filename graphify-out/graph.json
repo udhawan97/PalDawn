@@ -551,7 +551,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "build-heart.mjs"
     },
     {
@@ -562,7 +562,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_root",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "root"
     },
     {
@@ -573,7 +573,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_source",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "source"
     },
     {
@@ -584,7 +584,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_sha",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "sha()"
     },
     {
@@ -595,7 +595,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_spec",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "spec"
     },
     {
@@ -606,7 +606,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_meshes",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "meshes"
     },
     {
@@ -617,7 +617,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_output",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "output"
     },
     {
@@ -628,7 +628,7 @@
       "_origin": "ast",
       "id": "app_graphics_build_heart_manifest",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "manifest"
     },
     {
@@ -914,7 +914,7 @@
       "_origin": "ast",
       "id": "app_graphics_mesh_builder",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "mesh-builder.mjs"
     },
     {
@@ -925,7 +925,7 @@
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_shellpoint",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "shellpoint()"
     },
     {
@@ -936,7 +936,7 @@
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_gridgeometry",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "gridgeometry()"
     },
     {
@@ -947,7 +947,7 @@
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_tubegeometry",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "tubegeometry()"
     },
     {
@@ -958,7 +958,7 @@
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_buildmeshes",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "buildmeshes()"
     },
     {
@@ -969,7 +969,7 @@
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_encodeglb",
       "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community_name": "build-heart.mjs",
       "norm_label": "encodeglb()"
     },
     {
@@ -1804,8 +1804,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec",
-      "community": 153,
-      "community_name": "value",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "pack.spec.mjs"
     },
     {
@@ -1815,8 +1815,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_scene",
-      "community": 153,
-      "community_name": "value",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "scene()"
     },
     {
@@ -1826,8 +1826,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_button",
-      "community": 128,
-      "community_name": "review-bookmark-conflict.spec.mjs",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "button()"
     },
     {
@@ -1837,8 +1837,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_ready",
-      "community": 153,
-      "community_name": "value",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "ready()"
     },
     {
@@ -1848,8 +1848,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_canvashash",
-      "community": 153,
-      "community_name": "value",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "canvashash()"
     },
     {
@@ -1859,8 +1859,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_installbuffercounter",
-      "community": 153,
-      "community_name": "value",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "installbuffercounter()"
     },
     {
@@ -2046,7 +2046,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_verify_heart",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "verify-heart.mjs"
     },
@@ -2057,7 +2057,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_root",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "root"
     },
@@ -2068,7 +2068,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_read",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "read()"
     },
@@ -2079,7 +2079,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_sha",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "sha()"
     },
@@ -2090,7 +2090,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_source",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "source"
     },
@@ -2101,7 +2101,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_spec",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "spec"
     },
@@ -2112,7 +2112,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_manifest",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "manifest"
     },
@@ -2123,7 +2123,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_output",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "output"
     },
@@ -2134,7 +2134,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_meshes",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "meshes"
     },
@@ -2145,7 +2145,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_allbounds",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "allbounds"
     },
@@ -2156,7 +2156,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_heartbounds",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "heartbounds"
     },
@@ -2167,7 +2167,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_tube",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "tube"
     },
@@ -2178,7 +2178,7 @@
       "source_location": "L62",
       "_origin": "ast",
       "id": "app_graphics_verify_heart_publicfiles",
-      "community": 132,
+      "community": 84,
       "community_name": "verify-heart.mjs",
       "norm_label": "publicfiles"
     },
@@ -3693,7 +3693,7 @@
       "label": "triangles()",
       "file_type": "code",
       "source_file": "app/scripts/female-surfaces.mjs",
-      "source_location": "L76",
+      "source_location": "L97",
       "_origin": "ast",
       "id": "app_scripts_female_surfaces_triangles",
       "community": 29,
@@ -4213,7 +4213,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "test-anatomy.mjs"
     },
@@ -4224,7 +4224,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_base",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "base"
     },
@@ -4232,10 +4232,10 @@
       "label": "context",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L172",
+      "source_location": "L198",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_context",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "context"
     },
@@ -4243,10 +4243,10 @@
       "label": "original",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L176",
+      "source_location": "L202",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_original",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "original"
     },
@@ -4254,10 +4254,10 @@
       "label": "compressed",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L176",
+      "source_location": "L202",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_compressed",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "compressed"
     },
@@ -4265,10 +4265,10 @@
       "label": "male",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L188",
+      "source_location": "L214",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_male",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "male"
     },
@@ -4276,10 +4276,10 @@
       "label": "female",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L188",
+      "source_location": "L214",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_female",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "female"
     },
@@ -4287,10 +4287,10 @@
       "label": "allConceptIds",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L189",
+      "source_location": "L215",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_allconceptids",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "allconceptids"
     },
@@ -4298,10 +4298,10 @@
       "label": "plan",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L226",
+      "source_location": "L252",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_plan",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "plan"
     },
@@ -4309,10 +4309,10 @@
       "label": "noConnection",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L233",
+      "source_location": "L259",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_noconnection",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "noconnection"
     },
@@ -4320,10 +4320,10 @@
       "label": "ligament",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L236",
+      "source_location": "L262",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_ligament",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "ligament"
     },
@@ -4331,10 +4331,10 @@
       "label": "ligamentContext",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L238",
+      "source_location": "L264",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_ligamentcontext",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "ligamentcontext"
     },
@@ -4342,10 +4342,10 @@
       "label": "storedStudy",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L247",
+      "source_location": "L273",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_storedstudy",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "storedstudy"
     },
@@ -4353,10 +4353,10 @@
       "label": "restoredStudy",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L256",
+      "source_location": "L282",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_restoredstudy",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "restoredstudy"
     },
@@ -4411,8 +4411,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety",
-      "community": 139,
-      "community_name": "test-atlas-study-safety.mjs",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "test-atlas-study-safety.mjs"
     },
     {
@@ -4422,8 +4422,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_values",
-      "community": 139,
-      "community_name": "test-atlas-study-safety.mjs",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "values"
     },
     {
@@ -4433,8 +4433,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_storage",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "storage"
     },
     {
@@ -4444,8 +4444,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_constructor",
-      "community": 139,
-      "community_name": "test-atlas-study-safety.mjs",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "constructor()"
     },
     {
@@ -5104,8 +5104,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_scripts_test_foundation_runtime_memorystorage_key",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": ".key()"
     },
     {
@@ -5852,8 +5852,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_app_sceneloading",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "sceneloading()"
     },
     {
@@ -5863,8 +5863,8 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "app_src_app_journeyplaybackdriver",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "journeyplaybackdriver()"
     },
     {
@@ -5885,8 +5885,8 @@
       "source_location": "L165",
       "_origin": "ast",
       "id": "app_src_app_journeyapp",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "journeyapp()"
     },
     {
@@ -5934,10 +5934,21 @@
       "norm_label": "anatomystudy.tsx"
     },
     {
-      "label": "AnatomyScene",
+      "label": "regionStudies",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
       "source_location": "L26",
+      "_origin": "ast",
+      "id": "app_src_anatomy_anatomystudy_regionstudies",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
+      "norm_label": "regionstudies"
+    },
+    {
+      "label": "AnatomyScene",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L32",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_anatomyscene",
       "community": 65,
@@ -5948,7 +5959,7 @@
       "label": "initial()",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L27",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_initial",
       "community": 65,
@@ -5956,10 +5967,21 @@
       "norm_label": "initial()"
     },
     {
+      "label": "selectStructure()",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "app_src_anatomy_anatomystudy_selectstructure",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
+      "norm_label": "selectstructure()"
+    },
+    {
       "label": "StudySession",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L28",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_studysession",
       "community": 65,
@@ -5970,7 +5992,7 @@
       "label": "sessions",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L29",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_sessions",
       "community": 65,
@@ -5981,7 +6003,7 @@
       "label": "Context",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L31",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_context",
       "community": 65,
@@ -5992,7 +6014,7 @@
       "label": "AnatomyStudy()",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L32",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_anatomystudy",
       "community": 65,
@@ -6069,7 +6091,7 @@
       "label": "fullCoverage()",
       "file_type": "code",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L41",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_anatomy_fittedlayers_fullcoverage",
       "community": 65,
@@ -6080,7 +6102,7 @@
       "label": "partSource()",
       "file_type": "code",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L47",
+      "source_location": "L49",
       "_origin": "ast",
       "id": "app_src_anatomy_fittedlayers_partsource",
       "community": 65,
@@ -6091,7 +6113,7 @@
       "label": "groupSource()",
       "file_type": "code",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "_origin": "ast",
       "id": "app_src_anatomy_fittedlayers_groupsource",
       "community": 65,
@@ -6171,7 +6193,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "agent-tools.ts"
     },
@@ -6182,7 +6204,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_tool",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "tool"
     },
@@ -6193,7 +6215,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_record",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "record()"
     },
@@ -6204,7 +6226,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_atlastools",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "atlastools()"
     },
@@ -6215,7 +6237,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_registeratlastools",
-      "community": 84,
+      "community": 131,
       "community_name": "test-anatomy.mjs",
       "norm_label": "registeratlastools()"
     },
@@ -6292,8 +6314,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_view",
-      "community": 80,
-      "community_name": "anatomy.ts",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "view"
     },
     {
@@ -6314,8 +6336,8 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_default_visible",
-      "community": 80,
-      "community_name": "anatomy.ts",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "default_visible"
     },
     {
@@ -6358,8 +6380,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout_createexplosionlayout",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 80,
+      "community_name": "anatomy.ts",
       "norm_label": "createexplosionlayout()"
     },
     {
@@ -6369,8 +6391,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "frame-pacing.ts"
     },
     {
@@ -6380,8 +6402,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "framepacing"
     },
     {
@@ -6391,8 +6413,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_constructor",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".constructor()"
     },
     {
@@ -6402,8 +6424,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_submitted",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".submitted()"
     },
     {
@@ -6413,8 +6435,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_ready",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".ready()"
     },
     {
@@ -6424,8 +6446,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_dispose",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".dispose()"
     },
     {
@@ -6436,7 +6458,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_model_download",
       "community": 131,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "model-download.ts"
     },
     {
@@ -6447,7 +6469,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_model_download_decodemodelresponse",
       "community": 131,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "decodemodelresponse()"
     },
     {
@@ -6457,8 +6479,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "pointer-tap.ts"
     },
     {
@@ -6468,8 +6490,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "pointertap"
     },
     {
@@ -6479,8 +6501,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_down",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".down()"
     },
     {
@@ -6490,8 +6512,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_move",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".move()"
     },
     {
@@ -6501,8 +6523,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_up",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".up()"
     },
     {
@@ -6512,8 +6534,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_cancel",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": ".cancel()"
     },
     {
@@ -6633,8 +6655,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_scene",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 80,
+      "community_name": "anatomy.ts",
       "norm_label": "scene.tsx"
     },
     {
@@ -6655,8 +6677,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_anatomy_scene_anatomyscene",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "anatomyscene()"
     },
     {
@@ -7117,8 +7139,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_data_atlasstudyindex_atlasstudyindexentry",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudyindexentry"
     },
     {
@@ -7854,8 +7876,8 @@
       "source_location": "L181",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseases",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 22,
+      "community_name": "atlas.ts",
       "norm_label": "diseases"
     },
     {
@@ -7920,8 +7942,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasroute",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 100,
+      "community_name": "BodyPartId",
       "norm_label": "atlasroute"
     },
     {
@@ -7964,8 +7986,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasstepurl",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 22,
+      "community_name": "atlas.ts",
       "norm_label": "atlasstepurl()"
     },
     {
@@ -7986,8 +8008,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_journey_narrationmode",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "narrationmode"
     },
     {
@@ -8019,8 +8041,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_journey_journey_journey",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "journey"
     },
     {
@@ -8129,8 +8151,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_route",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "route.ts"
     },
     {
@@ -8140,8 +8162,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_journey_route_author_points",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "author_points"
     },
     {
@@ -8151,8 +8173,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_journey_route_authoredcurve",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "authoredcurve"
     },
     {
@@ -8162,8 +8184,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_journey_route_route_lookup",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "route_lookup"
     },
     {
@@ -8173,8 +8195,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "normalizedlookupcurve"
     },
     {
@@ -8184,8 +8206,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve_constructor",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": ".constructor()"
     },
     {
@@ -8195,8 +8217,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve_getpoint",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": ".getpoint()"
     },
     {
@@ -8206,8 +8228,8 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "app_src_journey_route_voyageroute",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "voyageroute"
     },
     {
@@ -8217,8 +8239,8 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "app_src_journey_route_frames",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "frames"
     },
     {
@@ -8228,8 +8250,8 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "app_src_journey_route_routeframe",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 139,
+      "community_name": "route.ts",
       "norm_label": "routeframe"
     },
     {
@@ -8283,8 +8305,8 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "app_src_journey_route_smoothrange",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "smoothrange()"
     },
     {
@@ -8349,8 +8371,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_downloads",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "downloads.ts"
     },
     {
@@ -8371,8 +8393,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_platform_downloads_downloadtext",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "downloadtext()"
     },
     {
@@ -8448,8 +8470,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_platform_localdata_learnerworkspace",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "learnerworkspace"
     },
     {
@@ -8470,8 +8492,8 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyrecord",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudyrecord"
     },
     {
@@ -8481,8 +8503,8 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyposition",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudyposition"
     },
     {
@@ -8492,8 +8514,8 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudydata",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudydata"
     },
     {
@@ -8591,8 +8613,8 @@
       "source_location": "L119",
       "_origin": "ast",
       "id": "app_src_platform_localdata_localdatarecoverystate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "localdatarecoverystate"
     },
     {
@@ -8668,8 +8690,8 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "app_src_platform_localdata_local_data_keys",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "local_data_keys"
     },
     {
@@ -8789,8 +8811,8 @@
       "source_location": "L217",
       "_origin": "ast",
       "id": "app_src_platform_localdata_storage",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "storage()"
     },
     {
@@ -8800,8 +8822,8 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "app_src_platform_localdata_reportstoragefailure",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "reportstoragefailure()"
     },
     {
@@ -8811,8 +8833,8 @@
       "source_location": "L233",
       "_origin": "ast",
       "id": "app_src_platform_localdata_reportstoragesuccess",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "reportstoragesuccess()"
     },
     {
@@ -8822,8 +8844,8 @@
       "source_location": "L240",
       "_origin": "ast",
       "id": "app_src_platform_localdata_readstring",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "readstring()"
     },
     {
@@ -8833,8 +8855,8 @@
       "source_location": "L248",
       "_origin": "ast",
       "id": "app_src_platform_localdata_newresettoken",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "newresettoken()"
     },
     {
@@ -8844,8 +8866,8 @@
       "source_location": "L251",
       "_origin": "ast",
       "id": "app_src_platform_localdata_releasetransactionguard",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "releasetransactionguard()"
     },
     {
@@ -8855,8 +8877,8 @@
       "source_location": "L259",
       "_origin": "ast",
       "id": "app_src_platform_localdata_resetdesiredvalues",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "resetdesiredvalues()"
     },
     {
@@ -8866,8 +8888,8 @@
       "source_location": "L267",
       "_origin": "ast",
       "id": "app_src_platform_localdata_serializependingtransaction",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "serializependingtransaction()"
     },
     {
@@ -8877,8 +8899,8 @@
       "source_location": "L272",
       "_origin": "ast",
       "id": "app_src_platform_localdata_parsependingtransaction",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "parsependingtransaction()"
     },
     {
@@ -8888,8 +8910,8 @@
       "source_location": "L291",
       "_origin": "ast",
       "id": "app_src_platform_localdata_bindvaluetogeneration",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "bindvaluetogeneration()"
     },
     {
@@ -8899,8 +8921,8 @@
       "source_location": "L301",
       "_origin": "ast",
       "id": "app_src_platform_localdata_valuegeneration",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "valuegeneration()"
     },
     {
@@ -8910,8 +8932,8 @@
       "source_location": "L312",
       "_origin": "ast",
       "id": "app_src_platform_localdata_applydesiredvalues",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "applydesiredvalues()"
     },
     {
@@ -8921,8 +8943,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_localdata_restoretransactiondesiredvalue",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "restoretransactiondesiredvalue()"
     },
     {
@@ -8932,8 +8954,8 @@
       "source_location": "L335",
       "_origin": "ast",
       "id": "app_src_platform_localdata_pendingfenceisactive",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "pendingfenceisactive()"
     },
     {
@@ -8943,8 +8965,8 @@
       "source_location": "L352",
       "_origin": "ast",
       "id": "app_src_platform_localdata_getlocaldatarecoverystate",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "getlocaldatarecoverystate()"
     },
     {
@@ -8954,8 +8976,8 @@
       "source_location": "L364",
       "_origin": "ast",
       "id": "app_src_platform_localdata_readlocalstoragevalue",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "readlocalstoragevalue()"
     },
     {
@@ -8965,8 +8987,8 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "app_src_platform_localdata_writelocalstoragevalue",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "writelocalstoragevalue()"
     },
     {
@@ -8976,8 +8998,8 @@
       "source_location": "L441",
       "_origin": "ast",
       "id": "app_src_platform_localdata_recoverinterruptedlocaldatatransaction",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "recoverinterruptedlocaldatatransaction()"
     },
     {
@@ -8987,8 +9009,8 @@
       "source_location": "L480",
       "_origin": "ast",
       "id": "app_src_platform_localdata_readjson",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "readjson()"
     },
     {
@@ -8998,8 +9020,8 @@
       "source_location": "L489",
       "_origin": "ast",
       "id": "app_src_platform_localdata_loadjourneysession",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "loadjourneysession()"
     },
     {
@@ -9009,8 +9031,8 @@
       "source_location": "L510",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savejourneysession",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "savejourneysession()"
     },
     {
@@ -9020,8 +9042,8 @@
       "source_location": "L518",
       "_origin": "ast",
       "id": "app_src_platform_localdata_loadstagebookmarks",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "loadstagebookmarks()"
     },
     {
@@ -9042,8 +9064,8 @@
       "source_location": "L545",
       "_origin": "ast",
       "id": "app_src_platform_localdata_loadlearnerworkspace",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "loadlearnerworkspace()"
     },
     {
@@ -9064,8 +9086,8 @@
       "source_location": "L569",
       "_origin": "ast",
       "id": "app_src_platform_localdata_loadatlasstudy",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "loadatlasstudy()"
     },
     {
@@ -9119,8 +9141,8 @@
       "source_location": "L675",
       "_origin": "ast",
       "id": "app_src_platform_localdata_restorestoredvalue",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "restorestoredvalue()"
     },
     {
@@ -9130,8 +9152,8 @@
       "source_location": "L680",
       "_origin": "ast",
       "id": "app_src_platform_localdata_executelocaldatatransaction",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "executelocaldatatransaction()"
     },
     {
@@ -9152,8 +9174,8 @@
       "source_location": "L778",
       "_origin": "ast",
       "id": "app_src_platform_localdata_exportlocaldata",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 79,
+      "community_name": "executeLocalDataTransaction",
       "norm_label": "exportlocaldata()"
     },
     {
@@ -9163,8 +9185,8 @@
       "source_location": "L836",
       "_origin": "ast",
       "id": "app_src_platform_localdata_exportrawlocaldatarecoverybackup",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "exportrawlocaldatarecoverybackup()"
     },
     {
@@ -9174,8 +9196,8 @@
       "source_location": "L870",
       "_origin": "ast",
       "id": "app_src_platform_localdata_resetlocaldata",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 151,
+      "community_name": "SettingsPanel",
       "norm_label": "resetlocaldata()"
     },
     {
@@ -9262,8 +9284,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdateblockeddetail",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "pwaupdateblockeddetail"
     },
     {
@@ -9273,8 +9295,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_platform_pwa_isstandalone",
-      "community": 79,
-      "community_name": "SettingsPanel",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "isstandalone()"
     },
     {
@@ -9449,8 +9471,8 @@
       "source_location": "L318",
       "_origin": "ast",
       "id": "app_src_platform_pwa_getpwainstallstate",
-      "community": 79,
-      "community_name": "SettingsPanel",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "getpwainstallstate()"
     },
     {
@@ -9460,8 +9482,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_pwa_requestpwainstall",
-      "community": 79,
-      "community_name": "SettingsPanel",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "requestpwainstall()"
     },
     {
@@ -9493,8 +9515,8 @@
       "source_location": "L367",
       "_origin": "ast",
       "id": "app_src_platform_pwa_checkforpwaupdate",
-      "community": 79,
-      "community_name": "SettingsPanel",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "checkforpwaupdate()"
     },
     {
@@ -9548,8 +9570,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_study",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "study.ts"
     },
     {
@@ -9559,8 +9581,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_platform_study_privatenotemarkdown",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "privatenotemarkdown()"
     },
     {
@@ -9570,8 +9592,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_platform_study_studyworkspacemarkdown",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "studyworkspacemarkdown()"
     },
     {
@@ -9581,8 +9603,8 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "app_src_platform_study_atlasstudymarkdown",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlasstudymarkdown()"
     },
     {
@@ -9592,8 +9614,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_alveolistudy",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "alveolistudy.tsx"
     },
     {
@@ -9603,8 +9625,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_scene_alveolistudy_alveolistudy",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "alveolistudy()"
     },
     {
@@ -9614,8 +9636,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_flowfield",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "flowfield.tsx"
     },
     {
@@ -9625,8 +9647,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_src_scene_flowfield_instance_counts",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "instance_counts"
     },
     {
@@ -9636,8 +9658,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_scene_flowfield_seededrandom",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "seededrandom()"
     },
     {
@@ -9647,8 +9669,8 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_src_scene_flowfield_flowfield",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "flowfield()"
     },
     {
@@ -9658,8 +9680,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 154,
+      "community_name": "SceneCanvas.tsx",
       "norm_label": "scenecanvas.tsx"
     },
     {
@@ -9669,8 +9691,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas_scenecanvasprops",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 154,
+      "community_name": "SceneCanvas.tsx",
       "norm_label": "scenecanvasprops"
     },
     {
@@ -9680,8 +9702,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas_scenecanvas",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 154,
+      "community_name": "SceneCanvas.tsx",
       "norm_label": "scenecanvas()"
     },
     {
@@ -9724,8 +9746,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_cameradirector",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "cameradirector()"
     },
     {
@@ -9735,8 +9757,8 @@
       "source_location": "L70",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_fogdirector",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "fogdirector()"
     },
     {
@@ -9768,8 +9790,8 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_dawnroute",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "dawnroute()"
     },
     {
@@ -9823,8 +9845,8 @@
       "source_location": "L288",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_portalgate",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "portalgate()"
     },
     {
@@ -9845,8 +9867,8 @@
       "source_location": "L370",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_voyagescene",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 154,
+      "community_name": "SceneCanvas.tsx",
       "norm_label": "voyagescene()"
     },
     {
@@ -9856,8 +9878,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_airsacs",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "airsacs.ts"
     },
     {
@@ -9867,8 +9889,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_scene_airsacs_createairsacs",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "createairsacs()"
     },
     {
@@ -9878,8 +9900,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_finish",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "finish.ts"
     },
     {
@@ -9889,8 +9911,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_scene_finish_tissuegrain",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "tissuegrain()"
     },
     {
@@ -9900,8 +9922,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_orbitkeys",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "orbitkeys.ts"
     },
     {
@@ -9911,8 +9933,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_scene_orbitkeys_orbitkeys",
-      "community": 131,
-      "community_name": "scene.tsx",
+      "community": 155,
+      "community_name": "AnatomyScene",
       "norm_label": "orbitkeys()"
     },
     {
@@ -9966,8 +9988,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_src_state_atlas_atlasstate",
-      "community": 100,
-      "community_name": "BodyPartId",
+      "community": 22,
+      "community_name": "atlas.ts",
       "norm_label": "atlasstate"
     },
     {
@@ -10087,8 +10109,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudy.ts"
     },
     {
@@ -10098,8 +10120,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_atlasstudystate",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudystate"
     },
     {
@@ -10109,8 +10131,8 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_currentdata",
-      "community": 16,
-      "community_name": "atlasStudy.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "currentdata()"
     },
     {
@@ -10131,8 +10153,8 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_resetatlasstudymemory",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "resetatlasstudymemory()"
     },
     {
@@ -10142,8 +10164,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_experience",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "experience.ts"
     },
     {
@@ -10153,8 +10175,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_state_experience_openpanel",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "openpanel"
     },
     {
@@ -10164,8 +10186,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_src_state_experience_experiencestate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "experiencestate"
     },
     {
@@ -10175,8 +10197,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_state_experience_initialsession",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "initialsession"
     },
     {
@@ -10186,8 +10208,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_state_experience_stageentryprogress",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 136,
+      "community_name": "experience.ts",
       "norm_label": "stageentryprogress()"
     },
     {
@@ -10197,8 +10219,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_state_experience_useexperience",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "useexperience"
     },
     {
@@ -10274,8 +10296,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_state_settings_resolvetier",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "resolvetier()"
     },
     {
@@ -10285,8 +10307,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "app_src_state_settings_tier_dpr",
-      "community": 36,
-      "community_name": "settings.ts",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "tier_dpr"
     },
     {
@@ -10373,8 +10395,8 @@
       "source_location": "L108",
       "_origin": "ast",
       "id": "app_src_state_settings_usesettings",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "usesettings"
     },
     {
@@ -10769,7 +10791,7 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_orderedbookmarks",
-      "community": 79,
+      "community": 151,
       "community_name": "SettingsPanel",
       "norm_label": "orderedbookmarks()"
     },
@@ -10846,8 +10868,8 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_panelbutton",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "panelbutton()"
     },
     {
@@ -10868,8 +10890,8 @@
       "source_location": "L218",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_phaserail",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "phaserail()"
     },
     {
@@ -10967,7 +10989,7 @@
       "source_location": "L802",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_settingspanel",
-      "community": 79,
+      "community": 151,
       "community_name": "SettingsPanel",
       "norm_label": "settingspanel()"
     },
@@ -10989,8 +11011,8 @@
       "source_location": "L1421",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_telemetry",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 16,
+      "community_name": "useSettings",
       "norm_label": "telemetry()"
     },
     {
@@ -11781,8 +11803,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_expectrecoveryactionfits",
-      "community": 128,
-      "community_name": "review-bookmark-conflict.spec.mjs",
+      "community": 149,
+      "community_name": "pack.spec.mjs",
       "norm_label": "expectrecoveryactionfits()"
     },
     {
@@ -13106,6 +13128,72 @@
       "norm_label": "patient measurements"
     },
     {
+      "label": "ct_muscles.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_ct_muscles",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "ct_muscles.py"
+    },
+    {
+      "label": "segment()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_ct_muscles_segment",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "segment()"
+    },
+    {
+      "label": "split()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L79",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_ct_muscles_split",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "split()"
+    },
+    {
+      "label": "place()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L96",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_ct_muscles_place",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "place()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L134",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_ct_muscles_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "Vienna QUADRA_HC female test scan 024, MuscleMap v1.4, neck and shoulder\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_ct_muscles_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "vienna quadra_hc female test scan 024, musclemap v1.4, neck and shoulder..."
+    },
+    {
       "label": "distal.py",
       "file_type": "code",
       "source_file": "pipeline/anatomy/distal.py",
@@ -13271,6 +13359,50 @@
       "norm_label": "export bonehub visible human female ct bone surfaces to the paldawn stage. run..."
     },
     {
+      "label": "hepatic.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_hepatic",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "hepatic.py"
+    },
+    {
+      "label": "portal()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_hepatic_portal",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "portal()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_hepatic_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "HVM female portal vein, Center 1 case 001. See CREDITS.md. The CT supplies a\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_hepatic_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "hvm female portal vein, center 1 case 001. see credits.md. the ct supplies a..."
+    },
+    {
       "label": "leg_muscle.py",
       "file_type": "code",
       "source_file": "pipeline/anatomy/leg_muscle.py",
@@ -13335,6 +13467,105 @@
       "community": 15,
       "community_name": "distal.py",
       "norm_label": "export 74 visible human female muscles in paldawn's hra coordinate frame. run..."
+    },
+    {
+      "label": "neck.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "neck.py"
+    },
+    {
+      "label": "archive()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_archive",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "archive()"
+    },
+    {
+      "label": "segment()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_segment",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "segment()"
+    },
+    {
+      "label": "place()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_place",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "place()"
+    },
+    {
+      "label": "muscle_mesh()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L114",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_muscle_mesh",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "muscle_mesh()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L150",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "Prepare female CT neck surfaces from TotalSegmentator s1380. See CREDITS.md.",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "prepare female ct neck surfaces from totalsegmentator s1380. see credits.md."
+    },
+    {
+      "label": "Optional offline conversion. Isolate model setup from the user's application\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_rationale_38",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "optional offline conversion. isolate model setup from the user's application..."
+    },
+    {
+      "label": "s1380 RAS indices to left/up/anterior mm. Match cervical curvature and larynx.",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_neck_rationale_83",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "s1380 ras indices to left/up/anterior mm. match cervical curvature and larynx."
     },
     {
       "label": "pack.py",
@@ -13450,7 +13681,7 @@
       "label": "member()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L28",
+      "source_location": "L38",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_member",
       "community": 15,
@@ -13461,7 +13692,7 @@
       "label": "long_bones()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L65",
+      "source_location": "L75",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_long_bones",
       "community": 15,
@@ -13472,7 +13703,7 @@
       "label": "register_arm()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L98",
+      "source_location": "L108",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_register_arm",
       "community": 15,
@@ -13483,7 +13714,7 @@
       "label": "section()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L136",
+      "source_location": "L146",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_section",
       "community": 15,
@@ -13494,7 +13725,7 @@
       "label": "phalanges()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L164",
+      "source_location": "L174",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_phalanges",
       "community": 15,
@@ -13505,7 +13736,7 @@
       "label": "separate()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L230",
+      "source_location": "L240",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_separate",
       "community": 15,
@@ -13516,7 +13747,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L254",
+      "source_location": "L264",
       "_origin": "ast",
       "id": "pipeline_anatomy_upper_limb_main",
       "community": 15,
@@ -13538,9 +13769,9 @@
       "label": "Read a pinned member by ZIP local header, without retrieving other scans.",
       "file_type": "rationale",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L29",
+      "source_location": "L39",
       "_origin": "ast",
-      "id": "pipeline_anatomy_upper_limb_rationale_29",
+      "id": "pipeline_anatomy_upper_limb_rationale_39",
       "community": 15,
       "community_name": "distal.py",
       "norm_label": "read a pinned member by zip local header, without retrieving other scans."
@@ -13549,9 +13780,9 @@
       "label": "Try proper principal frames, then fit the pose by closest points.",
       "file_type": "rationale",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L99",
+      "source_location": "L109",
       "_origin": "ast",
-      "id": "pipeline_anatomy_upper_limb_rationale_99",
+      "id": "pipeline_anatomy_upper_limb_rationale_109",
       "community": 15,
       "community_name": "distal.py",
       "norm_label": "try proper principal frames, then fit the pose by closest points."
@@ -13560,9 +13791,9 @@
       "label": "Keep one side of a joint with a small clearance and close its single rim.",
       "file_type": "rationale",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L137",
+      "source_location": "L147",
       "_origin": "ast",
-      "id": "pipeline_anatomy_upper_limb_rationale_137",
+      "id": "pipeline_anatomy_upper_limb_rationale_147",
       "community": 15,
       "community_name": "distal.py",
       "norm_label": "keep one side of a joint with a small clearance and close its single rim."
@@ -13571,12 +13802,78 @@
       "label": "Find the smallest axial adjustment giving adjacent digit pieces clearance.",
       "file_type": "rationale",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L231",
+      "source_location": "L241",
       "_origin": "ast",
-      "id": "pipeline_anatomy_upper_limb_rationale_231",
+      "id": "pipeline_anatomy_upper_limb_rationale_241",
       "community": 15,
       "community_name": "distal.py",
       "norm_label": "find the smallest axial adjustment giving adjacent digit pieces clearance."
+    },
+    {
+      "label": "vessels.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_vessels",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "vessels.py"
+    },
+    {
+      "label": "register()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L59",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_vessels_register",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "register()"
+    },
+    {
+      "label": "upper()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_vessels_upper",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "upper()"
+    },
+    {
+      "label": "surfaces()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_vessels_surfaces",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "surfaces()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L150",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_vessels_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "Female CT vessel surfaces. Registration and segment boundaries are approximate.",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_vessels_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "female ct vessel surfaces. registration and segment boundaries are approximate."
     },
     {
       "label": "viscera.py",
@@ -13590,10 +13887,21 @@
       "norm_label": "viscera.py"
     },
     {
+      "label": "archive_path()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera_archive_path",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "archive_path()"
+    },
+    {
       "label": "masks()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L47",
+      "source_location": "L61",
       "_origin": "ast",
       "id": "pipeline_anatomy_viscera_masks",
       "community": 15,
@@ -13604,7 +13912,7 @@
       "label": "place()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L83",
+      "source_location": "L90",
       "_origin": "ast",
       "id": "pipeline_anatomy_viscera_place",
       "community": 15,
@@ -13615,7 +13923,7 @@
       "label": "main()",
       "file_type": "code",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L127",
+      "source_location": "L134",
       "_origin": "ast",
       "id": "pipeline_anatomy_viscera_main",
       "community": 15,
@@ -13637,9 +13945,9 @@
       "label": "RAS voxels to left/up/anterior mm. Landmarks measured on HRA 1.5.",
       "file_type": "rationale",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L84",
+      "source_location": "L91",
       "_origin": "ast",
-      "id": "pipeline_anatomy_viscera_rationale_84",
+      "id": "pipeline_anatomy_viscera_rationale_91",
       "community": 15,
       "community_name": "distal.py",
       "norm_label": "ras voxels to left/up/anterior mm. landmarks measured on hra 1.5."
@@ -14275,7 +14583,7 @@
       "label": "Reading and integrity",
       "file_type": "document",
       "source_file": "app/src/anatomy/UPSTREAM.md",
-      "source_location": "L67",
+      "source_location": "L72",
       "_origin": "ast",
       "id": "app_src_anatomy_upstream_reading_and_integrity",
       "community": 90,
@@ -14385,7 +14693,7 @@
       "label": "Start the local lab",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L59",
+      "source_location": "L70",
       "_origin": "ast",
       "id": "docs_anatomy_lab_start_the_local_lab",
       "community": 90,
@@ -14396,7 +14704,7 @@
       "label": "Developer checks",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L79",
+      "source_location": "L90",
       "_origin": "ast",
       "id": "docs_anatomy_lab_developer_checks",
       "community": 90,
@@ -14407,7 +14715,7 @@
       "label": "Coverage and upstream parity",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L99",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "docs_anatomy_lab_coverage_and_upstream_parity",
       "community": 90,
@@ -14418,7 +14726,7 @@
       "label": "Provenance and publication boundary",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L144",
+      "source_location": "L155",
       "_origin": "ast",
       "id": "docs_anatomy_lab_provenance_and_publication_boundary",
       "community": 90,
@@ -14429,7 +14737,7 @@
       "label": "Acceptance evidence",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L173",
+      "source_location": "L184",
       "_origin": "ast",
       "id": "docs_anatomy_lab_acceptance_evidence",
       "community": 90,
@@ -18269,7 +18577,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p1 mesh and analytic gpu parity evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_gpu_parity"
     },
@@ -18283,7 +18591,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p2 camera and readiness evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p2_camera_and_readiness"
     },
@@ -18297,7 +18605,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0\u2013p2 source integration receipt",
       "id": "docs_plans_2026_10_21_sol_execution_record_source_integration_receipt"
     },
@@ -18381,7 +18689,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0 baseline environment and acceptance evidence",
       "id": "docs_plans_2026_10_21_sol_execution_record_p0_baseline_evidence"
     },
@@ -18395,7 +18703,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "accepted p1.1 dense-index and branch-boundary validation",
       "id": "docs_plans_2026_10_21_sol_execution_record_p1_branch_validation"
     },
@@ -18423,7 +18731,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "frozen-candidate p0/p1/p2 implementation council receipts",
       "id": "docs_plans_2026_10_21_sol_execution_record_council_receipts"
     },
@@ -18592,8 +18900,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "canvas-aware padded camera fitting",
       "id": "docs_junction_scene_workbench_camera_fitting"
     },
@@ -18650,7 +18958,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "exact-main ci and pages publication gate",
       "id": "docs_releases_v0_6_2_publication_gate"
     },
@@ -18678,7 +18986,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p1 open-junction and seeded-flow acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p1_junction_acceptance"
     },
@@ -18692,7 +19000,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p2 deterministic frame, lifecycle and framing acceptance",
       "id": "docs_plans_2026_10_19_scheduled_phases_p2_scene_acceptance"
     },
@@ -19169,8 +19477,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "shared branch graph for lumen, camera and full-extent flow",
       "id": "docs_graphics_rebuild_branch_spatial_truth"
     },
@@ -19379,8 +19687,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "camerafit.ts projected bounds and actual canvas aspect",
       "id": "docs_junction_scene_workbench_camerafit"
     },
@@ -19408,7 +19716,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "p0 reproducible synthetic baseline and resumable run record",
       "id": "docs_plans_2026_10_19_scheduled_phases_p0_baseline_and_record"
     },
@@ -19478,7 +19786,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "exact served candidate, pinned browsers and separate test surfaces",
       "id": "docs_plans_2026_10_19_scheduled_phases_verification_identity"
     },
@@ -19492,7 +19800,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "two-round evidence/coverage/risk/outcome council gate",
       "id": "docs_plans_2026_10_19_scheduled_phases_council_gate"
     },
@@ -19506,7 +19814,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "existing weekly capo cadence and one-packet run budget",
       "id": "docs_plans_2026_10_19_scheduled_phases_capo_scheduling"
     },
@@ -19520,7 +19828,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "serialized packet ownership and durable handoff",
       "id": "docs_plans_2026_10_19_scheduled_phases_packet_ownership"
     },
@@ -19575,8 +19883,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 121,
-      "community_name": "Active scene plus declared transition-neighbor loader",
+      "community": 113,
+      "community_name": "Playback, inspection and readiness interlocks",
       "norm_label": "fixture=deferred synthetic readiness test",
       "id": "docs_junction_scene_workbench_deferred_readiness_fixture"
     },
@@ -19787,8 +20095,8 @@
       "author": null,
       "contributor": null,
       "rationale": "The 524288-byte ceiling covers retained raw manifests, resident CPU/GPU geometry and outstanding stream/decode reservations; it is conservative tracked payload accounting, not measured browser RAM, allocator, canvas or driver/VRAM.",
-      "community": 23,
-      "community_name": "Proposed v0.6.2 source release",
+      "community": 156,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "524288-byte tracked aggregate payload budget",
       "id": "docs_scene_pack_workbench_tracked_payload_budget"
     },
@@ -19801,8 +20109,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 23,
-      "community_name": "Proposed v0.6.2 source release",
+      "community": 156,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "retained bytes and cpu/gpu stream/decode reservations",
       "id": "docs_scene_pack_workbench_outstanding_work_accounting"
     },
@@ -19857,8 +20165,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 156,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "retained scene and explicit retry after corrupt/missing/timed-out work",
       "id": "docs_scene_pack_workbench_retained_scene_recovery"
     },
@@ -19885,8 +20193,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 156,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "webgl-loss destruction, settled accounting and fresh-canvas retry",
       "id": "docs_scene_pack_workbench_webgl_loss_cleanup"
     },
@@ -19913,8 +20221,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 156,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "two-engine pixel, keyboard, viewport and recovery checks",
       "id": "docs_scene_pack_workbench_browser_verification"
     },
@@ -19969,8 +20277,8 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 113,
-      "community_name": "Playback, inspection and readiness interlocks",
+      "community": 156,
+      "community_name": "Retained scene and explicit retry after corrupt/missing/timed-out work",
       "norm_label": "webkit timeout-reason and loss-during-loading accounting regressions",
       "id": "docs_plans_2026_10_22_p3_execution_recovery_regressions"
     },
@@ -19984,7 +20292,7 @@
       "author": null,
       "contributor": null,
       "community": 98,
-      "community_name": "Canvas-aware padded camera fitting",
+      "community_name": "P1 open-junction and seeded-flow acceptance",
       "norm_label": "hosted ci, pages, tag and release establish publication separately",
       "id": "docs_plans_2026_10_22_p3_execution_publication_identity"
     },
@@ -27338,7 +27646,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/female-surfaces.mjs",
-      "source_location": "L76",
+      "source_location": "L97",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_female_surfaces",
@@ -27422,7 +27730,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/female-surfaces.mjs",
-      "source_location": "L65",
+      "source_location": "L86",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_female_surfaces_replacesurfaces",
@@ -28090,7 +28398,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L189",
+      "source_location": "L215",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28112,7 +28420,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L176",
+      "source_location": "L202",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28123,7 +28431,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L172",
+      "source_location": "L198",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28134,7 +28442,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L188",
+      "source_location": "L214",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28145,7 +28453,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L236",
+      "source_location": "L262",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28156,7 +28464,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L238",
+      "source_location": "L264",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28167,7 +28475,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L188",
+      "source_location": "L214",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28178,7 +28486,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L233",
+      "source_location": "L259",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28189,7 +28497,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L176",
+      "source_location": "L202",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28200,7 +28508,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L226",
+      "source_location": "L252",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28211,7 +28519,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L256",
+      "source_location": "L282",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28222,7 +28530,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L247",
+      "source_location": "L273",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28391,7 +28699,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L197",
+      "source_location": "L223",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -28403,7 +28711,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L98",
+      "source_location": "L119",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -30798,7 +31106,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L26",
+      "source_location": "L32",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -30809,7 +31117,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L32",
+      "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -30820,7 +31128,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L31",
+      "source_location": "L42",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -30831,7 +31139,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L27",
+      "source_location": "L33",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -30842,7 +31150,29 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L29",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_anatomystudy_regionstudies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_anatomystudy_selectstructure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L40",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -30853,7 +31183,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L28",
+      "source_location": "L39",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -31297,7 +31627,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L166",
+      "source_location": "L177",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31308,9 +31638,21 @@
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L185",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy_anatomystudy",
+      "target": "app_src_anatomy_anatomystudy_selectstructure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L195",
+      "source_location": "L206",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31322,7 +31664,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L139",
+      "source_location": "L150",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31334,7 +31676,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L249",
+      "source_location": "L261",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31346,7 +31688,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L267",
+      "source_location": "L287",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31358,7 +31700,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L299",
+      "source_location": "L320",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31370,7 +31712,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L44",
+      "source_location": "L55",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31382,7 +31724,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L145",
+      "source_location": "L156",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31394,7 +31736,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L228",
+      "source_location": "L240",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31406,7 +31748,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L200",
+      "source_location": "L211",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31418,7 +31760,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L198",
+      "source_location": "L209",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31430,7 +31772,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L115",
+      "source_location": "L126",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31442,7 +31784,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L335",
+      "source_location": "L357",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31454,7 +31796,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L336",
+      "source_location": "L358",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31466,7 +31808,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L309",
+      "source_location": "L330",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31478,7 +31820,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L61",
+      "source_location": "L72",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31490,7 +31832,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L315",
+      "source_location": "L336",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31502,7 +31844,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L120",
+      "source_location": "L131",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31514,7 +31856,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L309",
+      "source_location": "L330",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31526,7 +31868,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L98",
+      "source_location": "L109",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31538,7 +31880,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L94",
+      "source_location": "L105",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -31606,7 +31948,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L41",
+      "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_fittedlayers",
@@ -31617,7 +31959,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L49",
+      "source_location": "L51",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_fittedlayers",
@@ -31639,7 +31981,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L47",
+      "source_location": "L49",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_fittedlayers",
@@ -31745,7 +32087,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L47",
+      "source_location": "L49",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_fittedlayers_partsource",
@@ -32747,7 +33089,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L178",
+      "source_location": "L187",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -32838,7 +33180,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L207",
+      "source_location": "L216",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -32862,7 +33204,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L154",
+      "source_location": "L159",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -32874,7 +33216,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L221",
+      "source_location": "L230",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -46658,6 +47000,169 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles",
+      "target": "pipeline_anatomy_ct_muscles_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles",
+      "target": "pipeline_anatomy_ct_muscles_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles",
+      "target": "pipeline_anatomy_ct_muscles_segment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles",
+      "target": "pipeline_anatomy_ct_muscles_split",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L136",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles",
+      "target": "pipeline_anatomy_upper_limb_member",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_rationale_1",
+      "target": "pipeline_anatomy_ct_muscles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_segment",
+      "target": "path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L58",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_segment",
+      "target": "pipeline_anatomy_upper_limb_member",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_segment",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L155",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_main",
+      "target": "pipeline_anatomy_ct_muscles_split",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L164",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_main",
+      "target": "pipeline_anatomy_ct_muscles_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_main",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/ct_muscles.py",
+      "source_location": "L144",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_ct_muscles_main",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/distal.py",
       "source_location": "L101",
       "weight": 1.0,
@@ -46813,11 +47318,35 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic",
+      "target": "pipeline_anatomy_distal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/leg_muscle.py",
       "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_distal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
       "target": "pipeline_anatomy_distal",
       "confidence_score": 1.0
     },
@@ -46935,7 +47464,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L167",
+      "source_location": "L177",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47078,7 +47607,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L269",
+      "source_location": "L279",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_main",
@@ -47090,7 +47619,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L176",
+      "source_location": "L186",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47210,7 +47739,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L283",
+      "source_location": "L293",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_main",
@@ -47222,7 +47751,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L184",
+      "source_location": "L194",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47234,7 +47763,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L112",
+      "source_location": "L122",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_register_arm",
@@ -47246,7 +47775,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L232",
+      "source_location": "L242",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_separate",
@@ -47282,7 +47811,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L177",
+      "source_location": "L187",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47294,7 +47823,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L119",
+      "source_location": "L129",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_register_arm",
@@ -47330,7 +47859,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L208",
+      "source_location": "L218",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47389,6 +47918,54 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L87",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic_main",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L147",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_muscle_mesh",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
       "source_location": "L16",
       "weight": 1.0,
@@ -47402,11 +47979,92 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L270",
+      "source_location": "L280",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_main",
       "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic",
+      "target": "pipeline_anatomy_hepatic_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic",
+      "target": "pipeline_anatomy_hepatic_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic",
+      "target": "pipeline_anatomy_upper_limb_member",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic",
+      "target": "pipeline_anatomy_upper_limb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic_rationale_1",
+      "target": "pipeline_anatomy_hepatic",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic_main",
+      "target": "pipeline_anatomy_hepatic_portal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/hepatic.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_hepatic_portal",
+      "target": "pipeline_anatomy_upper_limb_member",
       "confidence_score": 1.0
     },
     {
@@ -47551,6 +48209,238 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_neck_archive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_neck_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L114",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_neck_muscle_mesh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_neck_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_neck_segment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck",
+      "target": "pipeline_anatomy_viscera_archive_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_rationale_1",
+      "target": "pipeline_anatomy_neck",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_neck",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_archive",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_segment",
+      "target": "pipeline_anatomy_neck_archive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_main",
+      "target": "pipeline_anatomy_neck_archive"
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_rationale_38",
+      "target": "pipeline_anatomy_neck_segment",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_segment",
+      "target": "path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_segment",
+      "target": "pipeline_anatomy_viscera_archive_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_muscle_mesh",
+      "target": "pipeline_anatomy_neck_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_rationale_83",
+      "target": "pipeline_anatomy_neck_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_neck_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_upper",
+      "target": "pipeline_anatomy_neck_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L162",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_main",
+      "target": "pipeline_anatomy_neck_muscle_mesh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/neck.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_neck_main",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/pack.py",
       "source_location": "L16",
       "weight": 1.0,
@@ -47576,7 +48466,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "pipeline/anatomy/pack.py",
-      "source_location": "L64",
+      "source_location": "L70",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_pack_build",
@@ -47677,7 +48567,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L65",
+      "source_location": "L75",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47688,7 +48578,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L254",
+      "source_location": "L264",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47699,7 +48589,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L28",
+      "source_location": "L38",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47710,7 +48600,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L164",
+      "source_location": "L174",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47721,7 +48611,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L98",
+      "source_location": "L108",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47732,7 +48622,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L136",
+      "source_location": "L146",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47743,7 +48633,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L230",
+      "source_location": "L240",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb",
@@ -47766,7 +48656,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L70",
+      "source_location": "L80",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_long_bones",
@@ -47779,7 +48669,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L58",
+      "source_location": "L68",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_member",
@@ -47789,10 +48679,10 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L29",
+      "source_location": "L39",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "pipeline_anatomy_upper_limb_rationale_29",
+      "source": "pipeline_anatomy_upper_limb_rationale_39",
       "target": "pipeline_anatomy_upper_limb_member",
       "confidence_score": 1.0
     },
@@ -47801,7 +48691,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L304",
+      "source_location": "L314",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_main",
@@ -47813,7 +48703,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L305",
+      "source_location": "L315",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_main",
@@ -47824,10 +48714,10 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L99",
+      "source_location": "L109",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "pipeline_anatomy_upper_limb_rationale_99",
+      "source": "pipeline_anatomy_upper_limb_rationale_109",
       "target": "pipeline_anatomy_upper_limb_register_arm",
       "confidence_score": 1.0
     },
@@ -47836,7 +48726,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L197",
+      "source_location": "L207",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47847,10 +48737,10 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L137",
+      "source_location": "L147",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "pipeline_anatomy_upper_limb_rationale_137",
+      "source": "pipeline_anatomy_upper_limb_rationale_147",
       "target": "pipeline_anatomy_upper_limb_section",
       "confidence_score": 1.0
     },
@@ -47859,7 +48749,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L308",
+      "source_location": "L318",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_main",
@@ -47872,7 +48762,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L167",
+      "source_location": "L177",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_upper_limb_phalanges",
@@ -47882,18 +48772,156 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/upper_limb.py",
-      "source_location": "L231",
+      "source_location": "L241",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "pipeline_anatomy_upper_limb_rationale_231",
+      "source": "pipeline_anatomy_upper_limb_rationale_241",
       "target": "pipeline_anatomy_upper_limb_separate",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L150",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_vessels_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_vessels_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_vessels_surfaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_vessels_upper",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels",
+      "target": "pipeline_anatomy_viscera_archive_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_rationale_1",
+      "target": "pipeline_anatomy_vessels",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L168",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_main",
+      "target": "pipeline_anatomy_vessels_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L168",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_main",
+      "target": "pipeline_anatomy_vessels_upper",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_main",
+      "target": "pipeline_anatomy_vessels_surfaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L142",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_surfaces",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/vessels.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_vessels_main",
+      "target": "pipeline_anatomy_viscera_archive_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L127",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera",
+      "target": "pipeline_anatomy_viscera_archive_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L134",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_viscera",
@@ -47904,7 +48932,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L47",
+      "source_location": "L61",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_viscera",
@@ -47915,7 +48943,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L83",
+      "source_location": "L90",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_viscera",
@@ -47936,9 +48964,33 @@
     {
       "relation": "calls",
       "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_archive_path",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L130",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_masks",
+      "target": "pipeline_anatomy_viscera_archive_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L137",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_viscera_main",
@@ -47951,7 +49003,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L59",
+      "source_location": "L72",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_viscera_masks",
@@ -47962,7 +49014,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L131",
+      "source_location": "L138",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_anatomy_viscera_main",
@@ -47973,10 +49025,10 @@
       "relation": "rationale_for",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/anatomy/viscera.py",
-      "source_location": "L84",
+      "source_location": "L91",
       "weight": 1.0,
       "_origin": "ast",
-      "source": "pipeline_anatomy_viscera_rationale_84",
+      "source": "pipeline_anatomy_viscera_rationale_91",
       "target": "pipeline_anatomy_viscera_place",
       "confidence_score": 1.0
     },
@@ -48873,7 +49925,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/UPSTREAM.md",
-      "source_location": "L65",
+      "source_location": "L70",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_upstream",
@@ -48884,7 +49936,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L157",
+      "source_location": "L168",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -48917,7 +49969,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/UPSTREAM.md",
-      "source_location": "L67",
+      "source_location": "L72",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_upstream_human_atlas_adaptation",
@@ -48994,7 +50046,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L175",
+      "source_location": "L186",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -49005,7 +50057,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L56",
+      "source_location": "L67",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -49016,7 +50068,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L176",
+      "source_location": "L187",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -49027,7 +50079,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L51",
+      "source_location": "L62",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -49038,7 +50090,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L173",
+      "source_location": "L184",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -49049,7 +50101,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L99",
+      "source_location": "L110",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -49060,7 +50112,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L79",
+      "source_location": "L90",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -49082,7 +50134,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L144",
+      "source_location": "L155",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -49093,7 +50145,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L59",
+      "source_location": "L70",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -54637,5 +55689,5 @@
       "source_file": "docs/plans/2026-10-19-scheduled-phases.md"
     }
   ],
-  "built_at_commit": "6021aacb8fa9675adce8d1aa5adac93eb85ec101"
+  "built_at_commit": "9bbffee349f8621f468c525ecf095ec744df80cf"
 }

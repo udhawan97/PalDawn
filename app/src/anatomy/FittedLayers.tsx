@@ -36,6 +36,8 @@ const sources = {
   vienna: 'Female CT · Vienna',
   denver: 'Visible Human Female · Denver',
   ct: 'Female CT · TotalSegmentator',
+  'ct-neck': 'Female CT · TotalSegmentator neck',
+  hvm: 'Female CT · Hepatic Vessel Map',
 }
 
 export function fullCoverage(atlas: Atlas | null) {
@@ -53,6 +55,10 @@ export function groupSource(parts: Part[]) {
     const { graft } = parts[0]
     label = graft ? sources[graft] : 'HRA female v1.5'
   }
-  const splitDigits = parts.some(p => p.graft === 'bonehub' && p.sourcePart?.startsWith('PHALANGE_HAND_'))
-  return splitDigits ? label + ' · Estimated finger joint boundaries' : label
+  if (grafts.size === 1 && parts.every(p => p.sourcePart?.startsWith('MuscleMap'))) label += ' · MuscleMap'
+  if (parts.some(p => p.sourcePart?.startsWith('PHALANGE_HAND_'))) label += ' · Estimated finger joint boundaries'
+  if (grafts.has('hvm')) label += ' · Estimated portal branches'
+  if (parts.some(p => p.sourcePart?.startsWith('MuscleMap') && p.sourcePart.includes('estimated'))) label += ' · Estimated deltoid boundaries'
+  if (parts.some(p => p.graft === 'ct' && /^(aorta|iliac_)/.test(p.sourcePart ?? ''))) label += ' · Estimated vessel boundaries'
+  return label
 }

@@ -49,18 +49,23 @@ ImliStack fitted bones to HRA landmarks, then used nearby bone transforms
 to position soft tissues. These placements are approximations derived from
 a male reference. They provide no additional female scan evidence.
 
-PalDawn filters 41 overlapping or uncertain pieces and replaces 200 of the
+PalDawn filters 41 overlapping or uncertain pieces and replaces 245 of the
 1,605 remaining meshes with [female-source geometry](../../../pipeline/anatomy/CREDITS.md).
 Reusing the keys preserves saved selections. The viewer removes the extraneous
 ring finger bone FJ3317 from the left little finger group FMA60328 on both models.
-The upstream files and the ring finger group are unchanged. The prefix
+The viewer also removes unrelated foot arteries from the two iliac groups
+FMA14764 and FMA18805. The female pack assigns four additional pairs of muscles
+to the muscle system, adds four regional studies and gives the main left
+external iliac vein its own card. The original group FMA18886 still includes
+three fitted pieces and remains exclusive to Full. The upstream files and the
+ring finger group are unchanged. The prefix
 `G_FJ` identifies a display key. Read `graft` and `sourcePart` for the actual
 geometry source. Mixed groups show a breakdown in the study panel.
 
-The default `atlas-female-fitted.json` includes 2,493 meshes and 3,491 concepts.
-The 1,405 remaining male fits are packed into separate buffers. The
-`atlas-female-only.json` inventory uses the first 13 buffers, including 888
-original HRA meshes and 200 female additions. It retains only the 1,433
+The default `atlas-female-fitted.json` includes 2,493 meshes and 3,496 concepts.
+The 1,360 remaining male fits are packed into separate buffers. The
+`atlas-female-only.json` inventory uses the first 14 buffers, including 888
+original HRA meshes and 245 female additions. It retains only the 1,501
 complete groups. Original HRA uses the same ten source buffers as before.
 The [conversion guide](../../../pipeline/anatomy/README.md) describes regeneration.
 

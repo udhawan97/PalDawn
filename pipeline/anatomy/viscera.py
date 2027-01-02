@@ -10,7 +10,6 @@ reference. The alignment is approximate and is not for clinical measurements.
 import json
 from gzip import decompress
 from hashlib import sha256
-from io import BytesIO
 from pathlib import Path
 from urllib.request import urlopen
 from zipfile import ZipFile
@@ -44,6 +43,21 @@ MASKS = {
 }
 
 
+def archive_path():
+    path = OUT / "ct/s1380.zip"
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with urlopen(URL, timeout=90) as response:
+            raw = response.read()
+    else:
+        raw = path.read_bytes()
+    if sha256(raw).hexdigest() != "081e81cabe1c6ecf8aa466f81ebb0f791701649003ade1eaff0a0d8c384f4afe":
+        raise ValueError("Unexpected PyVista archive")
+    if not path.exists():
+        path.write_bytes(raw)
+    return path
+
+
 def masks():
     archive = None
     for name, (_, digest) in MASKS.items():
@@ -53,14 +67,7 @@ def masks():
             data = path.read_bytes()
         else:
             if archive is None:
-                with urlopen(URL, timeout=90) as response:
-                    raw = response.read()
-                if (
-                    sha256(raw).hexdigest()
-                    != "081e81cabe1c6ecf8aa466f81ebb0f791701649003ade1eaff0a0d8c384f4afe"
-                ):
-                    raise ValueError("Unexpected PyVista archive")
-                archive = ZipFile(BytesIO(raw))
+                archive = ZipFile(archive_path())
             data = archive.read(member)
         if sha256(data).hexdigest() != digest:
             raise ValueError(f"Unexpected segmentation {name}")

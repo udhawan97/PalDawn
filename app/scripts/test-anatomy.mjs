@@ -14,7 +14,7 @@ const bundled = await build({ configFile: false, logLevel: 'silent', build: { wr
 const code = (Array.isArray(bundled) ? bundled[0] : bundled).output.find(o => o.type === 'chunk').code
 const { relatedLessons, studyId, searchStructures, ORGAN_ANCHORS, SYSTEM_READING } = await import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'))
 const base = resolve('../output/anatomy/models')
-for (const [file, meshCount, conceptCount] of [['atlas.json', 2234, 3432], ['atlas-female.json', 888, 1073], ['atlas-female-only.json', 1088, 1433], ['atlas-female-fitted.json', 2493, 3491]]) {
+for (const [file, meshCount, conceptCount] of [['atlas.json', 2234, 3432], ['atlas-female.json', 888, 1073], ['atlas-female-only.json', 1133, 1501], ['atlas-female-fitted.json', 2493, 3496]]) {
 const atlas = JSON.parse(readFileSync(resolve(base, file)))
 assert.equal(atlas.parts.length, meshCount); assert.equal(atlas.concepts.length, conceptCount)
 const ids = new Set(atlas.parts.map(p => p.id)), parts = new Map(atlas.parts.map(p => [p.id, p]))
@@ -35,6 +35,13 @@ if (file !== 'atlas.json') {
 for (const part of atlas.parts) assert.ok(concepts.get(studyId(part))?.elements.includes(part.id), 'Unreachable study card ' + part.id)
 if (file !== 'atlas-female.json') {
   const display = applyAtlasLabels(structuredClone(atlas))
+  if (file !== 'atlas-female-only.json') {
+    for (const id of ['FMA14764','FMA18805']) {
+      const vessels = display.concepts.find(c => c.id === id).elements
+      assert.equal(vessels.length, 2)
+      assert.ok(vessels.every(key => parts.get(key).name.includes('iliac artery')))
+    }
+  }
   for (const [id, finger] of [['FMA60328', 'left little finger'], ['FMA60330', 'left ring finger']]) {
     const bones = display.concepts.find(c => c.id === id).elements
     assert.equal(bones.length, 3)
@@ -45,14 +52,28 @@ if (file === 'atlas-female-only.json') {
   const full = JSON.parse(readFileSync(resolve(base, 'atlas-female-fitted.json')))
   assert.deepEqual(atlas.parts, full.parts.filter(p => p.graft !== 'bp3d-male'))
   assert.deepEqual(atlas.concepts, full.concepts.filter(c => c.elements.every(id => ids.has(id))))
-  assert.deepEqual(atlas.chunks, full.chunks.slice(0, 13))
+  assert.deepEqual(atlas.chunks, full.chunks.slice(0, 14))
   assert.ok(full.parts.every(p => (p.graft === 'bp3d-male') === (p.chunk >= atlas.chunks.length)))
   assert.ok(!concepts.has('FMA7480'), 'Do not offer an incomplete rib cage')
-  for (const [source, count] of Object.entries({ denver: 74, bonehub: 107, utah: 2, vienna: 4, ct: 4, 'hra-1.10': 9 })) {
+  for (const [source, count] of Object.entries({ denver: 74, bonehub: 107, utah: 2, vienna: 18, ct: 16, hvm: 6, 'ct-neck': 13, 'hra-1.10': 9 })) {
     const pieces = atlas.parts.filter(p => p.graft === source)
     assert.equal(pieces.length, count)
     assert.ok(pieces.every(p => p.sourcePart))
   }
+  for (const [id, count] of [['neck',18], ['shoulder',8], ['portal',9], ['iliac',9]]) {
+    const elements = concepts.get('Region:' + id).elements
+    assert.equal(new Set(elements).size, count)
+    assert.ok(elements.every(key => ids.has(key) && parts.get(key).graft !== 'bp3d-male'))
+  }
+  const newMuscles = atlas.parts.filter(p => p.sourcePart?.startsWith('MuscleMap') || p.graft === 'ct-neck' && p.system === 'muscular')
+  assert.equal(newMuscles.length, 26)
+  assert.ok(newMuscles.every(p => p.system === 'muscular'))
+  assert.equal(newMuscles.filter(p => p.sourcePart.includes('estimated')).length, 6)
+  const newVessels = atlas.parts.filter(p => ['ct','ct-neck','hvm'].includes(p.graft) && ['arterial','venous'].includes(p.system))
+  assert.equal(newVessels.length, 19)
+  assert.ok(newVessels.every(p => p.indexCount > 1500))
+  assert.ok(!concepts.has('FMA18886'))
+  assert.deepEqual(concepts.get('PalDawn:iliac-vein-left').elements, ['G_FJ3484'])
   const fingers = atlas.parts.filter(p => p.sourcePart?.startsWith('PHALANGE_HAND_'))
   assert.equal(new Set(fingers.map(p => p.sourcePart)).size, 28)
   for (const piece of fingers) {
@@ -73,10 +94,10 @@ if (file === 'atlas-female-fitted.json') {
   assert.deepEqual(atlas.chunks.slice(0, native.chunks.length), native.chunks)
   const added = atlas.parts.slice(native.parts.length)
   assert.equal(added.length, 1605)
-  assert.equal(added.filter(p => p.graft === 'bp3d-male').length, 1405)
+  assert.equal(added.filter(p => p.graft === 'bp3d-male').length, 1360)
   assert.ok(added.every(p => p.graft && !['pregnancy','reproductive','urinary'].includes(p.system)))
-  assert.equal(atlas.parts.filter(p => p.system === 'muscular').length, 389)
-  assert.equal(atlas.parts.filter(p => p.system === 'skeletal').length, 336)
+  assert.equal(atlas.parts.filter(p => p.system === 'muscular').length, 397)
+  assert.equal(atlas.parts.filter(p => p.system === 'skeletal').length, 328)
   assert.equal(atlas.parts.filter(p => p.system === 'pregnancy').length, 8)
   assert.ok(!ids.has('G_FJ2041') && !ids.has('G_FJ2044'))
   assert.equal(relatedLessons(atlas, concepts.get('FMA34682')).length, 0)
@@ -106,7 +127,12 @@ for (const p of atlas.parts) {
     }
     assert.deepEqual([lo, hi], p.bounds)
     assert.ok(normals.some(n => n !== 0))
-    if (p.graft !== 'bp3d-male' && /^(Left|Right) /i.test(p.name)) {
+    if (p.id === 'G_FJ3482') {
+      // The left brachiocephalic vein crosses to the right to join the superior vena cava.
+      assert.equal(p.sourcePart, 'brachiocephalic_vein_left')
+      const xAt = level => positions.filter((_, i) => i % 3 === 0 && Math.abs(positions[i+1] - level) < .003)
+      assert.ok(Math.max(...xAt(lo[1])) < 0 && Math.min(...xAt(hi[1])) > 0)
+    } else if (p.graft !== 'bp3d-male' && /^(Left|Right) /i.test(p.name)) {
       assert.equal(lo[0]+hi[0] > 0, /^Left /i.test(p.name), p.name)
     }
   }
