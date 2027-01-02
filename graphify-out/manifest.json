@@ -35,7 +35,7 @@
     "semantic_hash": "320c821fd038cc4496453e90afeb01ce"
   },
   "app/third-party-license-inventory.json": {
-    "mtime": 1798873195.3562117,
+    "mtime": 1798880401.3349965,
     "ast_hash": "45cb9790206caa03a98d9eff7158aab4",
     "semantic_hash": ""
   },
@@ -945,8 +945,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/AnatomyStudy.tsx": {
-    "mtime": 1798880122.4598045,
-    "ast_hash": "3197b60457c77ca2d95ec0cfd24ef4db",
+    "mtime": 1798880421.756586,
+    "ast_hash": "f540563369e6aa5809cf310fee548bc8",
     "semantic_hash": ""
   },
   "app/src/anatomy/agent-tools.ts": {
@@ -1095,8 +1095,8 @@
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1798879575.6691084,
-    "ast_hash": "506d85446645887053352c205816da8e",
+    "mtime": 1798880421.756776,
+    "ast_hash": "ee9f8eba58ec537496dcca3c714b62bf",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {

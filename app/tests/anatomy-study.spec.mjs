@@ -513,7 +513,9 @@ test('fitted structures have their own study cards without changing HRA membersh
   await expect(page.locator('.study-count')).toContainText('1,054 source meshes')
   for (const [code, origin] of [['FMA22552', 'Denver'], ['FMA7987', 'BoneHub'], ['FMA7148', 'TotalSegmentator'], ['FMA7486', 'HRA female v1.10']]) {
     await field.fill(code)
+    await expect(field).toHaveValue(code)
     await page.locator('.study-results button').filter({ hasText: code }).click()
+    await expect(page.getByRole('complementary', { name: 'Structure study' }).getByRole('heading', { level: 2 })).toBeFocused()
     await expect(page.locator('.study-meta')).toContainText(origin)
   }
   await sources.selectOption('hra')

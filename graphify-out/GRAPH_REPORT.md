@@ -1,16 +1,16 @@
 # Graph Report - PalDawn  (2027-01-02)
 
 ## Corpus Check
-- 282 files · ~420,565 words
+- 282 files · ~420,610 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1771 nodes · 2967 edges · 153 communities (128 shown, 25 thin omitted)
+- 1771 nodes · 2967 edges · 152 communities (127 shown, 25 thin omitted)
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 130 edges (avg confidence: 0.84)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1401b118`
+- Built from commit: `8e612c80`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -98,7 +98,7 @@
 - PalDawn v0.5.0 — Study Navigation
 - PalDawn v0.6.0 — Clear Routes
 - PalDawn v0.5.1 — Recovery Integrity
-- P1 open-junction and seeded-flow acceptance
+- Canvas-aware padded camera fitting
 - test-study-continuity.mjs
 - BodyPartId
 - review-atlas-safety.spec.mjs
@@ -138,7 +138,6 @@
 - Qualified medical-content review
 - R6 software, provenance and qualified publication acceptance
 - Source-first educational study companion
-- Retained scene and explicit retry after corrupt/missing/timed-out work
 - ResearchDesk.tsx
 - value
 
@@ -174,7 +173,7 @@
 - **Source release retains independent adoption and target-surface gates** — docs_releases_v0_6_2_source_release, docs_releases_v0_6_2_publication_gate, docs_junction_scene_workbench_release_holds, readme_distribution_boundary [INFERRED 0.95]
 - **Coverage, provenance and stage packs prepare future cardiovascular candidate** — docs_graphics_rebuild_asset_coverage_ledger, docs_graphics_rebuild_deterministic_asset_pipeline, docs_plans_2026_10_19_scheduled_phases_p3_scene_pack_integrity, docs_plans_2026_10_19_scheduled_phases_p4_candidate_journey [INFERRED 0.95]
 
-## Communities (153 total, 25 thin omitted)
+## Communities (152 total, 25 thin omitted)
 
 ### Community 0 - "PalDawn Project Plan"
 Cohesion: 0.06
@@ -253,8 +252,8 @@ Cohesion: 0.22
 Nodes (14): diseaseById(), atlasHash(), AtlasRoute, AtlasRouteParseResult, parseAtlasHash(), AtlasCloseOptions, AtlasFocusReturn, AtlasHistorySnapshot (+6 more)
 
 ### Community 23 - "Proposed v0.6.2 source release"
-Cohesion: 0.21
-Nodes (12): Source-only release and optional browser installation, R4 complete cinematic storyboard and recovery, Proposed resolveAnatomyFrame complete-frame resolver, Shared playback and unobscured camera-fit requirements, Inside shot at 8 seconds, Junction shot at 4 seconds, Overview shot at 0 seconds, Shared teaching-time scene frame (+4 more)
+Cohesion: 0.18
+Nodes (14): Source-only release and optional browser installation, R4 complete cinematic storyboard and recovery, Proposed resolveAnatomyFrame complete-frame resolver, Shared playback and unobscured camera-fit requirements, Inside shot at 8 seconds, Junction shot at 4 seconds, Overview shot at 0 seconds, Shared teaching-time scene frame (+6 more)
 
 ### Community 24 - "PalDawn living-instrument brand system"
 Cohesion: 0.13
@@ -476,9 +475,9 @@ Nodes (5): A Home that explains where each route goes, Boundaries, Connected stu
 Cohesion: 0.40
 Nodes (4): Boundaries, Delivery, Fixed, PalDawn v0.5.1 — Recovery Integrity
 
-### Community 98 - "P1 open-junction and seeded-flow acceptance"
-Cohesion: 0.16
-Nodes (15): Existing WEEKLY CAPO cadence and one-packet run budget, Two-round Evidence/Coverage/Risk/Outcome council gate, P0 reproducible synthetic baseline and resumable run record, P1 open-junction and seeded-flow acceptance, P2 deterministic frame, lifecycle and framing acceptance, Serialized packet ownership and durable handoff, Exact served candidate, pinned browsers and separate test surfaces, Frozen-candidate P0/P1/P2 implementation council receipts (+7 more)
+### Community 98 - "Canvas-aware padded camera fitting"
+Cohesion: 0.13
+Nodes (18): Shared branch graph for lumen, camera and full-extent flow, Canvas-aware padded camera fitting, cameraFit.ts projected bounds and actual canvas aspect, Existing WEEKLY CAPO cadence and one-packet run budget, Two-round Evidence/Coverage/Risk/Outcome council gate, P0 reproducible synthetic baseline and resumable run record, P1 open-junction and seeded-flow acceptance, P2 deterministic frame, lifecycle and framing acceptance (+10 more)
 
 ### Community 100 - "BodyPartId"
 Cohesion: 0.27
@@ -497,8 +496,8 @@ Cohesion: 0.33
 Nodes (5): Atlas Study Desk, Body-system view, Evidence view, Study view, Verification boundary
 
 ### Community 113 - "Playback, inspection and readiness interlocks"
-Cohesion: 0.22
-Nodes (11): Shared branch graph for lumen, camera and full-extent flow, Bounded graphics module responsibilities, Canvas-aware padded camera fitting, cameraFit.ts projected bounds and actual canvas aspect, fixture=deferred synthetic readiness test, JunctionWorkbench.tsx resources, events and controls, playback.ts lifecycle and request-token interlocks, Playback, inspection and readiness interlocks (+3 more)
+Cohesion: 0.27
+Nodes (11): Bounded graphics module responsibilities, JunctionWorkbench.tsx resources, events and controls, playback.ts lifecycle and request-token interlocks, Playback, inspection and readiness interlocks, Selected-frame renderer retry and text continuation, Text mode retains captions, sources and scene notes, WebKit timeout-reason and loss-during-loading accounting regressions, Two-engine pixel, keyboard, viewport and recovery checks (+3 more)
 
 ### Community 116 - "Atlas Wayfinder authored-route discovery"
 Cohesion: 0.67
@@ -518,7 +517,7 @@ Nodes (4): dist, types, verifyReopen(), waitForController()
 
 ### Community 121 - "Active scene plus declared transition-neighbor loader"
 Cohesion: 0.15
-Nodes (17): Proposed v0.6.2 Connected Scene Engineering, Progressive anatomical depth, Stage-specific packs, bounded residency and readable fallback, P3 manifest, bounded loader and asset-review contract, Active scene plus declared transition-neighbor loader, App >=0.6.2 <0.7.0, arbitrary units and right-handed Y-up, Real-geometry stream/stale/timeout/rollback/disposal checks, DiseasePackProposal planning/publication boundary (+9 more)
+Nodes (18): Proposed v0.6.2 Connected Scene Engineering, Progressive anatomical depth, Stage-specific packs, bounded residency and readable fallback, fixture=deferred synthetic readiness test, P3 manifest, bounded loader and asset-review contract, Active scene plus declared transition-neighbor loader, App >=0.6.2 <0.7.0, arbitrary units and right-handed Y-up, Real-geometry stream/stale/timeout/rollback/disposal checks (+10 more)
 
 ### Community 122 - "Pull Request Quality Gate"
 Cohesion: 0.67
@@ -567,10 +566,6 @@ Nodes (7): AlveoliStudy, OrganPlate(), plateOrgans, plates, Brain(), Kidneys(), 
 ### Community 139 - "getPwaInstallState"
 Cohesion: 0.67
 Nodes (3): getPwaInstallState(), isStandalone(), requestPwaInstall()
-
-### Community 149 - "Retained scene and explicit retry after corrupt/missing/timed-out work"
-Cohesion: 0.47
-Nodes (6): WebKit timeout-reason and loss-during-loading accounting regressions, Two-engine pixel, keyboard, viewport and recovery checks, Retained bytes and CPU/GPU stream/decode reservations, Retained scene and explicit retry after corrupt/missing/timed-out work, 524288-byte tracked aggregate payload budget, WebGL-loss destruction, settled accounting and fresh-canvas retry
 
 ### Community 150 - "ResearchDesk.tsx"
 Cohesion: 0.29

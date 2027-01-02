@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { DEFAULT_VISIBLE, SYSTEMS, type Atlas, type Concept, type SceneState, type SystemId, type View } from './anatomy'
 import { ORGAN_ANCHORS, studyId, relatedLessons, searchStructures, SYSTEM_READING } from './studyLinks'
 import { FittedLayers, groupSource, partSource, useReferenceFile } from './FittedLayers'
@@ -84,6 +84,13 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
   const queue = studyData.queue
   const [researchFocus, setResearchFocus] = useState(false)
   const title = useRef<HTMLHeadingElement>(null)
+  const focusChoice = useRef(false)
+  // Focus as the chosen card mounts. A later animation frame can steal the next search.
+  useLayoutEffect(() => {
+    if (!focusChoice.current) return
+    focusChoice.current = false
+    title.current?.focus()
+  })
   const reducedMotion = useSettings(s => s.reducedMotion)
   const deferred = useDeferredValue(query)
   useEffect(() => { sessions[sex] = { state, chosen, query }; lastSex = sex }, [sex, state, chosen, query])
@@ -169,10 +176,10 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
   }, [attempt, requestedBodyPart, requestedConcept, sex, layers.file])
   const parts = useMemo(() => new Map(atlas?.parts.map(p => [p.id, p])), [atlas])
   const choose = useCallback((concept: Concept) => {
+    focusChoice.current = true
     setTour(false); setConditionQuery(''); setBridgeStatus(''); setChosen(concept); setQuiz(false); setRevealed(false); setTab('study')
     setState(s => ({ ...s, selected: concept.elements, explode: 0, cutaway: 0, rotate: false }))
     updateStudy(current => ({ ...current, lastSelection: { ...current.lastSelection, [sex]: concept.id } }), 'Last selected structure saved in this browser.')
-    requestAnimationFrame(() => title.current?.focus())
   }, [sex, updateStudy])
   useEffect(() => { if (atlas) return registerAtlasTools(atlas, choose) }, [atlas, choose])
   const choosePart = useCallback((id: string) => {
