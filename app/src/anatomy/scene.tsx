@@ -8,6 +8,7 @@ import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.j
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {createExplosionLayout} from './explosion-layout';
 import {decodeModelResponse} from './model-download';
+import {FramePacing} from './frame-pacing';
 import {PointerTap} from './pointer-tap';
 import {SYSTEMS,type Atlas,type SceneState} from './anatomy';
 interface Props {atlas:Atlas;state:SceneState;onSelect:(id:string)=>void;onProgress:(n:number)=>void;onError:(s:string)=>void}
@@ -146,9 +147,12 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
   // The fitted abdominal wall intersects native viscera. Reveal those interiors
   // on separation, dissection, selection, or when muscles are switched off.
   const interior=atlas.parts.map(p=>fitted&&['digestive','lymphatic','urinary'].includes(p.system));
+  const pacing=new FramePacing(renderer.getContext() as WebGL2RenderingContext);
   let previous=performance.now(),lastExtent=-1;
   const animate=()=>{
-   if(disposed)return;frame=requestAnimationFrame(animate);if(document.hidden){previous=performance.now();return;}const now=performance.now(),dt=(now-previous)/1000,s=latest.current;previous=now;
+   if(disposed)return;frame=requestAnimationFrame(animate);if(document.hidden){previous=performance.now();return;}const now=performance.now();
+   if(!pacing.ready(now))return;
+   const dt=(now-previous)/1000,s=latest.current;previous=now;
    if(lastCut!==(s.cutaway??0)){lastCut=s.cutaway??0;clipPlane.constant=T.MathUtils.lerp(front+.01,back-.01,lastCut);renderer.clippingPlanes=lastCut>0?[clipPlane]:[];renderer.shadowMap.needsUpdate=true;dirty=true;}
    if(lastQuality!==s.quality){const high=s.quality==='high';renderer.setPixelRatio(Math.min(devicePixelRatio,high?2.5:1.25));renderer.shadowMap.enabled=high;renderer.shadowMap.needsUpdate=high;lastQuality=s.quality??'';dirty=true;}
    if(framing){const t=1-Math.exp(-dt*7);camera.position.lerp(cameraGoal,t);controls.target.lerp(targetGoal,t);if(camera.position.distanceTo(cameraGoal)<.0002&&controls.target.distanceTo(targetGoal)<.0002){camera.position.copy(cameraGoal);controls.target.copy(targetGoal);framing=false;}dirty=true;}
@@ -189,7 +193,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
     partTexture.needsUpdate=true;markerGeometry.attributes.position.needsUpdate=true;lastState=s;lastExtent=amount;dirty=true;
    }
    const opacity=(s.surfaceOpacity??(fitted&&fadeShell?0:.1))*(fadeShell?Math.max(0,1-amount/.45):1);
-   if(surface.opacity!==opacity){surface.opacity=opacity;dirty=true;}
+   if(surface.opacity!==opacity){surface.opacity=opacity;surface.visible=opacity>0;dirty=true;}
    if(s.view!==lastView||s.reset!==lastReset){fit(s.view,amount);lastView=s.view;lastReset=s.reset;}
    if(moving&&!s.isolate)fit(amount>.5?'front':s.view,Math.max(0,(amount-.3)/.7));
    const isolateKey=s.isolate?s.selected.join(',')+':'+s.view+':'+s.reset+':'+s.inspectorOpen+':'+camera.aspect:'';
@@ -199,8 +203,8 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
     }else if(lastIsolate){camera.clearViewOffset();fit(s.view,amount);}
     lastIsolate=isolateKey;
    }
-   controls.enableRotate=amount<.8;controls.mouseButtons.LEFT=amount<.8?T.MOUSE.ROTATE:T.MOUSE.PAN;controls.touches.ONE=amount<.8?T.TOUCH.ROTATE:T.TOUCH.PAN;ground.visible=platform.visible=ring.visible=innerRing.visible=amount<.5&&!s.isolate;markers.visible=amount>.75;controls.autoRotate=!framing&&s.rotate&&!s.reducedMotion&&amount<.4;controls.autoRotateSpeed=.65;controls.update();if(controls.autoRotate)dirty=true;
-   if(dirty){renderer.render(scene,camera);targets=[];if(amount>.45){atlas.parts.forEach((p,i)=>{if(!selectable(i))return;let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;for(let corner=0;corner<8;corner++){projected.set(p.bounds[(corner&1)?1:0][0]+data[i*4],p.bounds[(corner&2)?1:0][1]+data[i*4+1],p.bounds[(corner&4)?1:0][2]+data[i*4+2]).project(camera);const x=(projected.x+1)*el.clientWidth/2,y=(1-projected.y)*el.clientHeight/2;left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);}projected.copy(centers[i]).add(new T.Vector3(data[i*4],data[i*4+1],data[i*4+2])).project(camera);if(projected.z< -1||projected.z>1)return;targets.push({index:i,x:(projected.x+1)*el.clientWidth/2,y:(1-projected.y)*el.clientHeight/2,left,right,top,bottom});});}dirty=false;}
+   controls.enableRotate=amount<.8;controls.mouseButtons.LEFT=amount<.8?T.MOUSE.ROTATE:T.MOUSE.PAN;controls.touches.ONE=amount<.8?T.TOUCH.ROTATE:T.TOUCH.PAN;ground.visible=platform.visible=ring.visible=innerRing.visible=amount<.5&&!s.isolate;markers.visible=amount>.75;controls.autoRotate=!framing&&s.rotate&&!s.reducedMotion&&amount<.4;controls.autoRotateSpeed=.65;controls.update(Math.min(dt,.2));if(controls.autoRotate)dirty=true;
+   if(dirty){renderer.render(scene,camera);pacing.submitted(now);targets=[];if(amount>.45){atlas.parts.forEach((p,i)=>{if(!selectable(i))return;let left=Infinity,right=-Infinity,top=Infinity,bottom=-Infinity;for(let corner=0;corner<8;corner++){projected.set(p.bounds[(corner&1)?1:0][0]+data[i*4],p.bounds[(corner&2)?1:0][1]+data[i*4+1],p.bounds[(corner&4)?1:0][2]+data[i*4+2]).project(camera);const x=(projected.x+1)*el.clientWidth/2,y=(1-projected.y)*el.clientHeight/2;left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y);}projected.copy(centers[i]).add(new T.Vector3(data[i*4],data[i*4+1],data[i*4+2])).project(camera);if(projected.z< -1||projected.z>1)return;targets.push({index:i,x:(projected.x+1)*el.clientWidth/2,y:(1-projected.y)*el.clientHeight/2,left,right,top,bottom});});}dirty=false;}
 
    if(!ready){ready=true;renderer.domElement.style.visibility='';onProgress(100);}
   };
@@ -214,7 +218,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
    }catch(e){if(!disposed)onError(e instanceof Error?e.message:'Could not load the anatomy.');}
   })();
   const contextLost=(e:Event)=>{e.preventDefault();onError('The 3D session was paused by your device. Reload to continue.');};renderer.domElement.addEventListener('webglcontextlost',contextLost);
-  return()=>{disposed=true;abort.abort();cancelAnimationFrame(frame);observer.disconnect();controls.dispose();geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());scene.traverse(o=>{if(o instanceof T.Mesh&&!geometries.includes(o.geometry)){o.geometry.dispose();const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose());}});env.dispose();finish.dispose();partTexture.dispose();selectionTexture.dispose();markerGeometry.dispose();markerMaterial.dispose();hover.remove();renderer.dispose();renderer.domElement.remove();};
+  return()=>{disposed=true;abort.abort();cancelAnimationFrame(frame);pacing.dispose();observer.disconnect();controls.dispose();geometries.forEach(g=>g.dispose());materials.forEach(m=>m.dispose());scene.traverse(o=>{if(o instanceof T.Mesh&&!geometries.includes(o.geometry)){o.geometry.dispose();const ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(m=>m.dispose());}});env.dispose();finish.dispose();partTexture.dispose();selectionTexture.dispose();markerGeometry.dispose();markerMaterial.dispose();hover.remove();renderer.dispose();renderer.domElement.remove();};
  },[atlas]);
  return <div className="scene" ref={host}/>;
 }

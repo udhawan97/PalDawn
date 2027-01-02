@@ -940,8 +940,8 @@
     "semantic_hash": ""
   },
   "app/scripts/test-anatomy.mjs": {
-    "mtime": 1798873444.051661,
-    "ast_hash": "493ece9bd82584949dbe43597a206703",
+    "mtime": 1798874391.7470162,
+    "ast_hash": "ddab5f0c9737d3a88b6342ca133a612a",
     "semantic_hash": ""
   },
   "app/src/anatomy/AnatomyStudy.tsx": {
@@ -975,8 +975,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/scene.tsx": {
-    "mtime": 1798873168.5202532,
-    "ast_hash": "d9da35fe8758fbbd44c03a7ce3178926",
+    "mtime": 1798874391.746853,
+    "ast_hash": "915693df71278bca9a3455b9e826e7e2",
     "semantic_hash": ""
   },
   "app/src/anatomy/studyLinks.ts": {
@@ -1492,6 +1492,11 @@
   "pipeline/provenance/records/body-atlas--fitted-layers--e7c3f24.json": {
     "mtime": 1798873475.614758,
     "ast_hash": "70eac161c72a96a4d93a536f9b96c2f4",
+    "semantic_hash": ""
+  },
+  "app/src/anatomy/frame-pacing.ts": {
+    "mtime": 1798874411.1927204,
+    "ast_hash": "de752b1bcfdf9a7e23b6c545c8ead53b",
     "semantic_hash": ""
   }
 }

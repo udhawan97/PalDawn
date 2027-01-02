@@ -3,6 +3,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { gzipSync } from 'node:zlib'
 import { createExplosionLayout } from '../src/anatomy/explosion-layout.ts'
+import { FramePacing } from '../src/anatomy/frame-pacing.ts'
 import { PointerTap } from '../src/anatomy/pointer-tap.ts'
 import { atlasTools } from '../src/anatomy/agent-tools.ts'
 import { decodeModelResponse } from '../src/anatomy/model-download.ts'
@@ -81,6 +82,25 @@ for (const group of [atlas.parts, ...SYSTEMS.map(s => atlas.parts.filter(p => p.
     for (let j = i + 1; j < cells.length; j++) { const b = cells[j]; assert.ok(Math.abs(a.x-b.x) >= (a.width+b.width)/2-1e-8 || Math.abs(a.y-b.y) >= (a.height+b.height)/2-1e-8) }
   }
 }
+// A busy GPU does not queue another frame or block control input.
+let busy = true, deleted = 0
+const pacing = new FramePacing({
+  TIMEOUT_EXPIRED: 1, fenceSync: () => ({}), deleteSync: () => deleted++,
+  clientWaitSync: (_, flags, timeout) => { assert.equal(flags + timeout, 0); return busy ? 1 : 2 },
+})
+assert.ok(pacing.ready(0))
+pacing.submitted(0)
+assert.ok(!pacing.ready(16))
+busy = false
+assert.ok(pacing.ready(32))
+pacing.submitted(32)
+assert.ok(!pacing.ready(1032))
+assert.ok(!pacing.ready(1048))
+assert.ok(pacing.ready(1532))
+pacing.submitted(1532)
+pacing.dispose()
+assert.equal(deleted, 3)
+
 const tap = new PointerTap()
 tap.down(1, 10, 10, 5); assert.equal(tap.up(1, 12, 11), true)
 tap.down(1, 10, 10, 5); tap.move(1, 40, 10); assert.equal(tap.up(1, 10, 10), false)
