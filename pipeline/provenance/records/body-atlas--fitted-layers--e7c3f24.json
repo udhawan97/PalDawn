@@ -29,8 +29,8 @@
       "node scripts/prepare-anatomy.mjs"
     ]
   },
-  "modifications": "Six fitted chunks retained in original gzip and decompressed form. PalDawn excludes 41 fitted parts from the display inventory and preserves original HRA groups. Fitted groups use direct links and compound groups with full source membership.",
-  "output_digest": "sha256:06e4d18c410aea112cc3192b3ed80aa1f21b8224456712eb4f6797773409609d",
+  "modifications": "Of 1,646 possible fits, 41 were excluded and 166 replaced with female geometry. PalDawn repositions 14 costal cartilages, the xiphoid and two great saphenous veins. Packing separates the male-derived geometry from all female sources.",
+  "output_digest": "sha256:ba3bbd37f7db32b4dc93a7163678140f034d2b50f95257be5bab8a4aba848484",
   "attribution": {
     "required_text": "Fitted layers by ImliStack / Body Atlas 3D, adapted from BodyParts3D and HRA by way of Human Atlas, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). PalDawn filters the fitted inventory and separates the original HRA groups. The additional layers are approximations derived from a male reference.",
     "source_pack_url": "https://github.com/ImliStack/Body-Atlas-3D/tree/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/models"
@@ -43,7 +43,7 @@
   "review": {
     "applicability": "required",
     "status": "pending",
-    "claim_scope": "1,605 fitted meshes, 2,418 fitted groups. Educational approximation only. Pose, placement, selection and anatomy require independent review."
+    "claim_scope": "1,439 fitted male-derived meshes remain in the full female view. Their names and poses require independent review."
   },
   "adoption_gate": {
     "status": "blocked",

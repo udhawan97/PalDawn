@@ -14,7 +14,7 @@ const bundled = await build({ configFile: false, logLevel: 'silent', build: { wr
 const code = (Array.isArray(bundled) ? bundled[0] : bundled).output.find(o => o.type === 'chunk').code
 const { relatedLessons, studyId, searchStructures, ORGAN_ANCHORS, SYSTEM_READING } = await import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'))
 const base = resolve('../output/anatomy/models')
-for (const [file, meshCount, conceptCount] of [['atlas.json', 2234, 3432], ['atlas-female.json', 888, 1073], ['atlas-female-fitted.json', 2493, 3491]]) {
+for (const [file, meshCount, conceptCount] of [['atlas.json', 2234, 3432], ['atlas-female.json', 888, 1073], ['atlas-female-only.json', 1054, 1364], ['atlas-female-fitted.json', 2493, 3491]]) {
 const atlas = JSON.parse(readFileSync(resolve(base, file)))
 assert.equal(atlas.parts.length, meshCount); assert.equal(atlas.concepts.length, conceptCount)
 const ids = new Set(atlas.parts.map(p => p.id)), parts = new Map(atlas.parts.map(p => [p.id, p]))
@@ -22,6 +22,22 @@ assert.equal(ids.size, meshCount)
 const concepts = new Map(atlas.concepts.map(c => [c.id, c]))
 assert.equal(concepts.size, conceptCount)
 for (const part of atlas.parts) assert.ok(concepts.get(studyId(part))?.elements.includes(part.id), 'Unreachable study card ' + part.id)
+if (file === 'atlas-female-only.json') {
+  const full = JSON.parse(readFileSync(resolve(base, 'atlas-female-fitted.json')))
+  assert.deepEqual(atlas.parts, full.parts.filter(p => p.graft !== 'bp3d-male'))
+  assert.deepEqual(atlas.concepts, full.concepts.filter(c => c.elements.every(id => ids.has(id))))
+  assert.deepEqual(atlas.chunks, full.chunks.slice(0, 13))
+  assert.ok(full.parts.every(p => (p.graft === 'bp3d-male') === (p.chunk >= atlas.chunks.length)))
+  assert.ok(!concepts.has('FMA7480'), 'Do not offer an incomplete rib cage')
+  for (const [source, count] of Object.entries({ denver: 74, bonehub: 79, ct: 4, 'hra-1.10': 9 })) {
+    const pieces = atlas.parts.filter(p => p.graft === source)
+    assert.equal(pieces.length, count)
+    assert.ok(pieces.every(p => p.sourcePart))
+  }
+  for (const [code, source] of [['FMA22552', 'denver'], ['FMA7987', 'bonehub'], ['FMA7148', 'ct'], ['FMA7486', 'hra-1.10']]) {
+    assert.equal(parts.get(concepts.get(code).elements[0]).graft, source)
+  }
+}
 if (file === 'atlas-female-fitted.json') {
   const native = JSON.parse(readFileSync(resolve(base, 'atlas-female.json')))
   assert.deepEqual(atlas.parts.slice(0, native.parts.length), native.parts)
@@ -29,9 +45,10 @@ if (file === 'atlas-female-fitted.json') {
   assert.deepEqual(atlas.chunks.slice(0, native.chunks.length), native.chunks)
   const added = atlas.parts.slice(native.parts.length)
   assert.equal(added.length, 1605)
-  assert.ok(added.every(p => p.graft === 'bp3d-male' && !['pregnancy','reproductive','urinary'].includes(p.system)))
-  assert.equal(atlas.parts.filter(p => p.system === 'muscular').length, 381)
-  assert.equal(atlas.parts.filter(p => p.system === 'skeletal').length, 344)
+  assert.equal(added.filter(p => p.graft === 'bp3d-male').length, 1439)
+  assert.ok(added.every(p => p.graft && !['pregnancy','reproductive','urinary'].includes(p.system)))
+  assert.equal(atlas.parts.filter(p => p.system === 'muscular').length, 389)
+  assert.equal(atlas.parts.filter(p => p.system === 'skeletal').length, 336)
   assert.equal(atlas.parts.filter(p => p.system === 'pregnancy').length, 8)
   assert.ok(!ids.has('G_FJ2041') && !ids.has('G_FJ2044'))
   assert.equal(relatedLessons(atlas, concepts.get('FMA34682')).length, 0)
@@ -52,6 +69,19 @@ for (const p of atlas.parts) {
   const indices = new Uint32Array(b.buffer, b.byteOffset + p.indices, p.indexCount)
   for (const value of positions) assert.ok(Number.isFinite(value))
   for (const index of indices) assert.ok(index < p.vertexCount)
+  if (p.sourcePart) {
+    const normals = new Int16Array(b.buffer, b.byteOffset + p.normals, p.vertexCount * 3)
+    const lo = [Infinity, Infinity, Infinity], hi = [-Infinity, -Infinity, -Infinity]
+    for (let i = 0; i < positions.length; ++i) {
+      lo[i%3] = Math.min(lo[i%3], positions[i])
+      hi[i%3] = Math.max(hi[i%3], positions[i])
+    }
+    assert.deepEqual([lo, hi], p.bounds)
+    assert.ok(normals.some(n => n !== 0))
+    if (p.graft !== 'bp3d-male' && /^(Left|Right) /i.test(p.name)) {
+      assert.equal(lo[0]+hi[0] > 0, /^Left /i.test(p.name), p.name)
+    }
+  }
   triangles += p.indexCount / 3
 }
 assert.equal(triangles, atlas.triangles)

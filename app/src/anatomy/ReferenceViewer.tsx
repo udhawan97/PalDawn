@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useState } from 'react'
-import { FittedLayers, useReferenceFile } from './FittedLayers'
+import { FittedLayers, partSource, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
 import { useSettings } from '../state/settings'
 import { DEFAULT_VISIBLE, type Atlas, type SystemId, type View } from './anatomy'
@@ -75,9 +75,9 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
           setSex(id); retry()
         }}>{id === 'male' ? 'Male' : 'Female'}</button>)}
       </div>
-      {sex === 'female' && <FittedLayers enabled={layers.enabled} toggle={() => { setRotate(false); retry(); layers.toggle() }} />}
+      {sex === 'female' && <FittedLayers mode={layers.mode} change={next => { setRotate(false); retry(); layers.change(next) }} />}
       {part && <div className="picked-part" aria-live="polite">
-        <button onClick={() => window.dispatchEvent(new CustomEvent('paldawn:open-anatomy', { detail: { conceptId: studyId(part) } }))}>Study {part.name}{part.graft ? ' · fitted' : ''} ↗</button>
+        <button onClick={() => window.dispatchEvent(new CustomEvent('paldawn:open-anatomy', { detail: { conceptId: studyId(part) } }))}>Study {part.name}{part.graft ? ' · ' + partSource(part) : ''} ↗</button>
         <button onClick={() => { setRotate(false); setIsolated(!isolated) }}>{solo ? 'Restore view' : 'Isolate'}</button>
       </div>}
     </div>
@@ -93,7 +93,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
         <output>{Math.round(explode * 100)}%</output>
       </label>}
       {organ === 'lungs' && <small>{sex === 'male' ? 'Airways and vessels · No lung surfaces · Two unplaced fragments omitted' : 'Airways and lung segments'}</small>}
-      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : layers.enabled ? 'HRA · Approximate layers fitted from a male reference' : 'Original HRA · Partial bones and muscles'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
+      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : layers.mode === 'full' ? 'Full model includes 1,439 male-derived meshes' : layers.mode === 'female' ? 'Female sources only · Partial coverage' : 'Original HRA · Partial bones and muscles'} {sex === 'female' && layers.mode !== 'hra' && '· Approximate placement'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
     </div>
   </>
 }

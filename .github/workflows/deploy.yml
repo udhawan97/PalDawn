@@ -9,6 +9,7 @@ on:
       - app/**
       - content/**
       - data/**
+      - pipeline/anatomy/**
       - pipeline/provenance/**
       - .github/workflows/deploy.yml
 permissions:

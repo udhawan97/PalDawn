@@ -1,8 +1,9 @@
 // CC BY 4.0 geometry only. Keep Human Atlas organ memberships independent of fitted anatomy.
+import { credits as femaleCredits, replaceSurfaces } from './female-surfaces.mjs'
 import assert from 'node:assert/strict'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { appendFileSync, writeFileSync } from 'node:fs'
+import { appendFileSync, cpSync, mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { gunzipSync } from 'node:zlib'
 
@@ -50,22 +51,30 @@ export function prepareFitted(pack, male, native) {
   }
   model.parts = [...native.parts, ...additions]
   model.concepts = [...native.concepts, ...groups.values()]
-  model.triangles = model.parts.reduce((total, part) => total + part.indexCount / 3, 0)
-  model.source = 'HRA female v1.5 with supplemental BodyParts3D layers fitted by ImliStack'
-  model.scope = 'The fitted layers are approximations derived from a male reference. They are not female scan data.'
-  writeFileSync(join(pack, 'models/atlas-female-fitted.json'), JSON.stringify(model))
-
-  for (const chunk of model.chunks.slice(native.chunks.length)) {
+  const buffers = model.chunks.slice(native.chunks.length).map(chunk => {
     const gzip = read(chunk.gzip.slice(1))
     assert.equal(gzip.length, chunk.gzipBytes)
     const bin = gunzipSync(gzip, { maxOutputLength: chunk.bytes })
     assert.equal(bin.length, chunk.bytes)
-    writeFileSync(join(pack, chunk.gzip), gzip)
-    writeFileSync(join(pack, chunk.url), bin)
+    return bin
+  })
+  // Offline converters need the unmodified placement landmarks, never the public output.
+  if (process.argv.includes('--alignment')) {
+    const scratch = join(pack, '../native')
+    const sourceDir = join(scratch, 'before/models')
+    mkdirSync(sourceDir, { recursive: true })
+    for (const chunk of [...male.chunks, ...native.chunks]) {
+      cpSync(join(pack, chunk.url), join(scratch, 'before', chunk.url))
+    }
+    writeFileSync(join(sourceDir, 'atlas.json'), JSON.stringify(male))
+    writeFileSync(join(scratch, 'baseline.json'), JSON.stringify(model))
+    buffers.forEach((bin, i) => writeFileSync(join(sourceDir, 'female-' + (native.chunks.length + i) + '.bin'), bin))
   }
+  replaceSurfaces(pack, model, native, buffers)
+  appendFileSync(join(pack, 'ATTRIBUTION.md'), '\n\n' + femaleCredits)
   const credits = read('ATTRIBUTION.md')
   assert.equal(digest(credits), '81ef69e51cc1f28a436bd3bcf0d8cc6dae40f25bf489f5075d06f70508de73b9')
-  appendFileSync(join(pack, 'ATTRIBUTION.md'), '\n\n## Fitted layers by ImliStack / Body Atlas 3D (data only, CC BY 4.0)\n\nhttps://github.com/ImliStack/Body-Atlas-3D/tree/' + fittedPin + '/public/models\n\nPalDawn keeps HRA groupings, selects ' + additions.length + ' fitted meshes and adds direct study links and fully represented source groups. Upstream credits and fitting details follow.\n\n' + credits)
+  appendFileSync(join(pack, 'ATTRIBUTION.md'), '\n\n## Fitted layers by ImliStack / Body Atlas 3D (data only, CC BY 4.0)\n\nhttps://github.com/ImliStack/Body-Atlas-3D/tree/' + fittedPin + '/public/models\n\nPalDawn keeps HRA groupings, retains ' + additions.filter(p => p.graft === 'bp3d-male').length + ' fitted meshes and adds direct study links and fully represented source groups. Upstream credits and fitting details follow.\n\n' + credits)
   console.log('Fitted female reference:', model.parts.length, 'meshes,', model.concepts.length, 'concepts')
   return model
 }

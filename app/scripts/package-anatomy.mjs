@@ -11,6 +11,7 @@ const manifest = JSON.parse(text(source + '/manifest.json'))
 const notices = []
 for (const [id, pin, file] of [
   ['human-atlas--reference--1c38bf35', manifest.upstream, 'models/atlas.json'],
+  ['paldawn--female-surfaces--v1', manifest.surfacePin, 'models/atlas-female-only.json'],
   ['body-atlas--fitted-layers--e7c3f24', manifest.fittedUpstream, 'models/atlas-female-fitted.json'],
   ['human-atlas--female-reference--d72b4f6', manifest.femaleUpstream, 'models/atlas-female.json'],
 ]) {

@@ -111,6 +111,9 @@ The viewer adapts [Human Atlas](https://github.com/ashemag/human-atlas),
 © 2026 ashemag, MIT. Its full license and adaptation details are preserved in
 [the viewer source](app/src/anatomy/UPSTREAM.md).
 
+- [Additional female geometry](pipeline/anatomy/CREDITS.md) from BoneHub,
+  University of Denver, HRA v1.10 and TotalSegmentator, all under CC BY 4.0.
+  PalDawn registered, simplified and repacked the surfaces for educational use.
 - BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
   [Database license](https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html).
 - Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP,

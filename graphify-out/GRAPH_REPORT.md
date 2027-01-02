@@ -1,16 +1,16 @@
 # Graph Report - PalDawn  (2027-01-02)
 
 ## Corpus Check
-- 272 files · ~414,501 words
+- 282 files · ~420,565 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1718 nodes · 2855 edges · 153 communities (129 shown, 24 thin omitted)
-- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 118 edges (avg confidence: 0.85)
+- 1771 nodes · 2967 edges · 153 communities (128 shown, 25 thin omitted)
+- Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 130 edges (avg confidence: 0.84)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `31d986a5`
+- Built from commit: `1401b118`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,11 +25,11 @@
 - diseases.ts
 - gen-npm-records.mjs
 - Curriculum 50 and multiscale engine plan
-- App.tsx
+- pwa.ts
 - vite-env.d.ts
 - vite.config.ts
-- audit_z_anatomy_blend.py
-- journey.ts
+- distal.py
+- atlasStudy.ts
 - JunctionWorkbench.tsx
 - test-release.mjs
 - flowModel.ts
@@ -58,7 +58,7 @@
 - PalDawn Foundation+3
 - Foundation+ acceptance evidence
 - brand.spec.mjs
-- copyText
+- App.tsx
 - PalDawn v0.2.0 — Systems Atlas
 - test-pwa-browser-lifecycle.mjs
 - PalDawn v0.3.0 — Mechanism Lens
@@ -84,12 +84,12 @@
 - PalDawn v0.4.0 — Study and Reliability
 - Sol handoff: the next three PalDawn phases
 - tsconfig.graphics.json
-- test-anatomy.mjs
-- prepare-anatomy.mjs
+- agent-tools.ts
+- scene.tsx
 - prepare-anatomy-reading.mjs
 - AnatomyStudy.tsx
 - workbench.spec.mjs
-- scene.tsx
+- test-anatomy.mjs
 - PalDawn: intuitive home, connected anatomy, and visible diagrams
 - Study Continuity
 - branchModel.ts
@@ -121,16 +121,17 @@
 - Heart graphics workbench — first implementation
 - PalDawn HTML Shell
 - scenePack.ts
-- value
+- review-bookmark-conflict.spec.mjs
 - Seven-shot heart/chest review-preparation dossier
 - scene.spec.mjs
+- AlveoliStudy.tsx
 - verify-heart.mjs
 - review-session-recovery.spec.mjs
 - Anatomy Lab research desk and reading plan
 - OrganPlate.tsx
-- atlasEvidence.ts
+- test-atlas-study-safety.mjs
 - review-workspace-selection.spec.mjs
-- atlasStudy.ts
+- getPwaInstallState
 - v0.6.0 Clear Routes navigation and reference bridge
 - v0.5.1 Recovery Integrity and lifecycle-gated deployment
 - Contribution CI and review gates
@@ -139,8 +140,7 @@
 - Source-first educational study companion
 - Retained scene and explicit retry after corrupt/missing/timed-out work
 - ResearchDesk.tsx
-- build-heart.mjs
-- pack.spec.mjs
+- value
 
 ## God Nodes (most connected - your core abstractions)
 1. `FlightDeck()` - 27 edges
@@ -149,7 +149,7 @@
 4. `scripts` - 21 edges
 5. `BodyPartId` - 21 edges
 6. `DISEASES` - 21 edges
-7. `AnatomyStudy()` - 18 edges
+7. `AnatomyStudy()` - 20 edges
 8. `useAtlas` - 18 edges
 9. `SettingsPanel()` - 18 edges
 10. `validateRecord()` - 18 edges
@@ -174,7 +174,7 @@
 - **Source release retains independent adoption and target-surface gates** — docs_releases_v0_6_2_source_release, docs_releases_v0_6_2_publication_gate, docs_junction_scene_workbench_release_holds, readme_distribution_boundary [INFERRED 0.95]
 - **Coverage, provenance and stage packs prepare future cardiovascular candidate** — docs_graphics_rebuild_asset_coverage_ledger, docs_graphics_rebuild_deterministic_asset_pipeline, docs_plans_2026_10_19_scheduled_phases_p3_scene_pack_integrity, docs_plans_2026_10_19_scheduled_phases_p4_candidate_journey [INFERRED 0.95]
 
-## Communities (153 total, 24 thin omitted)
+## Communities (153 total, 25 thin omitted)
 
 ### Community 0 - "PalDawn Project Plan"
 Cohesion: 0.06
@@ -185,8 +185,8 @@ Cohesion: 0.09
 Nodes (21): compilerOptions, isolatedModules, jsx, lib, module, moduleResolution, noEmit, noFallthroughCasesInSwitch (+13 more)
 
 ### Community 3 - "localData.ts"
-Cohesion: 0.06
-Nodes (68): storage, values, applyDesiredValues(), bindValueToGeneration(), CAPTION_SCALES, emptyAtlasStudy(), emptyWorkspace(), executeLocalDataTransaction() (+60 more)
+Cohesion: 0.07
+Nodes (68): encodeGLB(), storage, applyDesiredValues(), bindValueToGeneration(), CAPTION_SCALES, emptyWorkspace(), executeLocalDataTransaction(), exportLocalData() (+60 more)
 
 ### Community 4 - "validate.mjs"
 Cohesion: 0.09
@@ -205,8 +205,8 @@ Cohesion: 0.12
 Nodes (15): compilerOptions, allowImportingTsExtensions, lib, module, moduleResolution, noEmit, skipLibCheck, strict (+7 more)
 
 ### Community 9 - "diseases.ts"
-Cohesion: 0.09
-Nodes (23): ConditionGuide, conditionGuides, DiseaseCategory, DiseaseSource, DiseaseStep, NHLBI_BRONCHITIS, NHLBI_PNEUMONIA_OXYGEN, NHLBI_PNEUMONIA_RECOVERY (+15 more)
+Cohesion: 0.08
+Nodes (28): ATLAS_EVIDENCE_STATUS, AtlasEvidenceLedger, AtlasEvidenceLibraryEntry, AtlasSourceCoverage, ConditionGuide, conditionGuides, DiseaseCategory, DiseaseDefinition (+20 more)
 
 ### Community 10 - "gen-npm-records.mjs"
 Cohesion: 0.22
@@ -216,17 +216,17 @@ Nodes (8): APP, CREATORS, direct, lock, pkg, RECORDS, SPDX_URLS, STAMP
 Cohesion: 0.06
 Nodes (30): Build order, C50.0 — Curriculum registry and discovery (this slice), C50.1 — Disease-pack schema and hypertension dossier, C50.2 — Shared cardiovascular scene family, C50.3 — Cellular visual grammar, C50.4 — Adaptive learning loop, C50.5 — WebGPU/TSL evidence branch, Curriculum 50 and multiscale engine plan (+22 more)
 
-### Community 12 - "App.tsx"
+### Community 12 - "pwa.ts"
+Cohesion: 0.16
+Nodes (25): serviceWorker, rootEl, abandonedUpdateRequests, activatePwaUpdate(), alreadyReloaded(), BeforeInstallPromptEvent, beginUpdateHandoff(), blockUpdateHandoffKeyboardInput() (+17 more)
+
+### Community 15 - "distal.py"
 Cohesion: 0.09
-Nodes (31): serviceWorker, AnatomyCandidate(), candidateView(), SceneBoundary, SceneBoundaryState, SceneCanvas, SceneLoading(), rootEl (+23 more)
+Nodes (43): Namespace, Path, align(), articulate(), center(), download(), endpoints(), jaw() (+35 more)
 
-### Community 15 - "audit_z_anatomy_blend.py"
-Cohesion: 0.29
-Nodes (12): Namespace, Path, collection_audit(), curve_audit(), id_name(), layer_data(), linked_list(), main() (+4 more)
-
-### Community 16 - "journey.ts"
-Cohesion: 0.18
-Nodes (15): clampProgress(), formatDuration(), formatJourneyTime(), JOURNEY, JourneyDefinition, JourneyStage, NarrationMode, stageAt() (+7 more)
+### Community 16 - "atlasStudy.ts"
+Cohesion: 0.33
+Nodes (7): AtlasStudyIndexEntry, AtlasStudyData, AtlasStudyPosition, AtlasStudyRecord, emptyAtlasStudy(), AtlasStudyState, resetAtlasStudyMemory()
 
 ### Community 17 - "JunctionWorkbench.tsx"
 Cohesion: 0.11
@@ -249,8 +249,8 @@ Cohesion: 0.12
 Nodes (17): branchWallField(), branchWallGeometry(), corridor(), cos, sin, smoothMax(), BRANCH, bins (+9 more)
 
 ### Community 22 - "atlas.ts"
-Cohesion: 0.21
-Nodes (16): diseaseById(), DISEASES, atlasHash(), AtlasRouteParseResult, atlasStepUrl(), parseAtlasHash(), AtlasCloseOptions, AtlasFocusReturn (+8 more)
+Cohesion: 0.22
+Nodes (14): diseaseById(), atlasHash(), AtlasRoute, AtlasRouteParseResult, parseAtlasHash(), AtlasCloseOptions, AtlasFocusReturn, AtlasHistorySnapshot (+6 more)
 
 ### Community 23 - "Proposed v0.6.2 source release"
 Cohesion: 0.21
@@ -277,8 +277,8 @@ Cohesion: 0.33
 Nodes (5): Boundary, Eight requested continuity features, PalDawn Foundation+, Six additional high-confidence features, Verification contract
 
 ### Community 29 - "test-foundation-plus.mjs"
-Cohesion: 0.08
-Nodes (26): app, archivedBrandPage, builtAssetManifest, builtServiceWorker, deck, deployWorkflow, experience, fingerprintAssets (+18 more)
+Cohesion: 0.05
+Nodes (45): asset(), credits, digest(), replaceSurfaces(), triangles(), atlas, female, femaleText (+37 more)
 
 ### Community 30 - "Foundation+2 acceptance evidence"
 Cohesion: 0.33
@@ -298,7 +298,7 @@ Nodes (29): activateWorker(), blockCommitted(), broadcast(), cancelledRequests, 
 
 ### Community 36 - "settings.ts"
 Cohesion: 0.16
-Nodes (14): DiagnosticInput, CaptionScale, captionScales, PersistedSettings, PlaybackRate, playbackRates, QualityTier, qualityTiers (+6 more)
+Nodes (14): DiagnosticInput, diagnosticReport(), CaptionScale, captionScales, PersistedSettings, PlaybackRate, playbackRates, QualityTier (+6 more)
 
 ### Community 37 - "PalDawn v0.1.0 performance report"
 Cohesion: 0.33
@@ -336,9 +336,9 @@ Nodes (4): Boundary, PalDawn Foundation+3, Six high-confidence features, Verific
 Cohesion: 0.40
 Nodes (4): Automated gates, Browser acceptance, Foundation+ acceptance evidence, Known limitations
 
-### Community 50 - "copyText"
-Cohesion: 0.24
-Nodes (13): progressForStageId(), stageUrl(), transcriptText(), copyText(), shareOrCopy(), ShareOutcome, SharePayload, BodyPanel() (+5 more)
+### Community 50 - "App.tsx"
+Cohesion: 0.14
+Nodes (10): AnatomyCandidate(), candidateView(), JourneyApp(), SceneBoundary, SceneBoundaryState, SceneCanvas, SceneLoading(), TIER_DPR (+2 more)
 
 ### Community 52 - "PalDawn v0.2.0 — Systems Atlas"
 Cohesion: 0.40
@@ -361,12 +361,12 @@ Cohesion: 0.18
 Nodes (5): APP_ROOT, FailingStorage, installBrowserStubs(), MemoryStorage, withModules()
 
 ### Community 57 - "DiseaseExplorer.tsx"
-Cohesion: 0.31
-Nodes (13): atlasStudyRecordId(), atlasStudyMarkdown(), privateNoteMarkdown(), studyWorkspaceMarkdown(), useAtlas, useAtlasStudy, AtlasReadingView(), AtlasSearchResults() (+5 more)
+Cohesion: 0.28
+Nodes (14): hasAnatomyAnchor(), buildAtlasEvidenceLedger(), atlasStepUrl(), atlasStudyRecordId(), useAtlas, useAtlasStudy, AnatomyFigure(), AtlasReadingView() (+6 more)
 
 ### Community 58 - "FlightDeck.tsx"
-Cohesion: 0.11
-Nodes (26): stageIdFromHash(), diagnosticReport(), exportRawLocalDataRecoveryBackup(), LearnerWorkspace, checkForPwaUpdate(), getPwaInstallState(), isStandalone(), PwaInstallState (+18 more)
+Cohesion: 0.08
+Nodes (51): clampProgress(), formatDuration(), formatJourneyTime(), JOURNEY, JourneyDefinition, JourneyStage, NarrationMode, progressForStageId() (+43 more)
 
 ### Community 60 - "Community conduct"
 Cohesion: 0.50
@@ -374,7 +374,7 @@ Nodes (3): Community conduct, Expected, Not acceptable
 
 ### Community 62 - "CurriculumCatalog.tsx"
 Cohesion: 0.08
-Nodes (37): condition(), CURRICULUM_SYSTEMS, CurriculumCondition, CurriculumReviewStatus, CurriculumStatus, CurriculumSystem, curriculumSystemById(), CurriculumSystemId (+29 more)
+Nodes (38): condition(), CURRICULUM_SYSTEMS, CurriculumCondition, CurriculumReviewStatus, CurriculumStatus, CurriculumSystem, curriculumSystemById(), CurriculumSystemId (+30 more)
 
 ### Community 63 - "devDependencies"
 Cohesion: 0.13
@@ -385,8 +385,8 @@ Cohesion: 0.50
 Nodes (3): Report a vulnerability, Security policy, Supported version
 
 ### Community 65 - "ReferenceViewer.tsx"
-Cohesion: 0.16
-Nodes (17): Atlas, DEFAULT_VISIBLE, SceneState, SystemId, SYSTEMS, View, FittedLayers(), useReferenceFile() (+9 more)
+Cohesion: 0.21
+Nodes (12): DEFAULT_VISIBLE, View, files, FittedLayers(), groupSource(), Mode, partSource(), sources (+4 more)
 
 ### Community 69 - "scripts"
 Cohesion: 0.10
@@ -402,7 +402,7 @@ Nodes (11): Copy-paste prompt, Defer from this phase, Execution and verification
 
 ### Community 74 - "VoyageScene.tsx"
 Cohesion: 0.09
-Nodes (33): JourneyApp(), JourneyPlaybackDriver(), AUTHOR_POINTS, authoredCurve, frames, NormalizedLookupCurve, ROUTE_LOOKUP, RouteFrame (+25 more)
+Nodes (31): JourneyPlaybackDriver(), AUTHOR_POINTS, authoredCurve, frames, NormalizedLookupCurve, ROUTE_LOOKUP, RouteFrame, routeFrameAt() (+23 more)
 
 ### Community 75 - "package.json"
 Cohesion: 0.20
@@ -420,29 +420,29 @@ Nodes (20): Command matrix (inspect scripts again at execution time), Common exe
 Cohesion: 0.25
 Nodes (7): compilerOptions, allowImportingTsExtensions, extends, include, graphics/**/*.ts, graphics/**/*.tsx, ./tsconfig.app.json
 
-### Community 79 - "test-anatomy.mjs"
-Cohesion: 0.10
-Nodes (19): allConceptIds, base, compressed, context, female, ligament, ligamentContext, male (+11 more)
+### Community 79 - "agent-tools.ts"
+Cohesion: 0.50
+Nodes (3): atlasTools(), registerAtlasTools(), Tool
 
-### Community 80 - "prepare-anatomy.mjs"
-Cohesion: 0.15
-Nodes (14): atlas, female, femaleText, files, fitted, pack, repo, structures (+6 more)
+### Community 80 - "scene.tsx"
+Cohesion: 0.38
+Nodes (7): Atlas, Part, SceneState, SYSTEMS, createExplosionLayout(), LayoutCell, Props
 
 ### Community 81 - "prepare-anatomy-reading.mjs"
 Cohesion: 0.40
 Nodes (4): context, contextPath, directories, pages
 
 ### Community 82 - "AnatomyStudy.tsx"
-Cohesion: 0.20
-Nodes (21): AnatomyScene, AnatomyStudy(), Context, initial(), sessions, StudySession, AnatomyReadingItem, anatomyStudyCapacityError() (+13 more)
+Cohesion: 0.16
+Nodes (26): SystemId, AnatomyScene, AnatomyStudy(), Context, initial(), sessions, StudySession, ORGAN_ANCHORS (+18 more)
 
 ### Community 83 - "workbench.spec.mjs"
 Cohesion: 1.00
 Nodes (3): ready(), settled(), specimen()
 
-### Community 84 - "scene.tsx"
-Cohesion: 0.17
-Nodes (8): FramePacing, decodeModelResponse(), PointerTap, AnatomyScene(), createAirSacs(), AlveoliStudy(), tissueGrain(), orbitKeys()
+### Community 84 - "test-anatomy.mjs"
+Cohesion: 0.10
+Nodes (17): allConceptIds, base, compressed, context, female, ligament, ligamentContext, male (+9 more)
 
 ### Community 85 - "PalDawn: intuitive home, connected anatomy, and visible diagrams"
 Cohesion: 0.12
@@ -458,7 +458,7 @@ Nodes (14): branchCellFrame(), branchForId(), BranchId, branchRadius(), branchRo
 
 ### Community 90 - "Anatomy Lab — public educational preview"
 Cohesion: 0.06
-Nodes (28): Fitted layers in the female view, Human Atlas adaptation, Reading and integrity, Acceptance evidence, Anatomy Lab — public educational preview, Compare the two sources in the female view, Coverage and upstream parity, Developer checks (+20 more)
+Nodes (32): Fitted layers in the female view, Human Atlas adaptation, Reading and integrity, Acceptance evidence, Anatomy Lab — public educational preview, Compare female anatomy sources, Coverage and upstream parity, Developer checks (+24 more)
 
 ### Community 91 - "Main cleanup — 2026-09-10"
 Cohesion: 0.40
@@ -481,16 +481,16 @@ Cohesion: 0.16
 Nodes (15): Existing WEEKLY CAPO cadence and one-packet run budget, Two-round Evidence/Coverage/Risk/Outcome council gate, P0 reproducible synthetic baseline and resumable run record, P1 open-junction and seeded-flow acceptance, P2 deterministic frame, lifecycle and framing acceptance, Serialized packet ownership and durable handoff, Exact served candidate, pinned browsers and separate test surfaces, Frozen-candidate P0/P1/P2 implementation council receipts (+7 more)
 
 ### Community 100 - "BodyPartId"
-Cohesion: 0.24
-Nodes (10): AtlasSystemGroup, AtlasSystemPathway, AtlasSearchResult, AtlasSearchResultKind, normalizeSearchText(), scoreMatch(), searchAtlas(), BodyPartId (+2 more)
+Cohesion: 0.27
+Nodes (9): AtlasSystemGroup, AtlasSystemPathway, AtlasSearchResult, AtlasSearchResultKind, normalizeSearchText(), scoreMatch(), searchAtlas(), BodyPartId (+1 more)
 
 ### Community 102 - "Fourth development scene-pack lab"
 Cohesion: 0.22
 Nodes (14): Synthetic scene-pack lab HTML entry, Separate graphics workbench commands, Delivered bounded graphics engineering, branchGeometry.ts emitted connected cutaway wall, branchModel.ts fixed branch and safe-lane contract, Development dist-graphics and excluded public dist distribution, Separate source, native, medical and performance acceptance, Synthetic connected open Y junction (+6 more)
 
 ### Community 108 - "AtlasStudyDesk.tsx"
-Cohesion: 0.27
-Nodes (12): buildAtlasSystemGroups(), buildAtlasEvidenceLibrary(), AtlasStudyCounts, AtlasStudyFilter, buildAtlasStudyIndex(), countAtlasStudy(), filterAtlasStudy(), hasActivity() (+4 more)
+Cohesion: 0.29
+Nodes (13): buildAtlasSystemGroups(), buildAtlasEvidenceLibrary(), AtlasStudyCounts, AtlasStudyFilter, buildAtlasStudyIndex(), countAtlasStudy(), filterAtlasStudy(), hasActivity() (+5 more)
 
 ### Community 111 - "Atlas Study Desk"
 Cohesion: 0.33
@@ -536,9 +536,9 @@ Nodes (11): Geometry conventions, Original heart form study, Reproduce, Review a
 Cohesion: 0.05
 Nodes (52): createPackFixtures(), sha(), PACK_CATALOG, EMPTY, PackWorkbench(), SCENES, abortError(), ActivePackScene (+44 more)
 
-### Community 128 - "value"
-Cohesion: 0.12
-Nodes (7): encodeGLB(), durable(), install(), installSession(), failWorkspaceWrites(), expandedTextViewports, value()
+### Community 128 - "review-bookmark-conflict.spec.mjs"
+Cohesion: 0.20
+Nodes (3): button(), durable(), expectRecoveryActionFits()
 
 ### Community 129 - "Seven-shot heart/chest review-preparation dossier"
 Cohesion: 0.11
@@ -548,61 +548,57 @@ Nodes (26): Art and shader provenance before import, MIT code and CC BY-SA conte
 Cohesion: 0.70
 Nodes (4): assertFits(), ready(), scene(), seek()
 
+### Community 131 - "AlveoliStudy.tsx"
+Cohesion: 0.46
+Nodes (4): createAirSacs(), AlveoliStudy(), tissueGrain(), orbitKeys()
+
 ### Community 132 - "verify-heart.mjs"
-Cohesion: 0.15
-Nodes (10): allBounds, heartBounds, manifest, meshes, output, publicFiles, root, source (+2 more)
+Cohesion: 0.10
+Nodes (20): manifest, meshes, output, root, source, spec, buildMeshes(), gridGeometry() (+12 more)
 
 ### Community 134 - "Anatomy Lab research desk and reading plan"
 Cohesion: 0.29
 Nodes (7): v0.1.0 First Light synthetic voyage, Separate Anatomy JSON restoration and source-ID persistence, Local work backup and coordinated update recovery, Anatomy Lab research desk and reading plan, First Light private learner workspace, Local-only study state and external-source network boundary, Male/female reference coverage and attribution
 
 ### Community 135 - "OrganPlate.tsx"
-Cohesion: 0.16
-Nodes (9): hasAnatomyAnchor(), AlveoliStudy, AnatomyFigure(), OrganPlate(), plateOrgans, plates, Brain(), Kidneys() (+1 more)
+Cohesion: 0.18
+Nodes (7): AlveoliStudy, OrganPlate(), plateOrgans, plates, Brain(), Kidneys(), Pancreas()
 
-### Community 136 - "atlasEvidence.ts"
-Cohesion: 0.29
-Nodes (7): ATLAS_EVIDENCE_STATUS, AtlasEvidenceLedger, AtlasEvidenceLibraryEntry, AtlasSourceCoverage, buildAtlasEvidenceLedger(), DiseaseDefinition, ResearchLens()
-
-### Community 139 - "atlasStudy.ts"
-Cohesion: 0.43
-Nodes (5): AtlasStudyIndexEntry, AtlasStudyData, AtlasStudyPosition, AtlasStudyRecord, AtlasStudyState
+### Community 139 - "getPwaInstallState"
+Cohesion: 0.67
+Nodes (3): getPwaInstallState(), isStandalone(), requestPwaInstall()
 
 ### Community 149 - "Retained scene and explicit retry after corrupt/missing/timed-out work"
 Cohesion: 0.47
 Nodes (6): WebKit timeout-reason and loss-during-loading accounting regressions, Two-engine pixel, keyboard, viewport and recovery checks, Retained bytes and CPU/GPU stream/decode reservations, Retained scene and explicit retry after corrupt/missing/timed-out work, 524288-byte tracked aggregate payload budget, WebGL-loss destruction, settled accounting and fresh-canvas retry
 
 ### Community 150 - "ResearchDesk.tsx"
-Cohesion: 0.32
-Nodes (12): Concept, ALL_CONDITIONS, ALL_RESEARCH_TOPICS, exportReadingPlan(), ReadingTopic, researchContext(), ResearchTrack, searchReading() (+4 more)
+Cohesion: 0.29
+Nodes (13): Concept, ALL_CONDITIONS, ALL_RESEARCH_TOPICS, exportReadingPlan(), ReadingTopic, researchContext(), ResearchTrack, searchReading() (+5 more)
 
-### Community 151 - "build-heart.mjs"
-Cohesion: 0.22
-Nodes (10): manifest, meshes, output, root, source, spec, buildMeshes(), gridGeometry() (+2 more)
-
-### Community 153 - "pack.spec.mjs"
-Cohesion: 0.33
-Nodes (5): button(), installBufferCounter(), ready(), scene(), expectRecoveryActionFits()
+### Community 153 - "value"
+Cohesion: 0.18
+Nodes (8): installBufferCounter(), ready(), scene(), install(), installSession(), failWorkspaceWrites(), expandedTextViewports, value()
 
 ## Knowledge Gaps
-- **660 isolated node(s):** `VIEWS`, `totalTriangles`, `MaterialMode`, `VIEWS`, `View` (+655 more)
+- **666 isolated node(s):** `VIEWS`, `totalTriangles`, `MaterialMode`, `VIEWS`, `View` (+661 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **25 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `value()` connect `value` to `verify-heart.mjs`, `test-anatomy.mjs`, `verify-junction.mjs`, `test-pwa-browser-lifecycle.mjs`, `ResearchDesk.tsx`, `pack.spec.mjs`, `scenePack.ts`?**
-  _High betweenness centrality (0.103) - this node is a cross-community bridge._
+- **Why does `value()` connect `value` to `verify-heart.mjs`, `test-anatomy.mjs`, `test-pwa-browser-lifecycle.mjs`, `verify-junction.mjs`, `ResearchDesk.tsx`, `scenePack.ts`?**
+  _High betweenness centrality (0.113) - this node is a cross-community bridge._
 - **Why does `ResearchDesk()` connect `ResearchDesk.tsx` to `value`, `AnatomyStudy.tsx`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
-- **Why does `fitStudyCamera()` connect `fitStudyCamera` to `JunctionWorkbench.tsx`, `flowModel.ts`, `verify-heart.mjs`, `scenePack.ts`?**
-  _High betweenness centrality (0.037) - this node is a cross-community bridge._
+  _High betweenness centrality (0.073) - this node is a cross-community bridge._
+- **Why does `serviceWorker` connect `pwa.ts` to `test-foundation-plus.mjs`?**
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
 - **What connects `VIEWS`, `totalTriangles`, `MaterialMode` to the rest of the system?**
-  _660 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _666 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PalDawn Project Plan` be split into smaller, more focused modules?**
   _Cohesion score 0.06285714285714286 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Should `localData.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.06438631790744467 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06915113871635611 - nodes in this community are weakly interconnected._

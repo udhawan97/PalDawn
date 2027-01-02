@@ -15,6 +15,10 @@ hand-authored records.
   pending approval and review, and a blocked clinical adoption gate. The
   Pages build also checks the hashes of all model chunks. The requirements
   for `used` and `approved` are unchanged.
+- [Female-source additions](../anatomy/CREDITS.md) replace 166 fitted
+  meshes. Their record pins the input inventory (including the compressed
+  geometry digest) and the female-only output. Every source and conversion
+  method is identified in the [conversion guide](../anatomy/README.md).
 - [ImliStack's fitted layers](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md)
   supply CC BY 4.0 data only. These are approximations derived from the male
   BodyParts3D reference. PalDawn keeps their concept groups separate from the

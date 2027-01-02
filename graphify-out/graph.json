@@ -550,8 +550,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_build_heart",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "build-heart.mjs"
     },
     {
@@ -561,8 +561,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_graphics_build_heart_root",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "root"
     },
     {
@@ -572,8 +572,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_graphics_build_heart_source",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "source"
     },
     {
@@ -583,8 +583,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_graphics_build_heart_sha",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "sha()"
     },
     {
@@ -594,8 +594,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_graphics_build_heart_spec",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "spec"
     },
     {
@@ -605,8 +605,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_graphics_build_heart_meshes",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "meshes"
     },
     {
@@ -616,8 +616,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_graphics_build_heart_output",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "output"
     },
     {
@@ -627,8 +627,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_graphics_build_heart_manifest",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "manifest"
     },
     {
@@ -913,8 +913,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "mesh-builder.mjs"
     },
     {
@@ -924,8 +924,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_shellpoint",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "shellpoint()"
     },
     {
@@ -935,8 +935,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_gridgeometry",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "gridgeometry()"
     },
     {
@@ -946,8 +946,8 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_tubegeometry",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "tubegeometry()"
     },
     {
@@ -957,8 +957,8 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_buildmeshes",
-      "community": 151,
-      "community_name": "build-heart.mjs",
+      "community": 132,
+      "community_name": "verify-heart.mjs",
       "norm_label": "buildmeshes()"
     },
     {
@@ -968,8 +968,8 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_encodeglb",
-      "community": 128,
-      "community_name": "value",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "encodeglb()"
     },
     {
@@ -1805,7 +1805,7 @@
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec",
       "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community_name": "value",
       "norm_label": "pack.spec.mjs"
     },
     {
@@ -1816,7 +1816,7 @@
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_scene",
       "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community_name": "value",
       "norm_label": "scene()"
     },
     {
@@ -1826,8 +1826,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_button",
-      "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community": 128,
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "button()"
     },
     {
@@ -1838,7 +1838,7 @@
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_ready",
       "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community_name": "value",
       "norm_label": "ready()"
     },
     {
@@ -1849,7 +1849,7 @@
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_canvashash",
       "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community_name": "value",
       "norm_label": "canvashash()"
     },
     {
@@ -1860,7 +1860,7 @@
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_installbuffercounter",
       "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community_name": "value",
       "norm_label": "installbuffercounter()"
     },
     {
@@ -3635,6 +3635,72 @@
       "norm_label": "packready()"
     },
     {
+      "label": "female-surfaces.mjs",
+      "file_type": "code",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_scripts_female_surfaces",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
+      "norm_label": "female-surfaces.mjs"
+    },
+    {
+      "label": "digest()",
+      "file_type": "code",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "app_scripts_female_surfaces_digest",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
+      "norm_label": "digest()"
+    },
+    {
+      "label": "asset()",
+      "file_type": "code",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "app_scripts_female_surfaces_asset",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
+      "norm_label": "asset()"
+    },
+    {
+      "label": "credits",
+      "file_type": "code",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "app_scripts_female_surfaces_credits",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
+      "norm_label": "credits"
+    },
+    {
+      "label": "replaceSurfaces()",
+      "file_type": "code",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "app_scripts_female_surfaces_replacesurfaces",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
+      "norm_label": "replacesurfaces()"
+    },
+    {
+      "label": "triangles()",
+      "file_type": "code",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L76",
+      "_origin": "ast",
+      "id": "app_scripts_female_surfaces_triangles",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
+      "norm_label": "triangles()"
+    },
+    {
       "label": "lab.mjs",
       "file_type": "code",
       "source_file": "app/scripts/lab.mjs",
@@ -3902,7 +3968,7 @@
       "label": "assets",
       "file_type": "code",
       "source_file": "app/scripts/package-anatomy.mjs",
-      "source_location": "L24",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "app_scripts_package_anatomy_assets",
       "community": 4,
@@ -3971,118 +4037,118 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "prepare-anatomy.mjs"
     },
     {
       "label": "repo",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L9",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_repo",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "repo"
     },
     {
       "label": "pack",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L12",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_pack",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "pack"
     },
     {
       "label": "femaleText",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L18",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_femaletext",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "femaletext"
     },
     {
       "label": "text",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L20",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_text",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "text"
     },
     {
       "label": "systems",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_systems",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "systems"
     },
     {
       "label": "structures",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L22",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_structures",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "structures"
     },
     {
       "label": "atlas",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L26",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_atlas",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "atlas"
     },
     {
       "label": "female",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L27",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_female",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "female"
     },
     {
       "label": "fitted",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L28",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_fitted",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "fitted"
     },
     {
       "label": "files",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L29",
+      "source_location": "L30",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_files",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "files"
     },
     {
@@ -4092,52 +4158,52 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_prepare_fitted",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "prepare-fitted.mjs"
     },
     {
       "label": "read()",
       "file_type": "code",
       "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L11",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "app_scripts_prepare_fitted_read",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "read()"
     },
     {
       "label": "digest()",
       "file_type": "code",
       "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L12",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "app_scripts_prepare_fitted_digest",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "digest()"
     },
     {
       "label": "excluded",
       "file_type": "code",
       "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L16",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "app_scripts_prepare_fitted_excluded",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "excluded"
     },
     {
       "label": "prepareFitted()",
       "file_type": "code",
       "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L24",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "app_scripts_prepare_fitted_preparefitted",
-      "community": 80,
-      "community_name": "prepare-anatomy.mjs",
+      "community": 29,
+      "community_name": "test-foundation-plus.mjs",
       "norm_label": "preparefitted()"
     },
     {
@@ -4147,7 +4213,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "test-anatomy.mjs"
     },
@@ -4158,7 +4224,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_base",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "base"
     },
@@ -4166,10 +4232,10 @@
       "label": "context",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L114",
+      "source_location": "L144",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_context",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "context"
     },
@@ -4177,10 +4243,10 @@
       "label": "original",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L118",
+      "source_location": "L148",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_original",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "original"
     },
@@ -4188,10 +4254,10 @@
       "label": "compressed",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L118",
+      "source_location": "L148",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_compressed",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "compressed"
     },
@@ -4199,10 +4265,10 @@
       "label": "male",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L130",
+      "source_location": "L160",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_male",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "male"
     },
@@ -4210,10 +4276,10 @@
       "label": "female",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L130",
+      "source_location": "L160",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_female",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "female"
     },
@@ -4221,10 +4287,10 @@
       "label": "allConceptIds",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L131",
+      "source_location": "L161",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_allconceptids",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "allconceptids"
     },
@@ -4232,10 +4298,10 @@
       "label": "plan",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L168",
+      "source_location": "L198",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_plan",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "plan"
     },
@@ -4243,10 +4309,10 @@
       "label": "noConnection",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L175",
+      "source_location": "L205",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_noconnection",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "noconnection"
     },
@@ -4254,10 +4320,10 @@
       "label": "ligament",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L178",
+      "source_location": "L208",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_ligament",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "ligament"
     },
@@ -4265,10 +4331,10 @@
       "label": "ligamentContext",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L180",
+      "source_location": "L210",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_ligamentcontext",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "ligamentcontext"
     },
@@ -4276,10 +4342,10 @@
       "label": "storedStudy",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L189",
+      "source_location": "L219",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_storedstudy",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "storedstudy"
     },
@@ -4287,10 +4353,10 @@
       "label": "restoredStudy",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L198",
+      "source_location": "L228",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_restoredstudy",
-      "community": 79,
+      "community": 84,
       "community_name": "test-anatomy.mjs",
       "norm_label": "restoredstudy"
     },
@@ -4345,8 +4411,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 136,
+      "community_name": "test-atlas-study-safety.mjs",
       "norm_label": "test-atlas-study-safety.mjs"
     },
     {
@@ -4356,8 +4422,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_values",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 136,
+      "community_name": "test-atlas-study-safety.mjs",
       "norm_label": "values"
     },
     {
@@ -4378,8 +4444,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_constructor",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 136,
+      "community_name": "test-atlas-study-safety.mjs",
       "norm_label": "constructor()"
     },
     {
@@ -4852,7 +4918,7 @@
       "_origin": "ast",
       "id": "app_scripts_test_foundation_plus_serviceworker",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "serviceworker"
     },
     {
@@ -5038,8 +5104,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_scripts_test_foundation_runtime_memorystorage_key",
-      "community": 128,
-      "community_name": "value",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": ".key()"
     },
     {
@@ -5709,7 +5775,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_app",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "app.tsx"
     },
@@ -5720,7 +5786,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_app_scenecanvas",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "scenecanvas"
     },
@@ -5731,7 +5797,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_app_sceneboundarystate",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "sceneboundarystate"
     },
@@ -5742,7 +5808,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_app_sceneboundary",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "sceneboundary"
     },
@@ -5753,7 +5819,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "app_src_app_sceneboundary_getderivedstatefromerror",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": ".getderivedstatefromerror()"
     },
@@ -5764,7 +5830,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_app_sceneboundary_componentdidcatch",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": ".componentdidcatch()"
     },
@@ -5775,7 +5841,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_app_sceneboundary_render",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": ".render()"
     },
@@ -5786,7 +5852,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_app_sceneloading",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "sceneloading()"
     },
@@ -5808,7 +5874,7 @@
       "source_location": "L100",
       "_origin": "ast",
       "id": "app_src_app_renderfallback",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "renderfallback()"
     },
@@ -5819,8 +5885,8 @@
       "source_location": "L165",
       "_origin": "ast",
       "id": "app_src_app_journeyapp",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "journeyapp()"
     },
     {
@@ -5830,7 +5896,7 @@
       "source_location": "L279",
       "_origin": "ast",
       "id": "app_src_app_candidateview",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "candidateview()"
     },
@@ -5841,7 +5907,7 @@
       "source_location": "L287",
       "_origin": "ast",
       "id": "app_src_app_anatomycandidate",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "anatomycandidate()"
     },
@@ -5852,7 +5918,7 @@
       "source_location": "L341",
       "_origin": "ast",
       "id": "app_src_app_app",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "app()"
     },
@@ -5945,10 +6011,32 @@
       "norm_label": "fittedlayers.tsx"
     },
     {
+      "label": "files",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_files",
+      "community": 65,
+      "community_name": "ReferenceViewer.tsx",
+      "norm_label": "files"
+    },
+    {
+      "label": "Mode",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_mode",
+      "community": 65,
+      "community_name": "ReferenceViewer.tsx",
+      "norm_label": "mode"
+    },
+    {
       "label": "useReferenceFile()",
       "file_type": "code",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L3",
+      "source_location": "L7",
       "_origin": "ast",
       "id": "app_src_anatomy_fittedlayers_usereferencefile",
       "community": 65,
@@ -5959,12 +6047,45 @@
       "label": "FittedLayers()",
       "file_type": "code",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L16",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_anatomy_fittedlayers_fittedlayers",
       "community": 65,
       "community_name": "ReferenceViewer.tsx",
       "norm_label": "fittedlayers()"
+    },
+    {
+      "label": "sources",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_sources",
+      "community": 65,
+      "community_name": "ReferenceViewer.tsx",
+      "norm_label": "sources"
+    },
+    {
+      "label": "partSource()",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_partsource",
+      "community": 65,
+      "community_name": "ReferenceViewer.tsx",
+      "norm_label": "partsource()"
+    },
+    {
+      "label": "groupSource()",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L41",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_groupsource",
+      "community": 65,
+      "community_name": "ReferenceViewer.tsx",
+      "norm_label": "groupsource()"
     },
     {
       "label": "ReferenceViewer.tsx",
@@ -6040,7 +6161,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools",
       "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community_name": "agent-tools.ts",
       "norm_label": "agent-tools.ts"
     },
     {
@@ -6051,7 +6172,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_tool",
       "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community_name": "agent-tools.ts",
       "norm_label": "tool"
     },
     {
@@ -6062,7 +6183,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_record",
       "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community_name": "agent-tools.ts",
       "norm_label": "record()"
     },
     {
@@ -6073,7 +6194,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_atlastools",
       "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community_name": "agent-tools.ts",
       "norm_label": "atlastools()"
     },
     {
@@ -6084,7 +6205,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_registeratlastools",
       "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community_name": "agent-tools.ts",
       "norm_label": "registeratlastools()"
     },
     {
@@ -6094,8 +6215,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "anatomy.ts"
     },
     {
@@ -6105,8 +6226,8 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_systemid",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "systemid"
     },
     {
@@ -6116,8 +6237,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_systems",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "systems"
     },
     {
@@ -6127,8 +6248,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_part",
-      "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "part"
     },
     {
@@ -6149,8 +6270,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_atlas",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "atlas"
     },
     {
@@ -6171,8 +6292,8 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_scenestate",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "scenestate"
     },
     {
@@ -6193,8 +6314,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout",
-      "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "explosion-layout.ts"
     },
     {
@@ -6204,8 +6325,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout_layoutcell",
-      "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "layoutcell"
     },
     {
@@ -6215,8 +6336,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout_createexplosionlayout",
-      "community": 79,
-      "community_name": "test-anatomy.mjs",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "createexplosionlayout()"
     },
     {
@@ -6227,7 +6348,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "frame-pacing.ts"
     },
     {
@@ -6238,7 +6359,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "framepacing"
     },
     {
@@ -6249,7 +6370,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_constructor",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".constructor()"
     },
     {
@@ -6260,7 +6381,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_submitted",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".submitted()"
     },
     {
@@ -6271,7 +6392,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_ready",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".ready()"
     },
     {
@@ -6282,7 +6403,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_frame_pacing_framepacing_dispose",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".dispose()"
     },
     {
@@ -6293,7 +6414,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_model_download",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "model-download.ts"
     },
     {
@@ -6304,7 +6425,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_model_download_decodemodelresponse",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "decodemodelresponse()"
     },
     {
@@ -6315,7 +6436,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "pointer-tap.ts"
     },
     {
@@ -6326,7 +6447,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "pointertap"
     },
     {
@@ -6337,7 +6458,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_down",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".down()"
     },
     {
@@ -6348,7 +6469,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_move",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".move()"
     },
     {
@@ -6359,7 +6480,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_up",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".up()"
     },
     {
@@ -6370,7 +6491,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_cancel",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": ".cancel()"
     },
     {
@@ -6490,7 +6611,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_scene",
-      "community": 84,
+      "community": 80,
       "community_name": "scene.tsx",
       "norm_label": "scene.tsx"
     },
@@ -6501,8 +6622,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_src_anatomy_scene_props",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 80,
+      "community_name": "scene.tsx",
       "norm_label": "props"
     },
     {
@@ -6513,7 +6634,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_scene_anatomyscene",
       "community": 84,
-      "community_name": "scene.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "anatomyscene()"
     },
     {
@@ -6523,8 +6644,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "studylinks.ts"
     },
     {
@@ -6534,8 +6655,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_studyid",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "studyid()"
     },
     {
@@ -6545,8 +6666,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_organ_anchors",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "organ_anchors"
     },
     {
@@ -6556,8 +6677,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_hasanatomyanchor",
-      "community": 135,
-      "community_name": "OrganPlate.tsx",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "hasanatomyanchor()"
     },
     {
@@ -6567,8 +6688,8 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_relatedlessons",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "relatedlessons()"
     },
     {
@@ -6578,8 +6699,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_searchstructures",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "searchstructures()"
     },
     {
@@ -6589,8 +6710,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_system_reading",
-      "community": 65,
-      "community_name": "ReferenceViewer.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "system_reading"
     },
     {
@@ -6611,8 +6732,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomyreadingitem",
-      "community": 82,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "anatomyreadingitem"
     },
     {
@@ -6809,8 +6930,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlasevidence.ts"
     },
     {
@@ -6820,8 +6941,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlas_evidence_status",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlas_evidence_status"
     },
     {
@@ -6831,8 +6952,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlassourcecoverage",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlassourcecoverage"
     },
     {
@@ -6842,8 +6963,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlasevidenceledger",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlasevidenceledger"
     },
     {
@@ -6853,8 +6974,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlasevidencelibraryentry",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "atlasevidencelibraryentry"
     },
     {
@@ -6864,8 +6985,8 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_buildatlasevidenceledger",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "buildatlasevidenceledger()"
     },
     {
@@ -6974,7 +7095,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_data_atlasstudyindex_atlasstudyindexentry",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "atlasstudyindexentry"
     },
@@ -7502,8 +7623,8 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseasedefinition",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 9,
+      "community_name": "diseases.ts",
       "norm_label": "diseasedefinition"
     },
     {
@@ -7711,8 +7832,8 @@
       "source_location": "L181",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseases",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "diseases"
     },
     {
@@ -7777,8 +7898,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasroute",
-      "community": 100,
-      "community_name": "BodyPartId",
+      "community": 22,
+      "community_name": "atlas.ts",
       "norm_label": "atlasroute"
     },
     {
@@ -7821,8 +7942,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasstepurl",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlasstepurl()"
     },
     {
@@ -7832,8 +7953,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_journey",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journey.ts"
     },
     {
@@ -7843,8 +7964,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_journey_narrationmode",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "narrationmode"
     },
     {
@@ -7854,8 +7975,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_journey_journey_journeystage",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journeystage"
     },
     {
@@ -7865,8 +7986,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_journey_journey_journeydefinition",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journeydefinition"
     },
     {
@@ -7876,8 +7997,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_journey_journey_journey",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journey"
     },
     {
@@ -7887,8 +8008,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_journey_journey_clampprogress",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "clampprogress()"
     },
     {
@@ -7898,8 +8019,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageindexat",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageindexat()"
     },
     {
@@ -7909,8 +8030,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageat",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageat()"
     },
     {
@@ -7920,8 +8041,8 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "app_src_journey_journey_progressforstageid",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "progressforstageid()"
     },
     {
@@ -7942,8 +8063,8 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageurl",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageurl()"
     },
     {
@@ -7953,8 +8074,8 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "app_src_journey_journey_transcripttext",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "transcripttext()"
     },
     {
@@ -7964,8 +8085,8 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "app_src_journey_journey_formatjourneytime",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "formatjourneytime()"
     },
     {
@@ -7975,8 +8096,8 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_src_journey_journey_formatduration",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "formatduration()"
     },
     {
@@ -8152,7 +8273,7 @@
       "_origin": "ast",
       "id": "app_src_main",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "src/main.tsx"
     },
     {
@@ -8163,7 +8284,7 @@
       "_origin": "ast",
       "id": "app_src_main_rootel",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "rootel"
     },
     {
@@ -8195,8 +8316,8 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "app_src_platform_diagnostics_diagnosticreport",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 36,
+      "community_name": "settings.ts",
       "norm_label": "diagnosticreport()"
     },
     {
@@ -8206,8 +8327,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_downloads",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "downloads.ts"
     },
     {
@@ -8217,8 +8338,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_downloads_copytext",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "copytext()"
     },
     {
@@ -8228,8 +8349,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_platform_downloads_downloadtext",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "downloadtext()"
     },
     {
@@ -8327,7 +8448,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyrecord",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "atlasstudyrecord"
     },
@@ -8338,7 +8459,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudyposition",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "atlasstudyposition"
     },
@@ -8349,7 +8470,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "app_src_platform_localdata_atlasstudydata",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "atlasstudydata"
     },
@@ -8591,8 +8712,8 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "app_src_platform_localdata_emptyatlasstudy",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 16,
+      "community_name": "atlasStudy.ts",
       "norm_label": "emptyatlasstudy()"
     },
     {
@@ -8866,8 +8987,8 @@
       "source_location": "L510",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savejourneysession",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "savejourneysession()"
     },
     {
@@ -9020,8 +9141,8 @@
       "source_location": "L836",
       "_origin": "ast",
       "id": "app_src_platform_localdata_exportrawlocaldatarecoverybackup",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "exportrawlocaldatarecoverybackup()"
     },
     {
@@ -9043,7 +9164,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "pwa.ts"
     },
     {
@@ -9054,7 +9175,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_updatepreparations",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "updatepreparations"
     },
     {
@@ -9065,7 +9186,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_abandonedupdaterequests",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "abandonedupdaterequests"
     },
     {
@@ -9076,7 +9197,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_beforeinstallpromptevent",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "beforeinstallpromptevent"
     },
     {
@@ -9086,8 +9207,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwainstallstate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "pwainstallstate"
     },
     {
@@ -9098,7 +9219,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdatecheckresult",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "pwaupdatecheckresult"
     },
     {
@@ -9109,7 +9230,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdateblockreason",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "pwaupdateblockreason"
     },
     {
@@ -9119,8 +9240,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdateblockeddetail",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "pwaupdateblockeddetail"
     },
     {
@@ -9130,8 +9251,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_platform_pwa_isstandalone",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 139,
+      "community_name": "getPwaInstallState",
       "norm_label": "isstandalone()"
     },
     {
@@ -9142,7 +9263,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_dispatch",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "dispatch()"
     },
     {
@@ -9153,7 +9274,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_validrequestid",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "validrequestid()"
     },
     {
@@ -9164,7 +9285,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_isscopedserviceworker",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "isscopedserviceworker()"
     },
     {
@@ -9175,7 +9296,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_setupdatehandoff",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "setupdatehandoff()"
     },
     {
@@ -9186,7 +9307,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_blockupdatehandoffkeyboardinput",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "blockupdatehandoffkeyboardinput()"
     },
     {
@@ -9197,7 +9318,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_showcommittedupdaterecovery",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "showcommittedupdaterecovery()"
     },
     {
@@ -9208,7 +9329,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_clearactivationwatchdog",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "clearactivationwatchdog()"
     },
     {
@@ -9219,7 +9340,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_dispatchupdateblocked",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "dispatchupdateblocked()"
     },
     {
@@ -9230,7 +9351,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_beginupdatehandoff",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "beginupdatehandoff()"
     },
     {
@@ -9241,7 +9362,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_watchforactivation",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "watchforactivation()"
     },
     {
@@ -9252,7 +9373,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_prepareupdate",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "prepareupdate()"
     },
     {
@@ -9263,7 +9384,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_updaterequestid",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "updaterequestid()"
     },
     {
@@ -9274,7 +9395,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_alreadyreloaded",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "alreadyreloaded()"
     },
     {
@@ -9285,7 +9406,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_consumeupdatereload",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "consumeupdatereload()"
     },
     {
@@ -9296,7 +9417,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_registerpwa",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "registerpwa()"
     },
     {
@@ -9306,8 +9427,8 @@
       "source_location": "L318",
       "_origin": "ast",
       "id": "app_src_platform_pwa_getpwainstallstate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 139,
+      "community_name": "getPwaInstallState",
       "norm_label": "getpwainstallstate()"
     },
     {
@@ -9317,8 +9438,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_pwa_requestpwainstall",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 139,
+      "community_name": "getPwaInstallState",
       "norm_label": "requestpwainstall()"
     },
     {
@@ -9329,7 +9450,7 @@
       "_origin": "ast",
       "id": "app_src_platform_pwa_activatepwaupdate",
       "community": 12,
-      "community_name": "App.tsx",
+      "community_name": "pwa.ts",
       "norm_label": "activatepwaupdate()"
     },
     {
@@ -9361,8 +9482,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_share",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "share.ts"
     },
     {
@@ -9372,8 +9493,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_platform_share_sharepayload",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "sharepayload"
     },
     {
@@ -9383,8 +9504,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_platform_share_shareoutcome",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "shareoutcome"
     },
     {
@@ -9394,8 +9515,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_platform_share_shareorcopy",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "shareorcopy()"
     },
     {
@@ -9405,8 +9526,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_study",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "study.ts"
     },
     {
@@ -9416,8 +9537,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_platform_study_privatenotemarkdown",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "privatenotemarkdown()"
     },
     {
@@ -9427,8 +9548,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_platform_study_studyworkspacemarkdown",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "studyworkspacemarkdown()"
     },
     {
@@ -9438,8 +9559,8 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "app_src_platform_study_atlasstudymarkdown",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 108,
+      "community_name": "AtlasStudyDesk.tsx",
       "norm_label": "atlasstudymarkdown()"
     },
     {
@@ -9449,8 +9570,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_alveolistudy",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "alveolistudy.tsx"
     },
     {
@@ -9460,8 +9581,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_scene_alveolistudy_alveolistudy",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "alveolistudy()"
     },
     {
@@ -9713,8 +9834,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_airsacs",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "airsacs.ts"
     },
     {
@@ -9724,8 +9845,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_scene_airsacs_createairsacs",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "createairsacs()"
     },
     {
@@ -9735,8 +9856,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_finish",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "finish.ts"
     },
     {
@@ -9746,8 +9867,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_scene_finish_tissuegrain",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "tissuegrain()"
     },
     {
@@ -9757,8 +9878,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_orbitkeys",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "orbitkeys.ts"
     },
     {
@@ -9768,8 +9889,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_scene_orbitkeys_orbitkeys",
-      "community": 84,
-      "community_name": "scene.tsx",
+      "community": 131,
+      "community_name": "AlveoliStudy.tsx",
       "norm_label": "orbitkeys()"
     },
     {
@@ -9790,8 +9911,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_state_atlas_atlasnarration",
-      "community": 22,
-      "community_name": "atlas.ts",
+      "community": 62,
+      "community_name": "CurriculumCatalog.tsx",
       "norm_label": "atlasnarration"
     },
     {
@@ -9944,7 +10065,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "atlasstudy.ts"
     },
@@ -9955,7 +10076,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_atlasstudystate",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "atlasstudystate"
     },
@@ -9966,7 +10087,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_currentdata",
-      "community": 139,
+      "community": 16,
       "community_name": "atlasStudy.ts",
       "norm_label": "currentdata()"
     },
@@ -9988,8 +10109,8 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "app_src_state_atlasstudy_resetatlasstudymemory",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 16,
+      "community_name": "atlasStudy.ts",
       "norm_label": "resetatlasstudymemory()"
     },
     {
@@ -9999,8 +10120,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_experience",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "experience.ts"
     },
     {
@@ -10010,8 +10131,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_state_experience_openpanel",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "openpanel"
     },
     {
@@ -10021,8 +10142,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_src_state_experience_experiencestate",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "experiencestate"
     },
     {
@@ -10032,8 +10153,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_state_experience_initialsession",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "initialsession"
     },
     {
@@ -10043,8 +10164,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_state_experience_stageentryprogress",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageentryprogress()"
     },
     {
@@ -10054,8 +10175,8 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_state_experience_useexperience",
-      "community": 74,
-      "community_name": "VoyageScene.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "useexperience"
     },
     {
@@ -10142,8 +10263,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "app_src_state_settings_tier_dpr",
-      "community": 36,
-      "community_name": "settings.ts",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "tier_dpr"
     },
     {
@@ -10307,8 +10428,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_ui_anatomyfigure_anatomyfigure",
-      "community": 135,
-      "community_name": "OrganPlate.tsx",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "anatomyfigure()"
     },
     {
@@ -10472,8 +10593,8 @@
       "source_location": "L342",
       "_origin": "ast",
       "id": "app_src_ui_diseaseexplorer_researchlens",
-      "community": 136,
-      "community_name": "atlasEvidence.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "researchlens()"
     },
     {
@@ -10659,8 +10780,8 @@
       "source_location": "L115",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_sharestatus",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "sharestatus()"
     },
     {
@@ -10670,8 +10791,8 @@
       "source_location": "L122",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_replacestagehash",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "replacestagehash()"
     },
     {
@@ -10725,8 +10846,8 @@
       "source_location": "L218",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_phaserail",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "phaserail()"
     },
     {
@@ -10736,8 +10857,8 @@
       "source_location": "L246",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_companioncaption",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "companioncaption()"
     },
     {
@@ -10747,8 +10868,8 @@
       "source_location": "L343",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_controldeck",
-      "community": 16,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "controldeck()"
     },
     {
@@ -10758,8 +10879,8 @@
       "source_location": "L403",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_bodypanel",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "bodypanel()"
     },
     {
@@ -10780,8 +10901,8 @@
       "source_location": "L459",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_transcriptpanel",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "transcriptpanel()"
     },
     {
@@ -10791,8 +10912,8 @@
       "source_location": "L552",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_workspacepanel",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "workspacepanel()"
     },
     {
@@ -10824,8 +10945,8 @@
       "source_location": "L802",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_settingspanel",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "settingspanel()"
     },
     {
@@ -10857,8 +10978,8 @@
       "source_location": "L1443",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_completionsummary",
-      "community": 50,
-      "community_name": "copyText",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "completionsummary()"
     },
     {
@@ -10868,7 +10989,7 @@
       "source_location": "L1489",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_journeydrafts",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "journeydrafts"
     },
@@ -11055,7 +11176,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_webgl",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "webgl.ts"
     },
@@ -11066,7 +11187,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "app_src_webgl_webgl2available",
-      "community": 12,
+      "community": 50,
       "community_name": "App.tsx",
       "norm_label": "webgl2available()"
     },
@@ -11540,7 +11661,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "review-bookmark-conflict.spec.mjs"
     },
     {
@@ -11551,7 +11672,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_saved",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "saved()"
     },
     {
@@ -11562,7 +11683,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_save",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "save()"
     },
     {
@@ -11573,7 +11694,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_notice",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "notice()"
     },
     {
@@ -11584,7 +11705,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_durable",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "durable()"
     },
     {
@@ -11594,7 +11715,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_install",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "install()"
     },
@@ -11606,7 +11727,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_enter",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "enter()"
     },
     {
@@ -11617,7 +11738,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_prepare",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "prepare()"
     },
     {
@@ -11628,7 +11749,7 @@
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_shownotices",
       "community": 128,
-      "community_name": "value",
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "shownotices()"
     },
     {
@@ -11638,8 +11759,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_expectrecoveryactionfits",
-      "community": 153,
-      "community_name": "pack.spec.mjs",
+      "community": 128,
+      "community_name": "review-bookmark-conflict.spec.mjs",
       "norm_label": "expectrecoveryactionfits()"
     },
     {
@@ -11759,7 +11880,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_tests_review_session_recovery_spec_installsession",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "installsession()"
     },
@@ -11957,7 +12078,7 @@
       "source_location": "L244",
       "_origin": "ast",
       "id": "app_tests_review_update_cleanup_spec_failworkspacewrites",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "failworkspacewrites()"
     },
@@ -12045,7 +12166,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_tests_userflow_design_spec",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "userflow-design.spec.mjs"
     },
@@ -12056,7 +12177,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_tests_userflow_design_spec_overlap",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "overlap()"
     },
@@ -12067,7 +12188,7 @@
       "source_location": "L176",
       "_origin": "ast",
       "id": "app_tests_userflow_design_spec_value",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "value()"
     },
@@ -12089,7 +12210,7 @@
       "source_location": "L370",
       "_origin": "ast",
       "id": "app_tests_userflow_design_spec_expandedtextviewports",
-      "community": 128,
+      "community": 153,
       "community_name": "value",
       "norm_label": "expandedtextviewports"
     },
@@ -12963,6 +13084,402 @@
       "norm_label": "patient measurements"
     },
     {
+      "label": "distal.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "distal.py"
+    },
+    {
+      "label": "source_groups()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_source_groups",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "source_groups()"
+    },
+    {
+      "label": "download()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_download",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "download()"
+    },
+    {
+      "label": "sources()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L55",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_sources",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "sources()"
+    },
+    {
+      "label": "structure()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L66",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_structure",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "structure()"
+    },
+    {
+      "label": "target()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_target",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "target()"
+    },
+    {
+      "label": "center()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_center",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "center()"
+    },
+    {
+      "label": "align()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L101",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_align",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "align()"
+    },
+    {
+      "label": "endpoints()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L112",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_endpoints",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "endpoints()"
+    },
+    {
+      "label": "articulate()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L127",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_articulate",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "articulate()"
+    },
+    {
+      "label": "jaw()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L139",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_jaw",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "jaw()"
+    },
+    {
+      "label": "register()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L152",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_register",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "register()"
+    },
+    {
+      "label": "simplify()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L172",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_simplify",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "simplify()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L200",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "Export BoneHub Visible Human Female CT bone surfaces to the PalDawn stage. Run\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_distal_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "export bonehub visible human female ct bone surfaces to the paldawn stage. run..."
+    },
+    {
+      "label": "leg_muscle.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_leg_muscle",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "leg_muscle.py"
+    },
+    {
+      "label": "source()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L35",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_leg_muscle_source",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "source()"
+    },
+    {
+      "label": "muscle_key()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_leg_muscle_muscle_key",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "muscle_key()"
+    },
+    {
+      "label": "register()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L73",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_leg_muscle_register",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "register()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L104",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_leg_muscle_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "Export 74 Visible Human Female muscles in PalDawn's HRA coordinate frame. Run\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_leg_muscle_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "export 74 visible human female muscles in paldawn's hra coordinate frame. run..."
+    },
+    {
+      "label": "pack.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/pack.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_pack",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "pack.py"
+    },
+    {
+      "label": "build()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/pack.py",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_pack_build",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "build()"
+    },
+    {
+      "label": "Rebuild data for the pinned female additions. CI and the viewer use only the\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/pack.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_pack_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "rebuild data for the pinned female additions. ci and the viewer use only the..."
+    },
+    {
+      "label": "thorax.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_thorax",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "thorax.py"
+    },
+    {
+      "label": "inputs()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_thorax_inputs",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "inputs()"
+    },
+    {
+      "label": "bone()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_thorax_bone",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "bone()"
+    },
+    {
+      "label": "joint()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_thorax_joint",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "joint()"
+    },
+    {
+      "label": "export()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_thorax_export",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "export()"
+    },
+    {
+      "label": "Register BoneHub female thorax to HRA T1\u2013T12, adapting the remaining costal\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_thorax_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "register bonehub female thorax to hra t1\u2013t12, adapting the remaining costal..."
+    },
+    {
+      "label": "viscera.py",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "viscera.py"
+    },
+    {
+      "label": "masks()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera_masks",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "masks()"
+    },
+    {
+      "label": "place()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L83",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera_place",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "place()"
+    },
+    {
+      "label": "main()",
+      "file_type": "code",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L127",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera_main",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "main()"
+    },
+    {
+      "label": "Rebuild four female CT surfaces in PalDawn's HRA frame, from the repo root.\u2026",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera_rationale_1",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "rebuild four female ct surfaces in paldawn's hra frame, from the repo root...."
+    },
+    {
+      "label": "RAS voxels to left/up/anterior mm. Landmarks measured on HRA 1.5.",
+      "file_type": "rationale",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_viscera_rationale_84",
+      "community": 15,
+      "community_name": "distal.py",
+      "norm_label": "ras voxels to left/up/anterior mm. landmarks measured on hra 1.5."
+    },
+    {
       "label": "run-checks.mjs",
       "file_type": "code",
       "source_file": "pipeline/provenance/run-checks.mjs",
@@ -13036,7 +13553,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "audit_z_anatomy_blend.py"
     },
     {
@@ -13047,7 +13564,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_parse_args",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "parse_args()"
     },
     {
@@ -13058,7 +13575,7 @@
       "_origin": "ast",
       "id": "namespace",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "namespace"
     },
     {
@@ -13069,7 +13586,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "sha256()"
     },
     {
@@ -13080,7 +13597,7 @@
       "_origin": "ast",
       "id": "path",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "path"
     },
     {
@@ -13091,7 +13608,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_id_name",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "id_name()"
     },
     {
@@ -13102,7 +13619,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_linked_list",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "linked_list()"
     },
     {
@@ -13113,7 +13630,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_layer_data",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "layer_data()"
     },
     {
@@ -13124,7 +13641,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_triangle_area",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "triangle_area()"
     },
     {
@@ -13135,7 +13652,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_mesh_audit",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "mesh_audit()"
     },
     {
@@ -13146,7 +13663,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_curve_audit",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "curve_audit()"
     },
     {
@@ -13157,7 +13674,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_collection_audit",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "collection_audit()"
     },
     {
@@ -13168,7 +13685,7 @@
       "_origin": "ast",
       "id": "pipeline_provenance_tools_audit_z_anatomy_blend_main",
       "community": 15,
-      "community_name": "audit_z_anatomy_blend.py",
+      "community_name": "distal.py",
       "norm_label": "main()"
     },
     {
@@ -13373,7 +13890,7 @@
       "label": "APPROVAL",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L40",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_approval",
       "community": 4,
@@ -13384,7 +13901,7 @@
       "label": "REVIEW_APPLICABILITY",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L41",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_review_applicability",
       "community": 4,
@@ -13395,7 +13912,7 @@
       "label": "CODE_ALLOW",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L43",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_code_allow",
       "community": 4,
@@ -13406,7 +13923,7 @@
       "label": "CONTENT_ALLOW",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L44",
+      "source_location": "L45",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_content_allow",
       "community": 4,
@@ -13417,7 +13934,7 @@
       "label": "nonEmpty()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L46",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_nonempty",
       "community": 4,
@@ -13428,7 +13945,7 @@
       "label": "get()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L47",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_get",
       "community": 4,
@@ -13439,7 +13956,7 @@
       "label": "validDigest()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L48",
+      "source_location": "L49",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_validdigest",
       "community": 4,
@@ -13450,7 +13967,7 @@
       "label": "validateRecord()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L54",
+      "source_location": "L55",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_validaterecord",
       "community": 4,
@@ -13461,7 +13978,7 @@
       "label": "collectFiles()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L253",
+      "source_location": "L254",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_collectfiles",
       "community": 4,
@@ -13593,7 +14110,7 @@
       "label": "Reading and integrity",
       "file_type": "document",
       "source_file": "app/src/anatomy/UPSTREAM.md",
-      "source_location": "L57",
+      "source_location": "L60",
       "_origin": "ast",
       "id": "app_src_anatomy_upstream_reading_and_integrity",
       "community": 90,
@@ -13601,7 +14118,7 @@
       "norm_label": "reading and integrity"
     },
     {
-      "label": "README.md",
+      "label": "heart-study/README.md",
       "file_type": "document",
       "source_file": "content/graphics/heart-study/README.md",
       "source_location": "L1",
@@ -13609,7 +14126,7 @@
       "id": "content_graphics_heart_study_readme",
       "community": 125,
       "community_name": "Heart graphics workbench \u2014 first implementation",
-      "norm_label": "readme.md"
+      "norm_label": "heart-study/readme.md"
     },
     {
       "label": "Original heart form study",
@@ -13689,21 +14206,21 @@
       "norm_label": "explore the body"
     },
     {
-      "label": "Compare the two sources in the female view",
+      "label": "Compare female anatomy sources",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
       "source_location": "L26",
       "_origin": "ast",
-      "id": "docs_anatomy_lab_compare_the_two_sources_in_the_female_view",
+      "id": "docs_anatomy_lab_compare_female_anatomy_sources",
       "community": 90,
       "community_name": "Anatomy Lab \u2014 public educational preview",
-      "norm_label": "compare the two sources in the female view"
+      "norm_label": "compare female anatomy sources"
     },
     {
       "label": "Start the local lab",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L48",
+      "source_location": "L58",
       "_origin": "ast",
       "id": "docs_anatomy_lab_start_the_local_lab",
       "community": 90,
@@ -13714,7 +14231,7 @@
       "label": "Developer checks",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L68",
+      "source_location": "L78",
       "_origin": "ast",
       "id": "docs_anatomy_lab_developer_checks",
       "community": 90,
@@ -13725,7 +14242,7 @@
       "label": "Coverage and upstream parity",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L88",
+      "source_location": "L98",
       "_origin": "ast",
       "id": "docs_anatomy_lab_coverage_and_upstream_parity",
       "community": 90,
@@ -13736,7 +14253,7 @@
       "label": "Provenance and publication boundary",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L132",
+      "source_location": "L143",
       "_origin": "ast",
       "id": "docs_anatomy_lab_provenance_and_publication_boundary",
       "community": 90,
@@ -13747,7 +14264,7 @@
       "label": "Acceptance evidence",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L160",
+      "source_location": "L172",
       "_origin": "ast",
       "id": "docs_anatomy_lab_acceptance_evidence",
       "community": 90,
@@ -16547,6 +17064,72 @@
       "community": 25,
       "community_name": "PalDawn backlog #3: heart/coronary per-object asset audit dossier",
       "norm_label": "local enforcement status"
+    },
+    {
+      "label": "CREDITS.md",
+      "file_type": "document",
+      "source_file": "pipeline/anatomy/CREDITS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_credits",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "credits.md"
+    },
+    {
+      "label": "Female reference additions in PalDawn",
+      "file_type": "document",
+      "source_file": "pipeline/anatomy/CREDITS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_credits_female_reference_additions_in_paldawn",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "female reference additions in paldawn"
+    },
+    {
+      "label": "anatomy/README.md",
+      "file_type": "document",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_readme",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "anatomy/readme.md"
+    },
+    {
+      "label": "Female surface conversion",
+      "file_type": "document",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_readme_female_surface_conversion",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "female surface conversion"
+    },
+    {
+      "label": "Distribution",
+      "file_type": "document",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_readme_distribution",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "distribution"
+    },
+    {
+      "label": "Regenerate the conversion",
+      "file_type": "document",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "pipeline_anatomy_readme_regenerate_the_conversion",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "regenerate the conversion"
     },
     {
       "label": "Antaryaan to PalDawn Rename",
@@ -23907,18 +24490,6 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "indirect_call",
-      "context": "argument",
-      "confidence": "INFERRED",
-      "confidence_score": 0.8,
-      "source_file": "app/scripts/test-foundation-plus.mjs",
-      "source_location": "L164",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_scripts_test_foundation_plus",
-      "target": "app_graphics_scenepack_scenepackloader_asset"
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/graphics/tests/flow.spec.mjs",
@@ -26557,6 +27128,169 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces",
+      "target": "app_scripts_female_surfaces_asset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces",
+      "target": "app_scripts_female_surfaces_credits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces",
+      "target": "app_scripts_female_surfaces_digest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces",
+      "target": "app_scripts_female_surfaces_replacesurfaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces",
+      "target": "app_scripts_female_surfaces_triangles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-anatomy.mjs",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_anatomy",
+      "target": "app_scripts_female_surfaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_female_surfaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces_replacesurfaces",
+      "target": "app_scripts_female_surfaces_digest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces_replacesurfaces",
+      "target": "app_scripts_female_surfaces_asset",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/scripts/test-foundation-plus.mjs",
+      "source_location": "L164",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_test_foundation_plus",
+      "target": "app_scripts_female_surfaces_asset"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_female_surfaces_credits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/female-surfaces.mjs",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_female_surfaces_replacesurfaces",
+      "target": "app_scripts_female_surfaces_triangles",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_female_surfaces_replacesurfaces",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted_preparefitted",
+      "target": "app_scripts_female_surfaces_replacesurfaces"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "app/scripts/lab.mjs",
       "source_location": "L5",
       "weight": 1.0,
@@ -26877,7 +27611,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/package-anatomy.mjs",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_package_anatomy",
@@ -26989,7 +27723,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27000,7 +27734,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27011,7 +27745,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27022,7 +27756,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L29",
+      "source_location": "L30",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27033,7 +27767,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27044,7 +27778,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27055,7 +27789,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27066,7 +27800,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27077,7 +27811,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27088,7 +27822,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27100,7 +27834,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -27112,10 +27846,43 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
+      "target": "app_scripts_prepare_fitted_preparefitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L13",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_prepare_fitted_digest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_prepare_fitted_excluded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
       "target": "app_scripts_prepare_fitted_preparefitted",
       "confidence_score": 1.0
     },
@@ -27127,51 +27894,6 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_fitted",
-      "target": "app_scripts_prepare_fitted_digest",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L16",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_scripts_prepare_fitted",
-      "target": "app_scripts_prepare_fitted_excluded",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L24",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_scripts_prepare_fitted",
-      "target": "app_scripts_prepare_fitted_preparefitted",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L11",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_scripts_prepare_fitted",
-      "target": "app_scripts_prepare_fitted_read",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "calls",
-      "context": "call",
-      "confidence": "EXTRACTED",
-      "source_file": "app/scripts/prepare-fitted.mjs",
-      "source_location": "L25",
-      "weight": 1.0,
-      "_origin": "ast",
-      "source": "app_scripts_prepare_fitted_preparefitted",
       "target": "app_scripts_prepare_fitted_read",
       "confidence_score": 1.0
     },
@@ -27184,6 +27906,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_fitted_preparefitted",
+      "target": "app_scripts_prepare_fitted_read",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted_preparefitted",
       "target": "app_scripts_prepare_fitted_digest",
       "confidence_score": 1.0
     },
@@ -27191,7 +27925,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L131",
+      "source_location": "L161",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27213,7 +27947,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L118",
+      "source_location": "L148",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27224,7 +27958,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L114",
+      "source_location": "L144",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27235,7 +27969,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L130",
+      "source_location": "L160",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27246,7 +27980,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L178",
+      "source_location": "L208",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27257,7 +27991,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L180",
+      "source_location": "L210",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27268,7 +28002,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L130",
+      "source_location": "L160",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27279,7 +28013,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L175",
+      "source_location": "L205",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27290,7 +28024,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L118",
+      "source_location": "L148",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27301,7 +28035,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L168",
+      "source_location": "L198",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27312,7 +28046,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L198",
+      "source_location": "L228",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27323,7 +28057,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L189",
+      "source_location": "L219",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27480,7 +28214,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L139",
+      "source_location": "L169",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27492,7 +28226,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L53",
+      "source_location": "L70",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -29970,6 +30704,30 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_groupsource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_partsource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
       "target": "app_src_anatomy_fittedlayers_usereferencefile",
       "confidence_score": 1.0
     },
@@ -30363,6 +31121,30 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L248",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_groupsource"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L280",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_partsource"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
       "source_location": "L44",
       "weight": 1.0,
       "_origin": "ast",
@@ -30435,7 +31217,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L315",
+      "source_location": "L316",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30447,7 +31229,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L316",
+      "source_location": "L317",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30459,7 +31241,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L289",
+      "source_location": "L290",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30483,7 +31265,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L295",
+      "source_location": "L296",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30507,7 +31289,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L289",
+      "source_location": "L290",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30538,10 +31320,45 @@
       "target": "app_src_state_settings_usesettings"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_anatomy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_anatomy_part",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L16",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_files",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_fittedlayers",
@@ -30552,7 +31369,51 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/FittedLayers.tsx",
-      "source_location": "L3",
+      "source_location": "L41",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_groupsource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_mode",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_partsource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_sources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_fittedlayers",
@@ -30606,6 +31467,42 @@
       "source": "app_src_anatomy_referenceviewer",
       "target": "app_src_anatomy_fittedlayers_fittedlayers",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers_groupsource",
+      "target": "app_src_anatomy_fittedlayers_partsource",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer",
+      "target": "app_src_anatomy_fittedlayers_partsource",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer_referenceviewer",
+      "target": "app_src_anatomy_fittedlayers_partsource"
     },
     {
       "relation": "imports_from",
@@ -45454,6 +46351,899 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_align",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_articulate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L97",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_download",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L112",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_endpoints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L139",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_jaw",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L200",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L152",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L172",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_source_groups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_sources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L66",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal",
+      "target": "pipeline_anatomy_distal_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_rationale_1",
+      "target": "pipeline_anatomy_distal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_distal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_distal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_sources",
+      "target": "pipeline_anatomy_distal_source_groups",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_download",
+      "target": "path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_download",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_sources",
+      "target": "pipeline_anatomy_distal_download",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_distal_download",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_inputs",
+      "target": "pipeline_anatomy_distal_download"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L208",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_main",
+      "target": "pipeline_anatomy_distal_sources",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_sources",
+      "target": "path"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_sources",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L210",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_main",
+      "target": "pipeline_anatomy_distal_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_register",
+      "target": "pipeline_anatomy_distal_structure",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L153",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_register",
+      "target": "pipeline_anatomy_distal_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_distal_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_main",
+      "target": "pipeline_anatomy_distal_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_distal_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L81",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_export",
+      "target": "pipeline_anatomy_distal_target",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_jaw",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L228",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_main",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L161",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_register",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 0.5
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_main",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_register",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_export",
+      "target": "pipeline_anatomy_distal_center",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_register",
+      "target": "pipeline_anatomy_distal_align",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_articulate",
+      "target": "pipeline_anatomy_distal_endpoints",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L168",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_register",
+      "target": "pipeline_anatomy_distal_articulate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_register",
+      "target": "pipeline_anatomy_distal_jaw",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L209",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_main",
+      "target": "pipeline_anatomy_distal_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/distal.py",
+      "source_location": "L218",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_distal_main",
+      "target": "pipeline_anatomy_distal_simplify",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_leg_muscle_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_leg_muscle_muscle_key",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_leg_muscle_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle",
+      "target": "pipeline_anatomy_leg_muscle_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_rationale_1",
+      "target": "pipeline_anatomy_leg_muscle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_leg_muscle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_main",
+      "target": "pipeline_anatomy_leg_muscle_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_leg_muscle_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_export",
+      "target": "pipeline_anatomy_leg_muscle_source",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_main",
+      "target": "pipeline_anatomy_leg_muscle_muscle_key",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_main",
+      "target": "pipeline_anatomy_leg_muscle_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/leg_muscle.py",
+      "source_location": "L138",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_leg_muscle_main",
+      "target": "pipeline_anatomy_thorax_bone"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/pack.py",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_pack",
+      "target": "pipeline_anatomy_pack_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/pack.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_pack_rationale_1",
+      "target": "pipeline_anatomy_pack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/pack.py",
+      "source_location": "L61",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_pack_build",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L40",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_thorax_bone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_thorax_export",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_thorax_inputs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax",
+      "target": "pipeline_anatomy_thorax_joint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_rationale_1",
+      "target": "pipeline_anatomy_thorax",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L35",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_inputs",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_export",
+      "target": "pipeline_anatomy_thorax_bone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/thorax.py",
+      "source_location": "L170",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_thorax_export",
+      "target": "pipeline_anatomy_thorax_joint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L127",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera",
+      "target": "pipeline_anatomy_viscera_main",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L47",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera",
+      "target": "pipeline_anatomy_viscera_masks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera",
+      "target": "pipeline_anatomy_viscera_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_rationale_1",
+      "target": "pipeline_anatomy_viscera",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_main",
+      "target": "pipeline_anatomy_viscera_masks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_masks",
+      "target": "pipeline_provenance_tools_audit_z_anatomy_blend_sha256"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_main",
+      "target": "pipeline_anatomy_viscera_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/viscera.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_viscera_rationale_84",
+      "target": "pipeline_anatomy_viscera_place",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/run-checks.mjs",
       "source_location": "L18",
       "weight": 1.0,
@@ -45888,7 +47678,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L40",
+      "source_location": "L41",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45899,7 +47689,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L43",
+      "source_location": "L44",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45932,7 +47722,7 @@
       "relation": "indirect_call",
       "confidence": "INFERRED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L270",
+      "source_location": "L271",
       "weight": 1.0,
       "_origin": "ast",
       "context": "argument",
@@ -45944,7 +47734,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L44",
+      "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45955,7 +47745,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L47",
+      "source_location": "L48",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45988,7 +47778,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L46",
+      "source_location": "L47",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -46010,7 +47800,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L41",
+      "source_location": "L42",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -46043,7 +47833,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L54",
+      "source_location": "L55",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -46054,7 +47844,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L48",
+      "source_location": "L49",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -46078,7 +47868,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L101",
+      "source_location": "L102",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46090,7 +47880,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L84",
+      "source_location": "L85",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46102,7 +47892,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L82",
+      "source_location": "L83",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46114,7 +47904,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L245",
+      "source_location": "L246",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46126,7 +47916,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L137",
+      "source_location": "L138",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46138,7 +47928,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L192",
+      "source_location": "L193",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46150,7 +47940,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L85",
+      "source_location": "L86",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46162,7 +47952,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L122",
+      "source_location": "L123",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46174,7 +47964,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L86",
+      "source_location": "L87",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46186,7 +47976,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L87",
+      "source_location": "L88",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46198,7 +47988,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L103",
+      "source_location": "L104",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46210,7 +48000,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L104",
+      "source_location": "L105",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46221,7 +48011,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46233,7 +48023,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L74",
+      "source_location": "L75",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46245,7 +48035,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L76",
+      "source_location": "L77",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -46332,8 +48122,30 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/UPSTREAM.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_upstream",
+      "target": "pipeline_anatomy_credits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/UPSTREAM.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_upstream",
+      "target": "pipeline_anatomy_readme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L144",
+      "source_location": "L156",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -46366,7 +48178,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/UPSTREAM.md",
-      "source_location": "L57",
+      "source_location": "L60",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_upstream_human_atlas_adaptation",
@@ -46443,7 +48255,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L162",
+      "source_location": "L174",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -46454,7 +48266,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L45",
+      "source_location": "L55",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -46465,7 +48277,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L163",
+      "source_location": "L175",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -46473,10 +48285,21 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/ANATOMY-LAB.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "docs_anatomy_lab",
+      "target": "pipeline_anatomy_credits",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L160",
+      "source_location": "L172",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -46487,7 +48310,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L88",
+      "source_location": "L98",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -46498,7 +48321,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L68",
+      "source_location": "L78",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -46520,7 +48343,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L132",
+      "source_location": "L143",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -46531,7 +48354,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L48",
+      "source_location": "L58",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -46546,7 +48369,7 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_explore_the_body",
-      "target": "docs_anatomy_lab_compare_the_two_sources_in_the_female_view",
+      "target": "docs_anatomy_lab_compare_female_anatomy_sources",
       "confidence_score": 1.0
     },
     {
@@ -49000,6 +50823,61 @@
       "_origin": "ast",
       "source": "docs_research_paldawn_heart_coronary_asset_audit_geometry_and_mesh_defect_risks",
       "target": "docs_research_paldawn_heart_coronary_asset_audit_z_anatomy_heart_meshes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/CREDITS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_credits",
+      "target": "pipeline_anatomy_credits_female_reference_additions_in_paldawn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_readme",
+      "target": "pipeline_anatomy_credits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_readme",
+      "target": "pipeline_anatomy_readme_female_surface_conversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_readme_female_surface_conversion",
+      "target": "pipeline_anatomy_readme_distribution",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "pipeline/anatomy/README.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "pipeline_anatomy_readme_female_surface_conversion",
+      "target": "pipeline_anatomy_readme_regenerate_the_conversion",
       "confidence_score": 1.0
     },
     {
@@ -52020,5 +53898,5 @@
       "source_file": "docs/plans/2026-10-19-scheduled-phases.md"
     }
   ],
-  "built_at_commit": "31d986a5aad7a3390c03a167195d6a5a6137639b"
+  "built_at_commit": "1401b118f44de262995ba9060eb1336ae2cb48c5"
 }

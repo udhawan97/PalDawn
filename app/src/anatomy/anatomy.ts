@@ -18,7 +18,7 @@ export const SYSTEMS: {id:SystemId;name:string;color:string}[] = [
  {id:'pregnancy',name:'Pregnancy reference',color:'#b88380'},
  {id:'connective',name:'Connective tissue',color:'#aec3bb'},
 ];
-export interface Part {graft?:'bp3d-male';id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
+export interface Part {graft?:'bp3d-male'|'bonehub'|'hra-1.10'|'denver'|'ct';sourcePart?:string;id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
 export interface Concept {id:string;name:string;elements:string[]}
 export interface Atlas {version:string;sex?:'male'|'female';source?:string;scope?:string;parts:Part[];concepts:Concept[];chunks:{url:string;bytes:number;gzip?:string;gzipBytes?:number}[];triangles:number}
 export type View = 'three-quarter'|'front'|'back'|'side';

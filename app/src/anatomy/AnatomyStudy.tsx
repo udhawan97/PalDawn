@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { DEFAULT_VISIBLE, SYSTEMS, type Atlas, type Concept, type SceneState, type SystemId, type View } from './anatomy'
 import { ORGAN_ANCHORS, studyId, relatedLessons, searchStructures, SYSTEM_READING } from './studyLinks'
-import { FittedLayers, useReferenceFile } from './FittedLayers'
+import { FittedLayers, groupSource, partSource, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
 import { registerAtlasTools } from './agent-tools'
 import { useAtlas } from '../state/atlas'
@@ -185,7 +185,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
   const selectedParts = chosen?.elements.flatMap(id => { const part = parts.get(id); return part ? [part] : [] }) ?? []
   const selectedSystems = [...new Set(selectedParts.map(p => p.system))]
   const availableSystems = SYSTEMS.filter(system => atlas?.parts.some(p => p.system === system.id))
-  const hasFit = sex === 'female' && layers.enabled
+  const hasFit = sex === 'female' && layers.mode === 'full'
   const tourSystems = availableSystems.filter(s => s.id !== 'pregnancy' && s.id !== 'integumentary')
   const activeContext = sex === 'female' ? context?.femaleSystems : context?.systems
   const activeStructures = sex === 'female' ? { ...context?.structures, ...context?.femaleStructures } : context?.structures
@@ -223,12 +223,13 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
   return <main className="anatomy-study">
     <header className="study-header"><div><p className="study-kicker">PALDAWN / ANATOMY LAB</p><h1>Know the body.<br className="mobile-break"/> Follow the connections.</h1></div><div className="study-header-controls"><div className="study-reference-switch" role="group" aria-label="Reference anatomy"><button aria-pressed={sex === 'male'} onClick={() => changeSex('male')}>Male reference</button><button aria-pressed={sex === 'female'} onClick={() => changeSex('female')}>Female reference</button></div><button className="study-layout-toggle" aria-pressed={researchFocus} onClick={() => setResearchFocus(v => !v)}>{researchFocus ? 'Show library' : 'Focus on research'}</button><button onClick={() => onClose()}>Back to PalDawn ↗</button></div></header>
     <div className="study-scope">
-      {sex === 'female' && <FittedLayers enabled={layers.enabled} toggle={() => {
-        reset(); setFilter('all'); setPage(0); setQuery(''); setSceneError(''); setProgress(0); setAtlas(null); layers.toggle()
+      {sex === 'female' && <FittedLayers mode={layers.mode} change={next => {
+        reset(); setFilter('all'); setPage(0); setQuery(''); setSceneError(''); setProgress(0); setAtlas(null); layers.change(next)
       }} />}
       <span>Educational preview · Qualified anatomy and clinical review pending · {sex === 'male'
         ? 'BodyParts3D adult male reference · Anatomical variations are not fully represented.'
-        : layers.enabled ? 'HRA female anatomy with approximate layers fitted from a male reference. Turn off Fitted layers for HRA alone.'
+        : hasFit ? 'Full includes 1,439 male-derived meshes out of 2,493. Choose Female sources only to hide them.'
+          : layers.mode === 'female' ? 'Female sources only · Partial coverage and approximate placement.'
           : 'Original HRA female anatomy · Partial skeleton and muscles.'}</span>
     </div>
     {studyStatus ? <p className="study-storage-status" role="status" data-persisted={studyPersisted}>{studyStatus}</p> : null}
@@ -244,7 +245,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
           <label className="study-check"><input type="checkbox" checked={savedOnly} onChange={e => { setSavedOnly(e.target.checked); setPage(0) }}/> Saved study list ({saved.length})</label>
           {atlas === null && saved.length ? <p className="study-note">Saved structure IDs are waiting for this reference inventory to load.</p> : unavailableSaved.length ? <details className="study-unavailable"><summary>{unavailableSaved.length} unavailable saved {unavailableSaved.length === 1 ? 'structure' : 'structures'}</summary>{unavailableSaved.map(id => <div key={id}><code>{id}</code><button onClick={() => setSaved(current => current.filter(candidate => candidate !== id))}>Remove</button></div>)}<p className="study-note">Preserved for backup recovery; no structure was substituted by name.</p></details> : null}
           <p role="status" className="study-count">{results.length.toLocaleString()} concepts · {atlas?.parts.length.toLocaleString() ?? '…'} source meshes</p>
-          <div className="study-results">{results.slice(page * 40, (page + 1) * 40).map(c => <button key={c.id} aria-pressed={chosen?.id === c.id} onClick={() => choose(c)}><strong>{c.name}</strong><span>{c.id}{sex === 'female' && parts.get(c.elements[0])?.graft ? ' · fitted' : ''} · {c.elements.length} {c.elements.length === 1 ? 'piece' : 'pieces'} <b>↗</b></span></button>)}{atlas && results.length === 0 ? <p>No structures match. Try another name, source ID, or system.</p> : null}</div>
+          <div className="study-results">{results.slice(page * 40, (page + 1) * 40).map(c => <button key={c.id} aria-pressed={chosen?.id === c.id} onClick={() => choose(c)}><strong>{c.name}</strong><span>{c.id}{sex === 'female' && ' · ' + groupSource(c.elements.map(id => parts.get(id)!))} · {c.elements.length} {c.elements.length === 1 ? 'piece' : 'pieces'} <b>↗</b></span></button>)}{atlas && results.length === 0 ? <p>No structures match. Try another name, source ID, or system.</p> : null}</div>
           <div className="study-pagination"><button disabled={page === 0} onClick={() => setPage(p => p - 1)}>Previous</button><span>{results.length ? page + 1 : 0} / {Math.ceil(results.length / 40)}</span><button disabled={(page + 1) * 40 >= results.length} onClick={() => setPage(p => p + 1)}>Next</button></div>
         </>}
       </aside>
@@ -264,7 +265,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
         <h2 ref={title} tabIndex={-1}>{concealed ? 'Name this structure' : chosen?.name ?? 'Start with one structure.'}</h2>
         {chosen ? <>
           {concealed ? <><p>Use its shape and position to recall its name.</p><button onClick={() => setRevealed(true)}>Reveal answer</button></> : <>
-            <p className="study-meta">{chosen.id}{sex === 'female' && (selectedParts.some(p => p.graft) ? ' · Fitted from male BodyParts3D' : ' · HRA female')} · {selectedParts.length} source {selectedParts.length === 1 ? 'mesh' : 'meshes'}</p>
+            <p className="study-meta">{chosen.id}{sex === 'female' && (' · ' + groupSource(selectedParts))} · {selectedParts.length} source {selectedParts.length === 1 ? 'mesh' : 'meshes'}</p>
             <div className="study-actions"><button aria-pressed={state.isolate} onClick={() => setState(s => ({ ...s, isolate: !s.isolate, selected: chosen.elements, explode: 0 }))}>{state.isolate ? 'Show surroundings' : 'Isolate structure'}</button><button aria-pressed={saved.includes(chosen.id)} onClick={() => setSaved(s => s.includes(chosen.id) ? s.filter(id => id !== chosen.id) : [...s, chosen.id])}>{saved.includes(chosen.id) ? 'Remove from study list' : 'Add to study list'}</button><button onClick={() => { setChosen(null); setQuiz(false); setState(s => ({ ...s, selected: [], isolate: false })); updateStudy(current => ({ ...current, lastSelection: { ...current.lastSelection, [sex]: null } }), 'Last selected structure cleared.') }}>Clear selection</button></div>
             <details><summary>Structure overview & system context</summary><h3>{activeStructures?.[chosen.name.toLowerCase()] ? 'Structure overview' : 'System context'}</h3>
             <p>{activeStructures?.[chosen.name.toLowerCase()] ?? selectedSystems.map(id => activeContext?.[id]).filter(Boolean).join(' ')}</p><p className="study-note">Adapted Human Atlas context · Unreviewed. A system overview does not describe every individual structure.</p>
@@ -276,7 +277,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
             {selectedSystems.map(id => <a className="study-reading" key={id} href={`https://medlineplus.gov/${sex === 'female' && id === 'reproductive' ? 'femalereproductivesystem.html' : SYSTEM_READING[id].path}`} target="_blank" rel="noreferrer">{sex === 'female' && id === 'reproductive' ? 'Female reproductive health' : SYSTEM_READING[id].title} ↗</a>)}
             <a className="study-reading" href={`https://medlineplus.gov/search/?query=${encodeURIComponent(chosen.name + ' disorders')}`} target="_blank" rel="noreferrer">Search MedlinePlus for {chosen.name} ↗</a>
             <p className="study-note">Source: MedlinePlus, National Library of Medicine. Reading links open externally.</p>
-            </details><details><summary>Included source pieces ({selectedParts.length})</summary><div className="study-members">{selectedParts.map(p => <button key={p.id} onClick={() => choosePart(p.id)}>{p.name}<small>{p.id}</small></button>)}</div></details>
+            </details><details><summary>Included source pieces ({selectedParts.length})</summary><div className="study-members">{selectedParts.map(p => <button key={p.id} onClick={() => choosePart(p.id)}>{p.name}<small>{p.id}{sex === 'female' && ' · ' + partSource(p)}{p.sourcePart && ' · ' + p.sourcePart}</small></button>)}</div></details>
           </>}
           {quiz && revealed ? <button onClick={recall}>Next recall card</button> : null}
         </> : <p>Select any part of the model or search the full inventory. Then move from its source identity to organ-level pathways and further reading.</p>}
@@ -320,7 +321,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
           </div>
         </details>
         <div className="study-recall"><h3>Practice recall</h3><p>Identify one visible structure, then reveal its source name. This is self-study, not an assessed exam.</p><button disabled={!atlas || !state.visible.length || textOnly || Boolean(sceneError) || progress < 100} onClick={recall}>Identify a structure</button></div>
-        <details className="study-credits"><summary>Coverage, sources & credits</summary><a href={`${import.meta.env.BASE_URL}anatomy/NOTICES.txt`} target="_blank" rel="noreferrer">Software and data credits ↗</a><p>{atlas?.concepts.length.toLocaleString() ?? '…'} named concepts can group multiple meshes. {sex === 'male' ? 'The adult male reference does not cover female-specific anatomy.' : 'The female HRA assembly has partial skeleton and muscles. ImliStack fitted supplemental BodyParts3D anatomy to female landmarks. Shapes and positions are approximate. Eight pregnancy reference meshes are hidden by default.'} Developmental stages and many variations remain outside these datasets. Ailment coverage is incomplete.</p><p>Viewer adapted from <a href="https://github.com/ashemag/human-atlas" target="_blank" rel="noreferrer">Human Atlas by ashemag</a> (MIT). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Female reference: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, 3D Reference Organ Set for Female v1.5 (2023), CC BY 4.0.</p><a href={`${import.meta.env.BASE_URL}anatomy/ATTRIBUTION.md`} target="_blank" rel="noreferrer">Full anatomy attribution and adaptations</a><p>PalDawn adds its own study interface, recall practice, local study lists and disease-pathway navigation. Education only; not diagnosis or clinical guidance.</p></details>
+        <details className="study-credits"><summary>Coverage, sources & credits</summary><a href={`${import.meta.env.BASE_URL}anatomy/NOTICES.txt`} target="_blank" rel="noreferrer">Software and data credits ↗</a><p>{atlas?.concepts.length.toLocaleString() ?? '…'} named concepts can group multiple meshes. {sex === 'male' ? 'The adult male reference does not cover female-specific anatomy.' : 'Female sources include the Human Reference Atlas, BoneHub, University of Denver and TotalSegmentator. Full detail also includes male BodyParts3D anatomy fitted by ImliStack. Female sources only excludes the BodyParts3D fits. The HRA female reference includes shared models such as the Allen brain. Registration between sources is approximate. Gaps and overlaps are possible. Eight pregnancy reference meshes are hidden by default.'} Developmental stages and many variations remain outside these datasets. Ailment coverage is incomplete.</p><p>Viewer adapted from <a href="https://github.com/ashemag/human-atlas" target="_blank" rel="noreferrer">Human Atlas by ashemag</a> (MIT). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Female reference: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, 3D Reference Organ Set for Female v1.5 (2023), CC BY 4.0.</p><a href={`${import.meta.env.BASE_URL}anatomy/ATTRIBUTION.md`} target="_blank" rel="noreferrer">Full anatomy attribution and adaptations</a><p>PalDawn adds its own study interface, recall practice, local study lists and disease-pathway navigation. Education only; not diagnosis or clinical guidance.</p></details>
       </aside>
     </div>
     <nav className="study-mobile-nav" aria-label="Study panels"><button aria-pressed={tab === 'structures'} onClick={() => setTab('structures')}>Search</button><button aria-pressed={tab === 'systems'} onClick={() => setTab('systems')}>Systems</button><button aria-pressed={tab === 'study'} onClick={() => setTab('study')}>Study</button></nav>

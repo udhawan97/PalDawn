@@ -143,7 +143,7 @@ export default function AnatomyScene({atlas,state,onSelect,onProgress,onError}:P
   };
   renderer.domElement.addEventListener('pointerdown',down);renderer.domElement.addEventListener('pointermove',move);renderer.domElement.addEventListener('pointerup',up);renderer.domElement.addEventListener('pointercancel',cancel);
   const enabled=new Uint8Array(atlas.parts.length);
-  const fitted=atlas.parts.some(p=>p.graft);
+  const fitted=atlas.parts.some(p=>p.graft==='bp3d-male');
   // The fitted abdominal wall intersects native viscera. Reveal those interiors
   // on separation, dissection, selection, or when muscles are switched off.
   const interior=atlas.parts.map(p=>fitted&&['digestive','lymphatic','urinary'].includes(p.system));

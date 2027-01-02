@@ -1,3 +1,4 @@
+import { surfacePin } from './female-surfaces.mjs'
 import { execFileSync } from 'node:child_process'
 import { mkdtempSync, cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
@@ -26,6 +27,6 @@ await import('./prepare-anatomy-reading.mjs')
 const atlas = JSON.parse(readFileSync(join(pack, 'models/atlas.json')))
 const female = JSON.parse(readFileSync(join(pack, 'models/atlas-female.json')))
 const fitted = prepareFitted(pack, atlas, female)
-const files = ['models/atlas.json', 'models/atlas-female-fitted.json', 'models/atlas-female.json', 'context.json', 'ATTRIBUTION.md', ...[...atlas.chunks, ...fitted.chunks].flatMap(c => [c.url, c.gzip].filter(Boolean).map(url => 'models/' + url.split('/').pop()))]
-writeFileSync(join(pack, 'manifest.json'), JSON.stringify({ upstream: pin, femaleUpstream: femalePin, fittedUpstream: fittedPin, review: 'pending', files: Object.fromEntries(files.map(file => [file, createHash('sha256').update(readFileSync(join(pack, file))).digest('hex')])) }, null, 2))
+const files = ['models/atlas.json', 'models/atlas-female-only.json', 'models/atlas-female-fitted.json', 'models/atlas-female.json', 'context.json', 'ATTRIBUTION.md', ...[...atlas.chunks, ...fitted.chunks].flatMap(c => [c.url, c.gzip].filter(Boolean).map(url => 'models/' + url.split('/').pop()))]
+writeFileSync(join(pack, 'manifest.json'), JSON.stringify({ upstream: pin, femaleUpstream: femalePin, fittedUpstream: fittedPin, surfacePin, review: 'pending', files: Object.fromEntries(files.map(file => [file, createHash('sha256').update(readFileSync(join(pack, file))).digest('hex')])) }, null, 2))
 console.log(`Prepared ${atlas.parts.length} meshes and ${atlas.concepts.length} concepts for the educational preview at ${pack}.`)

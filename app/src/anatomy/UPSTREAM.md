@@ -44,15 +44,18 @@ ImliStack fitted bones to HRA landmarks, then used nearby bone transforms
 to position soft tissues. These placements are approximations derived from
 a male reference. They provide no additional female scan evidence.
 
-PalDawn prepares raw and gzip versions of the six additional chunks. The
-catalog omits 41 pieces because of overlap, pelvic floor anatomy or uncertainty
-about labels or placement. The 1,605 retained pieces form separate groups by
-direct BodyParts3D concept ID. A further 1,126 compound selections include every member of the source group. The 888 HRA meshes and 1,073 HRA concept groups
-keep their original membership.
+PalDawn filters 41 overlapping or uncertain pieces and replaces 166 of the
+1,605 remaining meshes with [female-source geometry](../../../pipeline/anatomy/CREDITS.md).
+Reusing the keys preserves saved selections and every membership. The prefix
+`G_FJ` identifies a display key. Read `graft` and `sourcePart` for the actual
+geometry source. Mixed groups show a breakdown in the study panel.
 
-The default `models/atlas-female-fitted.json` contains 2,493 meshes and 3,491
-concepts across 16 display systems. Turning off **Fitted layers** selects
-`models/atlas-female.json`, the original HRA inventory.
+The default `atlas-female-fitted.json` includes 2,493 meshes and 3,491 concepts.
+The 1,439 remaining male fits are packed into separate buffers. The
+`atlas-female-only.json` inventory uses the first 13 buffers, including 888
+original HRA meshes and 166 female additions. It retains only the 1,364
+complete groups. Original HRA uses the same ten source buffers as before.
+The [conversion guide](../../../pipeline/anatomy/README.md) describes regeneration.
 
 ## Reading and integrity
 

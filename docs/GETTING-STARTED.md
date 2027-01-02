@@ -5,10 +5,10 @@ Choose **Male** or **Female** and wait for the selected reference to load.
 Use **Expand** to separate its pieces and **Reassemble** to put them back.
 Keep an internet connection for model data. No installation is required.
 
-**Female** opens with **Fitted layers** on. Turn them off to see the original
-Human Reference Atlas (HRA) model. Switch them back on to explore additional
-bones, muscles, vessels and nerves. Their shapes come from the male BodyParts3D
-reference, with positions adjusted to approximate the female anatomy.
+Choose **Female** and use the source menu above the model.
+**Full** includes supplemental male-derived layers. [Female sources only](https://udhawan97.github.io/PalDawn/?reference=female&layers=female)
+shows female reference anatomy without those layers. **Original HRA** restores
+the initial 888-piece reference. Placements across datasets are approximate.
 
 ## Start with an organ
 

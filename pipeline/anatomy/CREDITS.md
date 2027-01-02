@@ -1,0 +1,27 @@
+## Female reference additions in PalDawn
+
+All of these data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The full view also uses male-derived BodyParts3D pieces, identified in the study panel.
+The Female sources only view removes those pieces, including the fitted costal cartilage.
+Sources describe geometry, not clinical validation of the assembled pose.
+
+* **79 bones** from Seyed Hamidreza Alavi and Malte Asseln, [Visible Human 3D Models](https://doi.org/10.57967/hf/10464), 2026,
+  [BoneHub CT, 02_Female](https://huggingface.co/datasets/BoneHub/visible-human-3d-models/tree/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female).
+  PalDawn matched ribs to thoracic vertebrae, adjusted the shoulder girdle, jaw, hands and feet to the pose, and simplified surfaces.
+  PalDawn also repositioned 14 costal cartilages and the xiphoid and smoothed the fit of two great saphenous veins. These retain their BodyParts3D attribution.
+* **74 lower-limb muscles** from Thor E. Andreassen, Donald R. Hume, Landon D. Hamilton, Karen E. Walker,
+  Sean E. Higinbotham and Kevin B. Shelburne, [Visible Human Female](https://digitalcommons.du.edu/visiblehuman/1/), University of Denver, 2022.
+  [Andreassen et al., Scientific Data 10, 34 (2023)](https://doi.org/10.1038/s41597-022-01905-2)
+  also supplied the aligned CT used by BoneHub. Original imagery courtesy of the U.S. National Library of Medicine, Visible Human Project.
+  [enruben/human-atlas](https://github.com/enruben/human-atlas/tree/4f8935a54aac1b9158cd6d9ba1da2d2f93301752)
+  simplified the original geometry. PalDawn registered the muscles to the HRA pelvis, femora and lower legs and kept the HRA rectus femoris pair.
+* **Nine study meshes** from [HRA United Female v1.10](https://lod.humanatlas.io/ref-organ/united-female/v1.10), Kristen Browne and Heidi Schlehlein,
+  HuBMAP, 2026, via [slorksmo/Human-Atlas](https://github.com/slorksmo/Human-Atlas/blob/831234cef6e6e75977f3cc9dc810ecd370e6a5c9/public/ATTRIBUTION.md). PalDawn registered the sternum and oral surfaces, combined tongue regions and reduced triangle counts.
+* **Four organ surfaces** from Wasserthal et al., [TotalSegmentator v2.0.1](https://doi.org/10.5281/zenodo.10047292),
+  [female CT example via PyVista](https://github.com/pyvista/vtk-data/blob/5a3de12d34c24aa5dd5e5db1cbc2defebc0d4da3/Data/whole_body_ct/README.md).
+  PalDawn isolated connected masks, smoothed extracted surfaces and placed them near HRA landmarks.
+  The site publishes no CT volumes.
+
+PalDawn reuses display identifiers and groupings to preserve study selections. These are educational
+surface models from multiple sources. Registrations can leave gaps and intersections. They cannot
+establish dimensions, anatomical variation or differences between sexes. Qualified review is pending.
