@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import type { Part } from './anatomy'
+import type { Atlas, Part } from './anatomy'
 
 const files = { full: 'atlas-female-fitted.json', female: 'atlas-female-only.json', hra: 'atlas-female.json' }
 type Mode = keyof typeof files
@@ -32,14 +32,27 @@ const sources = {
   'bp3d-male': 'Fitted from male BodyParts3D',
   'hra-1.10': 'HRA female v1.10',
   bonehub: 'Female CT · BoneHub',
+  utah: 'Female CT · Utah',
+  vienna: 'Female CT · Vienna',
   denver: 'Visible Human Female · Denver',
   ct: 'Female CT · TotalSegmentator',
 }
 
-export const partSource = (p: Part) => p.graft ? sources[p.graft] : 'HRA female v1.5'
+export function fullCoverage(atlas: Atlas | null) {
+  if (!atlas) return 'Full model includes male fits'
+  const fits = atlas.parts.filter(p => p.graft === 'bp3d-male').length
+  return `Full model includes ${fits.toLocaleString()} male-derived meshes out of ${atlas.parts.length.toLocaleString()}`
+}
+
+export const partSource = (p: Part) => groupSource([p])
 
 export function groupSource(parts: Part[]) {
-  const labels = new Set(parts.map(partSource))
-  if (labels.size === 1) return partSource(parts[0])
-  return parts.some(p => p.graft === 'bp3d-male') ? 'Female sources and male fits' : 'Multiple female sources'
+  const grafts = new Set(parts.map(p => p.graft))
+  let label = grafts.has('bp3d-male') ? 'Female sources and male fits' : 'Multiple female sources'
+  if (grafts.size === 1) {
+    const { graft } = parts[0]
+    label = graft ? sources[graft] : 'HRA female v1.5'
+  }
+  const splitDigits = parts.some(p => p.graft === 'bonehub' && p.sourcePart?.startsWith('PHALANGE_HAND_'))
+  return splitDigits ? label + ' · Estimated finger joint boundaries' : label
 }

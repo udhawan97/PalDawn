@@ -7,7 +7,7 @@ import { gzipSync } from 'three/addons/libs/fflate.module.js'
 
 const digest = data => createHash('sha256').update(data).digest('hex')
 const asset = name => readFileSync(new URL('../../pipeline/anatomy/' + name, import.meta.url))
-export const surfacePin = '5f2b7353adeab5e993a9fad54d17dde27505ad8ecb10df2a9a8d4e3882f22e72'
+export const surfacePin = '6b8bd28dbabcaf8f8cd969284d2f6d22f65fc7050d05ec0676573de4db45eeed'
 export const credits = asset('CREDITS.md')
 
 // Pack by source so excluding male fits also excludes those bytes from downloads.

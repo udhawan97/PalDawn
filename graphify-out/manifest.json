@@ -10,8 +10,8 @@
     "semantic_hash": ""
   },
   "app/src/App.tsx": {
-    "mtime": 1798808175.294423,
-    "ast_hash": "4d58f4d35cd36f0c01dfd2b552541e14",
+    "mtime": 1798884755.8392239,
+    "ast_hash": "d244ee65a516c32485bc667f9da2fd5d",
     "semantic_hash": ""
   },
   "app/src/main.tsx": {
@@ -35,7 +35,7 @@
     "semantic_hash": "320c821fd038cc4496453e90afeb01ce"
   },
   "app/third-party-license-inventory.json": {
-    "mtime": 1798880401.3349965,
+    "mtime": 1798880960.8043163,
     "ast_hash": "45cb9790206caa03a98d9eff7158aab4",
     "semantic_hash": ""
   },
@@ -185,8 +185,8 @@
     "semantic_hash": "617f21ae59c53554813e14985df7c19f"
   },
   "pipeline/provenance/validate.mjs": {
-    "mtime": 1798879939.3945277,
-    "ast_hash": "dbc97329c65036a2486ece41c21e04c1",
+    "mtime": 1798884630.491633,
+    "ast_hash": "019147c84ac004b6f3a9cc0442d27c5c",
     "semantic_hash": ""
   },
   ".github/ISSUE_TEMPLATE/accuracy_report.md": {
@@ -220,18 +220,18 @@
     "semantic_hash": "d1b125a673df960b89167d76f3b71153"
   },
   "CREDITS.md": {
-    "mtime": 1798879977.488718,
-    "ast_hash": "896d85f223a7d5dd5f182940acb22ace",
+    "mtime": 1798884571.3710167,
+    "ast_hash": "be8652d14aa85262004165e76835bcca",
     "semantic_hash": ""
   },
   "NOTICE.md": {
-    "mtime": 1798879977.4888866,
-    "ast_hash": "1ef55b4171868cd30b35426336f847a5",
+    "mtime": 1798884571.3711727,
+    "ast_hash": "f560ead15749873fd800488e3bafc33d",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1798879977.4876642,
-    "ast_hash": "c227b35dd6e6792a55b5ffc507c63514",
+    "mtime": 1798884571.3719459,
+    "ast_hash": "b0d4efc5df54bad9d15df363cc8301ec",
     "semantic_hash": ""
   },
   "app/README.md": {
@@ -275,8 +275,8 @@
     "semantic_hash": ""
   },
   "pipeline/provenance/README.md": {
-    "mtime": 1798879977.4892323,
-    "ast_hash": "5da04613744817db72e57f77ded39a15",
+    "mtime": 1798884571.3715558,
+    "ast_hash": "dd72a76a78da474ec21d688d6f82af5c",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/z-anatomy--anterior-interventricular-artery--ebdd5edf.json": {
@@ -940,13 +940,13 @@
     "semantic_hash": ""
   },
   "app/scripts/test-anatomy.mjs": {
-    "mtime": 1798880697.5923471,
-    "ast_hash": "2ff3679574dc3eb78c812c57053f788b",
+    "mtime": 1798884630.507822,
+    "ast_hash": "d84dc5a5bc53627cbd862acdd7a3e530",
     "semantic_hash": ""
   },
   "app/src/anatomy/AnatomyStudy.tsx": {
-    "mtime": 1798880697.5916946,
-    "ast_hash": "2b3300b202ed40bec2144cccad6f3c93",
+    "mtime": 1798884755.8390992,
+    "ast_hash": "e68928db0d5ca6255519c140f44ca530",
     "semantic_hash": ""
   },
   "app/src/anatomy/agent-tools.ts": {
@@ -955,8 +955,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/anatomy.ts": {
-    "mtime": 1798880814.8506615,
-    "ast_hash": "1ffad8f13909b6767e4d2d57a92e8846",
+    "mtime": 1798884373.9435408,
+    "ast_hash": "a31b714c26ef9f92dff16ddaa78baa2b",
     "semantic_hash": ""
   },
   "app/src/anatomy/explosion-layout.ts": {
@@ -1000,13 +1000,13 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/UPSTREAM.md": {
-    "mtime": 1798880697.592462,
-    "ast_hash": "d6c91fff5c14af2b3b717e0bc29e59e2",
+    "mtime": 1798884571.372253,
+    "ast_hash": "2d88b35fa03124c7639a900fd098b3dc",
     "semantic_hash": ""
   },
   "docs/ANATOMY-LAB.md": {
-    "mtime": 1798880122.4599414,
-    "ast_hash": "14b5ccd80159f640c873ce3d575c61f8",
+    "mtime": 1798884755.8394663,
+    "ast_hash": "a97aeae839af8e01b67f785156db11ee",
     "semantic_hash": ""
   },
   "docs/MAIN-CLEANUP-2026-09-10.md": {
@@ -1095,8 +1095,8 @@
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1798880814.8508062,
-    "ast_hash": "4a9f26c705be6e2e420416f52f10b288",
+    "mtime": 1798885054.3617878,
+    "ast_hash": "bf9d2d72a8cc1766615bb24cedd007fa",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {
@@ -1415,8 +1415,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/ReferenceViewer.tsx": {
-    "mtime": 1798880697.592152,
-    "ast_hash": "b476b372db09b12b0d1b3c3fac4948bc",
+    "mtime": 1798884373.9437222,
+    "ast_hash": "fa44f38903c2712e1ea632f514d93fa3",
     "semantic_hash": ""
   },
   "app/src/data/conditionGuides.ts": {
@@ -1465,8 +1465,8 @@
     "semantic_hash": ""
   },
   "app/scripts/anatomy-pack.mjs": {
-    "mtime": 1798879939.3938599,
-    "ast_hash": "ec8674633fae2dbb5e818dff72b24b2c",
+    "mtime": 1798884630.4905903,
+    "ast_hash": "c654bd1689fe673d5e2f1f4752946410",
     "semantic_hash": ""
   },
   "app/scripts/package-anatomy.mjs": {
@@ -1485,13 +1485,13 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/FittedLayers.tsx": {
-    "mtime": 1798880814.85053,
-    "ast_hash": "b1ea2ee7259bf592173929b9a6ec976a",
+    "mtime": 1798884350.880667,
+    "ast_hash": "0596dbff014b947427e49584f389a72b",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/body-atlas--fitted-layers--e7c3f24.json": {
-    "mtime": 1798879939.394259,
-    "ast_hash": "9e63f679ad0bfc8db9bac290ed29f1d7",
+    "mtime": 1798884630.491211,
+    "ast_hash": "55366bc9094bbd44fd577d03c2064857",
     "semantic_hash": ""
   },
   "app/src/anatomy/frame-pacing.ts": {
@@ -1500,13 +1500,13 @@
     "semantic_hash": ""
   },
   "app/scripts/female-surfaces.mjs": {
-    "mtime": 1798879930.6062086,
-    "ast_hash": "9a0df45cb8e103e098f94d73c366a72a",
+    "mtime": 1798884585.3587487,
+    "ast_hash": "dac1f25cdce09be16215214943d119f5",
     "semantic_hash": ""
   },
   "pipeline/anatomy/distal.py": {
-    "mtime": 1798879939.1418703,
-    "ast_hash": "1f5cbc3136510f625707130a98d82013",
+    "mtime": 1798884571.3707213,
+    "ast_hash": "f42d167f1794133c27918de0c801bec5",
     "semantic_hash": ""
   },
   "pipeline/anatomy/leg_muscle.py": {
@@ -1515,13 +1515,13 @@
     "semantic_hash": ""
   },
   "pipeline/anatomy/pack.py": {
-    "mtime": 1798879939.082083,
-    "ast_hash": "64080c8a3e2fbc39b2a0735ebf6ae1cc",
+    "mtime": 1798884571.3706198,
+    "ast_hash": "3f0e3584f491e92554ffa34614eb739a",
     "semantic_hash": ""
   },
   "pipeline/anatomy/surfaces.json": {
-    "mtime": 1798879961.222723,
-    "ast_hash": "7377bd3b0e4e572d3e297f92538719f4",
+    "mtime": 1798884577.289903,
+    "ast_hash": "635cc39ea6b63772030994e5c207ef9d",
     "semantic_hash": ""
   },
   "pipeline/anatomy/thorax.py": {
@@ -1535,18 +1535,23 @@
     "semantic_hash": ""
   },
   "pipeline/provenance/records/paldawn--female-surfaces--v1.json": {
-    "mtime": 1798879939.3943875,
-    "ast_hash": "fd05a58c97f599aaebb5f508e2b05723",
+    "mtime": 1798884630.4915159,
+    "ast_hash": "78612fdfe2446e1d7e6cc6d3ee51688f",
     "semantic_hash": ""
   },
   "pipeline/anatomy/CREDITS.md": {
-    "mtime": 1798879908.7211227,
-    "ast_hash": "482d0f3027066d7208be2719b592d291",
+    "mtime": 1798884571.3713448,
+    "ast_hash": "7f5244866f3c8122b4141fa75ccf865f",
     "semantic_hash": ""
   },
   "pipeline/anatomy/README.md": {
-    "mtime": 1798879999.7685578,
-    "ast_hash": "abb0ec08e9ffcce4ee59d883458d7a4c",
+    "mtime": 1798884571.3721867,
+    "ast_hash": "e6e7abee1e9c21231af13113e816018a",
+    "semantic_hash": ""
+  },
+  "pipeline/anatomy/upper_limb.py": {
+    "mtime": 1798884571.458388,
+    "ast_hash": "05c0902b6b6444d8cd643e384b74ddff",
     "semantic_hash": ""
   }
 }

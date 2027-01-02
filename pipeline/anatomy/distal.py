@@ -25,7 +25,7 @@ CACHE = BASE / "stl"
 
 
 def source_groups():
-    # Combined CT digits would remove selectable phalanges. Retain them separately.
+    # Upper limb conversion splits the hand digits later. Toe phalanges remain separate fits.
     for side in ("LEFT", "RIGHT"):
         for region, stems, long_bone in [
             (

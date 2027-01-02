@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useState } from 'react'
-import { FittedLayers, partSource, useReferenceFile } from './FittedLayers'
+import { FittedLayers, fullCoverage, partSource, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
 import { useSettings } from '../state/settings'
 import { applyAtlasLabels, DEFAULT_VISIBLE, type Atlas, type SystemId, type View } from './anatomy'
@@ -93,7 +93,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
         <output>{Math.round(explode * 100)}%</output>
       </label>}
       {organ === 'lungs' && <small>{sex === 'male' ? 'Airways and vessels · No lung surfaces · Two unplaced fragments omitted' : 'Airways and lung segments'}</small>}
-      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : layers.mode === 'full' ? 'Full model includes 1,439 male-derived meshes' : layers.mode === 'female' ? 'Female sources only · Partial coverage' : 'Original HRA · Partial bones and muscles'} {sex === 'female' && layers.mode !== 'hra' && '· Approximate placement'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
+      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : layers.mode === 'full' ? fullCoverage(atlas) : layers.mode === 'female' ? 'Female sources only · Partial coverage' : 'Original HRA · Partial bones and muscles'} {sex === 'female' && layers.mode !== 'hra' && '· Approximate placement · Estimated finger joint boundaries'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
     </div>
   </>
 }

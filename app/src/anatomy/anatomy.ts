@@ -18,16 +18,20 @@ export const SYSTEMS: {id:SystemId;name:string;color:string}[] = [
  {id:'pregnancy',name:'Pregnancy reference',color:'#b88380'},
  {id:'connective',name:'Connective tissue',color:'#aec3bb'},
 ];
-export interface Part {graft?:'bp3d-male'|'bonehub'|'hra-1.10'|'denver'|'ct';sourcePart?:string;id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
+export interface Part {graft?:'bp3d-male'|'bonehub'|'hra-1.10'|'denver'|'ct'|'utah'|'vienna';sourcePart?:string;id:string;name:string;conceptId:string;system:SystemId;chunk:number;positions:number;normals:number;indices:number;vertexCount:number;indexCount:number;bounds:[number[],number[]]}
 export interface Concept {id:string;name:string;elements:string[]}
 export interface Atlas {version:string;sex?:'male'|'female';source?:string;scope?:string;parts:Part[];concepts:Concept[];chunks:{url:string;bytes:number;gzip?:string;gzipBytes?:number}[];triangles:number}
 export type View = 'three-quarter'|'front'|'back'|'side';
 export interface SceneState {inspectorOpen?:boolean;explode:number;visible:SystemId[];selected:string[];isolate:boolean;view:View;rotate:boolean;reset:number;reducedMotion?:boolean;concealNames?:boolean;quality?:'standard'|'high';cutaway?:number;surfaceOpacity?:number;presentation?:boolean;picked?:string}
 export const DEFAULT_VISIBLE:SystemId[] = ['cardiac','sensory','skeletal','muscular','arterial','venous','nervous','respiratory','digestive','urinary','lymphatic','endocrine','reproductive','connective'];
 
-// The pinned HRA v1.5 export assigns artery labels to two venous meshes.
-// Follow their source node IDs and the matching HRA v1.10 surfaces.
 export function applyAtlasLabels(atlas: Atlas) {
+  // The BodyParts3D left little finger group also lists the ring finger's proximal phalanx.
+  const littleFinger = atlas.concepts.find(c => c.id === 'FMA60328')
+  if (littleFinger) littleFinger.elements = littleFinger.elements.filter(id => id !== 'FJ3317' && id !== 'G_FJ3317')
+
+  // The pinned HRA v1.5 export assigns artery labels to two venous meshes.
+  // Follow their source node IDs and the matching HRA v1.10 surfaces.
   for (const [id, name] of [
     ['VH_F_superior_rectal_vein', 'Superior rectal vein'],
     ['VH_F_inferior_mesenteric_vein', 'Inferior mesenteric vein'],

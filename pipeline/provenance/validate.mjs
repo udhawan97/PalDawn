@@ -33,8 +33,8 @@ const MEDICAL_CONTENT_TYPES = new Set(['asset', 'dataset', 'content'])
 const MAPPING_STATUS = new Set(['pending_medical_review', 'approved', 'rejected'])
 const USAGE = new Set(['planned', 'educational_preview', 'used'])
 const PREVIEW_DATASETS = new Map([
-  ['paldawn--female-surfaces--v1', ['sha256:5f2b7353adeab5e993a9fad54d17dde27505ad8ecb10df2a9a8d4e3882f22e72', 'sha256:c728f944d861250a838d35605d60c6286c5e774261e3c0d0d374d7a3a63dffd3']],
-  ['body-atlas--fitted-layers--e7c3f24', ['sha256:7b0deea250e85140beae455cd6ebf6f6a76a91e883729e5883634534c2a60c7b', 'sha256:ba3bbd37f7db32b4dc93a7163678140f034d2b50f95257be5bab8a4aba848484']],
+  ['paldawn--female-surfaces--v1', ['sha256:6b8bd28dbabcaf8f8cd969284d2f6d22f65fc7050d05ec0676573de4db45eeed', 'sha256:20b013dff9c081b30f891a9a9d389000e2a52d87c145a142a571886743be5aa2']],
+  ['body-atlas--fitted-layers--e7c3f24', ['sha256:7b0deea250e85140beae455cd6ebf6f6a76a91e883729e5883634534c2a60c7b', 'sha256:6ce58424369d617e3abea5005feed0d13b892c7e81ed9628912e2db17196318a']],
   ['human-atlas--reference--1c38bf35', ['sha256:c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee']],
   ['human-atlas--female-reference--d72b4f6', ['sha256:1525c07d2ed46263c086d1c6b2e52eb9b8f8985746e9a8259036bd6e1d9a1ced']],
 ])

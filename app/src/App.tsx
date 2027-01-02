@@ -309,6 +309,7 @@ function AnatomyCandidate() {
   const navigate = (next: string, detail?: Request) => {
     useExperience.getState().pause()
     const url = new URL(window.location.href)
+    url.searchParams.delete('structure')
     if (next === 'home') url.searchParams.delete('study')
     else url.searchParams.set('study', next)
     if (next === 'anatomy' && url.hash.startsWith('#atlas/')) url.searchParams.set('from', 'condition')

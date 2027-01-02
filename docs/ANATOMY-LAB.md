@@ -27,8 +27,9 @@ remain accessible in the full lab. The female HRA reference includes lung segmen
 
 Choose **Female** and open the source menu above the model.
 
-- [Full](https://udhawan97.github.io/PalDawn/?reference=female) preserves all 2,493 study meshes. It includes 1,439 pieces fitted from male anatomy.
-- [Female sources only](https://udhawan97.github.io/PalDawn/?reference=female&layers=female) shows the 888 original HRA meshes plus 166 replacements from female sources. Some regions, especially the head, arms, vascular and nervous systems, have gaps. Only groups with all their members are shown.
+- Open a study directly, for example the [left hand](https://udhawan97.github.io/PalDawn/?reference=female&layers=female&study=anatomy&structure=FMA9714) or [right upper arm bone](https://udhawan97.github.io/PalDawn/?reference=female&layers=female&study=anatomy&structure=FMA23130). Selecting another structure removes the original link target.
+- [Full](https://udhawan97.github.io/PalDawn/?reference=female) preserves all 2,493 study meshes. It includes 1,405 pieces fitted from male anatomy.
+- [Female sources only](https://udhawan97.github.io/PalDawn/?reference=female&layers=female) shows the 888 original HRA meshes plus 200 replacements from female sources. The new arm and finger bones use female CT data. Finger joint boundaries are estimated. Head, muscle, vessel and nerve coverage remains partial. Only groups with all their members are shown.
 - [Original HRA](https://udhawan97.github.io/PalDawn/?reference=female&layers=hra) shows the original v1.5 inventory.
 
 In Anatomy Lab, try **Left first rib** or **Right fibularis longus**. The study
@@ -101,7 +102,7 @@ or reference packs.
 |---|---|
 | Male reference | All 2,234 upstream meshes; 3,432 named concepts; 15 display systems |
 | Female HRA reference | 888 original meshes and 1,073 source concepts across 14 display systems including the optional pregnancy reference |
-| Female sources only | 1,054 meshes and 1,364 complete study groups |
+| Female sources only | 1,088 meshes and 1,433 complete study groups |
 | Female with fitted layers (default) | 2,493 meshes and 3,491 concepts across 16 display systems, including the optional pregnancy reference |
 | Search | Names, source concept IDs and mesh IDs; system filter; all results reachable through pagination |
 | Selection | Pointer picking, keyboard-accessible search, compound concepts and every included mesh |
@@ -150,7 +151,7 @@ destination. Switching references resolves that reference's own source ID.
   <https://lod.humanatlas.io/ref-organ/united-female/v1.5/>.
 - [ImliStack, Body Atlas 3D](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md)
   supplies the fitted BodyParts3D data under CC BY 4.0. PalDawn displays
-  1,439 fitted pieces. It replaces 166 with female-source surfaces and
+  1,405 fitted pieces. It replaces 200 with female-source surfaces and
   excludes 41 from the catalog because of overlap,
   pelvic floor anatomy or uncertainty about labeling or placement.
   See [adaptation details](../app/src/anatomy/UPSTREAM.md).

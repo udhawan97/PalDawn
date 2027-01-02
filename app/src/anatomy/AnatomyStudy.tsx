@@ -1,7 +1,7 @@
 import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { applyAtlasLabels, DEFAULT_VISIBLE, SYSTEMS, type Atlas, type Concept, type SceneState, type SystemId, type View } from './anatomy'
 import { ORGAN_ANCHORS, studyId, relatedLessons, searchStructures, SYSTEM_READING } from './studyLinks'
-import { FittedLayers, groupSource, partSource, useReferenceFile } from './FittedLayers'
+import { FittedLayers, fullCoverage, groupSource, partSource, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
 import { registerAtlasTools } from './agent-tools'
 import { useAtlas } from '../state/atlas'
@@ -138,10 +138,13 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
       if (abort.signal.aborted) return
       setAtlas(applyAtlasLabels(data))
       setContext(explanations)
-      if (requestedBodyPart || requestedConcept) {
+      const url = new URL(window.location.href)
+      const linked = !url.hash && !requestedBodyPart ? url.searchParams.get('structure') : null
+      const conceptId = requestedConcept ?? linked
+      if (requestedBodyPart || conceptId) {
         const anchor = ORGAN_ANCHORS.find((candidate) => candidate.part === requestedBodyPart &&
           (data as Atlas).concepts.some(concept => concept.id === candidate.id))
-        const requested = (data as Atlas).concepts.find(concept => concept.id === (anchor?.id ?? requestedConcept))
+        const requested = (data as Atlas).concepts.find(concept => concept.id === (anchor?.id ?? conceptId))
         if (requested) {
           setBridgeStatus('')
           sessions[sex].chosen = requested
@@ -157,14 +160,14 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
           setBridgeStatus(`${label} is not available in this ${sex} reference. Choose another structure or switch references.`)
         }
       }
-      if (!requestedBodyPart && !requestedConcept && sessions[sex].chosen &&
+      if (!requestedBodyPart && !conceptId && sessions[sex].chosen &&
           !(data as Atlas).concepts.some(c => c.id === sessions[sex].chosen?.id)) {
         setChosen(null)
         setState(initial(sex === 'female'))
         setTab('structures')
       }
       const rememberedId = studyDataRef.current.lastSelection[sex]
-      const remembered = !requestedBodyPart && !requestedConcept && rememberedId ? (data as Atlas).concepts.find((concept) => concept.id === rememberedId) : null
+      const remembered = !requestedBodyPart && !conceptId && rememberedId ? (data as Atlas).concepts.find((concept) => concept.id === rememberedId) : null
       if (remembered && !sessions[sex].chosen) {
         setChosen(remembered)
         setTab('study')
@@ -174,6 +177,14 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
       .catch(() => { if (!abort.signal.aborted) setError('Could not load anatomy. Check your connection and retry.') })
     return () => abort.abort()
   }, [attempt, requestedBodyPart, requestedConcept, sex, layers.file])
+  useEffect(() => {
+    if (!atlas) return
+    const url = new URL(window.location.href)
+    if (url.searchParams.has('structure') && url.searchParams.get('structure') !== chosen?.id) {
+      url.searchParams.delete('structure')
+      history.replaceState(history.state, '', url)
+    }
+  }, [atlas, chosen])
   const parts = useMemo(() => new Map(atlas?.parts.map(p => [p.id, p])), [atlas])
   const choose = useCallback((concept: Concept) => {
     focusChoice.current = true
@@ -235,9 +246,10 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
       }} />}
       <span>Educational preview · Qualified anatomy and clinical review pending · {sex === 'male'
         ? 'BodyParts3D adult male reference · Anatomical variations are not fully represented.'
-        : hasFit ? 'Full includes 1,439 male-derived meshes out of 2,493. Choose Female sources only to hide them.'
+        : hasFit ? fullCoverage(atlas) + '. Choose Female sources only to hide them.'
           : layers.mode === 'female' ? 'Female sources only · Partial coverage and approximate placement.'
-          : 'Original HRA female anatomy · Partial skeleton and muscles.'}</span>
+          : 'Original HRA female anatomy · Partial skeleton and muscles.'}
+        {sex === 'female' && layers.mode !== 'hra' && ' Finger joint boundaries are estimated.'}</span>
     </div>
     {studyStatus ? <p className="study-storage-status" role="status" data-persisted={studyPersisted}>{studyStatus}</p> : null}
     {bridgeStatus ? <p className="study-storage-status" role="status">{bridgeStatus}</p> : null}
@@ -328,7 +340,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
           </div>
         </details>
         <div className="study-recall"><h3>Practice recall</h3><p>Identify one visible structure, then reveal its source name. This is self-study, not an assessed exam.</p><button disabled={!atlas || !state.visible.length || textOnly || Boolean(sceneError) || progress < 100} onClick={recall}>Identify a structure</button></div>
-        <details className="study-credits"><summary>Coverage, sources & credits</summary><a href={`${import.meta.env.BASE_URL}anatomy/NOTICES.txt`} target="_blank" rel="noreferrer">Software and data credits ↗</a><p>{atlas?.concepts.length.toLocaleString() ?? '…'} named concepts can group multiple meshes. {sex === 'male' ? 'The adult male reference does not cover female-specific anatomy.' : 'Female sources include the Human Reference Atlas, BoneHub, University of Denver and TotalSegmentator. Full detail also includes male BodyParts3D anatomy fitted by ImliStack. Female sources only excludes the BodyParts3D fits. The HRA female reference includes shared models such as the Allen brain. Registration between sources is approximate. Gaps and overlaps are possible. Eight pregnancy reference meshes are hidden by default.'} Developmental stages and many variations remain outside these datasets. Ailment coverage is incomplete.</p><p>Viewer adapted from <a href="https://github.com/ashemag/human-atlas" target="_blank" rel="noreferrer">Human Atlas by ashemag</a> (MIT). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Female reference: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, 3D Reference Organ Set for Female v1.5 (2023), CC BY 4.0.</p><a href={`${import.meta.env.BASE_URL}anatomy/ATTRIBUTION.md`} target="_blank" rel="noreferrer">Full anatomy attribution and adaptations</a><p>PalDawn adds its own study interface, recall practice, local study lists and disease-pathway navigation. Education only; not diagnosis or clinical guidance.</p></details>
+        <details className="study-credits"><summary>Coverage, sources & credits</summary><a href={`${import.meta.env.BASE_URL}anatomy/NOTICES.txt`} target="_blank" rel="noreferrer">Software and data credits ↗</a><p>{atlas?.concepts.length.toLocaleString() ?? '…'} named concepts can group multiple meshes. {sex === 'male' ? 'The adult male reference does not cover female-specific anatomy.' : 'Female sources include the Human Reference Atlas, BoneHub, University of Denver and TotalSegmentator. Utah CT scans supply the upper arm bones and Vienna CT scans supply the forearm bones. PalDawn split BoneHub’s grouped finger bones into 28 individual bones. Finger joint boundaries are estimated. Full detail also includes male BodyParts3D anatomy fitted by ImliStack. Female sources only excludes the BodyParts3D fits. The HRA female reference includes shared models such as the Allen brain. Registration between sources is approximate. Gaps and overlaps are possible. Eight pregnancy reference meshes are hidden by default.'} Developmental stages and many variations remain outside these datasets. Ailment coverage is incomplete.</p><p>Viewer adapted from <a href="https://github.com/ashemag/human-atlas" target="_blank" rel="noreferrer">Human Atlas by ashemag</a> (MIT). BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International. Female reference: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, 3D Reference Organ Set for Female v1.5 (2023), CC BY 4.0.</p><a href={`${import.meta.env.BASE_URL}anatomy/ATTRIBUTION.md`} target="_blank" rel="noreferrer">Full anatomy attribution and adaptations</a><p>PalDawn adds its own study interface, recall practice, local study lists and disease-pathway navigation. Education only; not diagnosis or clinical guidance.</p></details>
       </aside>
     </div>
     <nav className="study-mobile-nav" aria-label="Study panels"><button aria-pressed={tab === 'structures'} onClick={() => setTab('structures')}>Search</button><button aria-pressed={tab === 'systems'} onClick={() => setTab('systems')}>Systems</button><button aria-pressed={tab === 'study'} onClick={() => setTab('study')}>Study</button></nav>

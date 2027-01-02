@@ -20,7 +20,8 @@ and modifications](https://udhawan97.github.io/PalDawn/anatomy/ATTRIBUTION.md)
 and [software notices](https://udhawan97.github.io/PalDawn/anatomy/NOTICES.txt).
 
 - [Additional female geometry](pipeline/anatomy/CREDITS.md) from BoneHub,
-  University of Denver, HRA v1.10 and TotalSegmentator, all under CC BY 4.0.
+  University of Denver, HRA v1.10, TotalSegmentator, University of Utah and
+  Medical University of Vienna, with joint estimates from NCI Imaging Data Commons, under CC BY 4.0.
   PalDawn registered, simplified and repacked the surfaces for educational use.
 - BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International.
 - Kristen Browne and Heidi Schlehlein, *3D Reference Organ Set for Female v1.5*

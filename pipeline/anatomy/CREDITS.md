@@ -5,9 +5,24 @@ The full view also uses male-derived BodyParts3D pieces, identified in the study
 The Female sources only view removes those pieces, including the fitted costal cartilage.
 Sources describe geometry, not clinical validation of the assembled pose.
 
-* **79 bones** from Seyed Hamidreza Alavi and Malte Asseln, [Visible Human 3D Models](https://doi.org/10.57967/hf/10464), 2026,
+* **Two upper-arm bones** from Heath B. Henninger, University of Utah,
+  [3D models of the human scapula and humerus with defined anatomic landmarks, v1.1](https://doi.org/10.5281/zenodo.18705106),
+  2026. PalDawn used the paired complete female humeri, aligned each side to the arm pose and simplified both surfaces.
+* **Four forearm bones** from the Medical University of Vienna,
+  [QUADRA_HC, total-body PET/CT test and retest](https://doi.org/10.5281/zenodo.16588733),
+  2025. PalDawn extracted and smoothed both radii and ulnae from the automated
+  [MOOSE peripheral bone masks](https://github.com/ENHANCE-PET/MOOSE/blob/f590f56219ccd14bcf02ad44539cd555e93a88d1/MODEL_LABELS.md#clin_ct_peripheral_bones)
+  for one female reference and adapted them to the pose.
+* **79 bones and 28 estimated finger bone segments** from Seyed Hamidreza Alavi and Malte Asseln, [Visible Human 3D Models](https://doi.org/10.57967/hf/10464), 2026,
   [BoneHub CT, 02_Female](https://huggingface.co/datasets/BoneHub/visible-human-3d-models/tree/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female).
   PalDawn matched ribs to thoracic vertebrae, adjusted the shoulder girdle, jaw, hands and feet to the pose, and simplified surfaces.
+  BoneHub supplies the phalanges of each digit as one surface. PalDawn used the
+  [Visible Human Female CT reconstruction](https://doi.org/10.5281/zenodo.24544425),
+  series 1004, to estimate joint boundaries, then separated, capped and posed
+  each finger and thumb bone. The joint surfaces are approximations.
+  [NCI Imaging Data Commons](https://doi.org/10.1148/rg.230180), [source collection](https://doi.org/10.5281/zenodo.12690049).
+  **Courtesy of the U.S. National Library of Medicine.** These adaptations do not
+  reflect the most current or accurate data available from NLM. NLM does not endorse PalDawn.
   PalDawn also repositioned 14 costal cartilages and the xiphoid and smoothed the fit of two great saphenous veins. These retain their BodyParts3D attribution.
 * **74 lower-limb muscles** from Thor E. Andreassen, Donald R. Hume, Landon D. Hamilton, Karen E. Walker,
   Sean E. Higinbotham and Kevin B. Shelburne, [Visible Human Female](https://digitalcommons.du.edu/visiblehuman/1/), University of Denver, 2022.

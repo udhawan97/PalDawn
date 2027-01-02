@@ -475,6 +475,7 @@ test('female layers animate and preserve the original HRA view across reload', a
   const separate = page.getByRole('slider', { name: /Separate anatomy/ })
   await expect(sources).toHaveValue('full')
   await expect(page.locator('.figure-tools')).toContainText('2,493 meshes')
+  await expect(page.locator('.figure-tools')).toContainText('1,405 male-derived meshes')
   await expect(canvas).toBeVisible({ timeout: 90_000 })
   await page.getByRole('button', { name: 'Rotate', exact: true }).click()
   await page.getByRole('button', { name: 'Pause', exact: true }).click()
@@ -483,11 +484,13 @@ test('female layers animate and preserve the original HRA view across reload', a
   await page.getByRole('button', { name: 'Reassemble', exact: true }).click()
   await expect(separate).toHaveValue('0')
   await sources.selectOption('female')
-  await expect(page.locator('.figure-tools')).toContainText('1,054 meshes')
+  await expect(page.locator('.figure-tools')).toContainText('1,088 meshes')
+  await expect(page.locator('.figure-tools')).toContainText('Estimated finger joint boundaries')
   await expect(canvas).toBeVisible({ timeout: 90_000 })
   await expect(page).toHaveURL(/layers=female/)
   await sources.selectOption('hra')
   await expect(page.locator('.figure-tools')).toContainText('888 meshes')
+  await expect(page.locator('.figure-tools')).not.toContainText('Estimated finger joint boundaries')
   await page.reload()
   await expect(sources).toHaveValue('hra')
   await expect(canvas).toBeVisible({ timeout: 70_000 })
@@ -505,12 +508,38 @@ test('fitted structures have their own study cards without changing HRA membersh
   const field = page.getByLabel('Find a structure')
   await field.fill('rib cage')
   await expect(page.locator('.study-results')).toContainText('41 pieces')
+  await expect(page.locator('.study-scope')).toContainText('1,405 male-derived meshes out of 2,493')
   await expect(page.locator('.study-results')).toContainText('Female sources and male fits')
   await field.fill('FMA34682')
   await page.getByRole('button', { name: /Acromial part of right deltoid/i }).click()
   await expect(page.locator('.study-meta')).toContainText('Fitted from male BodyParts3D')
   await sources.selectOption('female')
-  await expect(page.locator('.study-count')).toContainText('1,054 source meshes')
+  await expect(page.locator('.study-count')).toContainText('1,433 concepts · 1,088 source meshes')
+  const fingerSource = 'Female CT · BoneHub · Estimated finger joint boundaries'
+  for (const side of ['Left', 'Right']) {
+    const bones = [[side + ' humerus', 'Female CT · Utah'], [side + ' radius', 'Female CT · Vienna'], [side + ' ulna', 'Female CT · Vienna']]
+    for (const digit of ['thumb', 'index finger', 'middle finger', 'ring finger', 'little finger']) {
+      for (const level of ['Proximal', 'Middle', 'Distal']) {
+        if (digit === 'thumb' && level === 'Middle') continue
+        bones.push([`${level} phalanx of ${side.toLowerCase()} ${digit}`, fingerSource])
+      }
+    }
+    for (const [name, source] of bones) {
+      await field.fill(name)
+      const result = page.locator('.study-results button').filter({ has: page.getByText(name, { exact: true }) })
+      await expect(result).toContainText(source)
+      await result.click()
+      await expect(page.locator('.study-inspector > h2')).toHaveText(name)
+      await expect(page.locator('.study-meta')).toContainText(source + ' · 1 source mesh')
+    }
+    const hand = side.toLowerCase() + ' hand'
+    await field.fill(hand)
+    await page.locator('.study-results').getByText(hand, { exact: true }).click()
+    await expect(page.locator('.study-meta')).toContainText(fingerSource + ' · 19 source meshes')
+  }
+  await field.fill('FMA60328')
+  await page.locator('.study-results').getByText('left little finger', { exact: true }).click()
+  await expect(page.locator('.study-meta')).toContainText('3 source meshes')
   for (const [code, origin] of [['FMA22552', 'Denver'], ['FMA7987', 'BoneHub'], ['FMA7148', 'TotalSegmentator'], ['FMA7486', 'HRA female v1.10']]) {
     await field.fill(code)
     await expect(field).toHaveValue(code)
@@ -530,4 +559,24 @@ test('fitted structures have their own study cards without changing HRA membersh
   await expect(page.locator('.study-count')).toContainText('2,493 source meshes')
   await field.fill('HRA:VH_F_heart')
   await expect(page.locator('.study-results')).toContainText('HRA:VH_F_heart')
+})
+
+test('a direct hand link opens the right reference, persists on reload and clears on a new selection', async ({ page }) => {
+  await page.goto('./?reference=female&layers=female&study=anatomy&structure=FMA9714')
+  const selected = page.locator('.study-inspector > h2')
+  await expect(selected).toHaveText('left hand')
+  await expect(page.locator('.study-meta')).toContainText('19 source meshes')
+  await page.reload()
+  await expect(selected).toHaveText('left hand')
+  await page.getByRole('button', { name: 'Text study', exact: true }).click()
+  await page.getByLabel('Find a structure').fill('FMA23130')
+  await page.locator('.study-results button').filter({ hasText: 'FMA23130' }).click()
+  await expect(selected).toHaveText('Right humerus')
+  await expect(page).not.toHaveURL(/structure=/)
+  await page.reload()
+  await expect(selected).toHaveText('Right humerus')
+  await page.setViewportSize({ width: 320, height: 680 })
+  const female = await page.getByRole('button', { name: 'Female reference' }).boundingBox()
+  const back = await page.getByRole('button', { name: 'Back to PalDawn' }).boundingBox()
+  expect(female.x + female.width).toBeLessThanOrEqual(back.x)
 })

@@ -21,6 +21,7 @@ def build():
         ("distal", "bonehub"),
         ("viscera", "ct"),
         ("thorax", None),
+        ("upper_limb", None),
     ]:
         for row in json.loads((BASE / (stem + ".json")).read_bytes()):
             (key,) = row["ids"]
@@ -49,7 +50,9 @@ def build():
             }
     assert Counter(p["graft"] for p in inventory.values()) == {
         "denver": 74,
-        "bonehub": 79,
+        "bonehub": 107,
+        "utah": 2,
+        "vienna": 4,
         "ct": 4,
         "hra-1.10": 9,
         "bp3d-male": 17,
