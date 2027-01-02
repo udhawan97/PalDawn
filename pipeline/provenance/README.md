@@ -9,12 +9,16 @@ hand-authored records.
 - `schema.json` — record shape (documentation).
 - `validate.mjs` — deterministic validator, Node built-ins only. `node validate.mjs records/` or any file/dir list.
 - `run-checks.mjs` — full check suite: valid fixtures must pass, invalid fixtures must fail (with the expected error codes), and every record in `records/` must pass. Run: `node run-checks.mjs`.
-- `records/` — dependency, viewer, dataset and anatomy audit records. The two
-  digest-pinned Human Atlas datasets have an explicit `educational_preview`
+- `records/` — dependency, viewer, dataset and anatomy audit records. The
+  digest-pinned reference datasets and fitted layers have an explicit `educational_preview`
   status for public study. This requires resolved CC BY 4.0 attribution,
   pending approval and review, and a blocked clinical adoption gate. The
   Pages build also checks the hashes of all model chunks. The requirements
   for `used` and `approved` are unchanged.
+- [ImliStack's fitted layers](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md)
+  supply CC BY 4.0 data only. These are approximations derived from the male
+  BodyParts3D reference. PalDawn keeps their concept groups separate from the
+  HRA female source. See the [adaptation notes](../../app/src/anatomy/UPSTREAM.md).
 - `fixtures/valid/`, `fixtures/invalid/` — synthetic test records. Reviewer names in fixtures are clearly-marked fake test data, never real approvals.
 - `tools/gen-npm-records.mjs` — regenerates npm dependency records from `app/package-lock.json`.
 

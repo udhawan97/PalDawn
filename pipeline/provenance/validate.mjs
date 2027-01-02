@@ -33,8 +33,9 @@ const MEDICAL_CONTENT_TYPES = new Set(['asset', 'dataset', 'content'])
 const MAPPING_STATUS = new Set(['pending_medical_review', 'approved', 'rejected'])
 const USAGE = new Set(['planned', 'educational_preview', 'used'])
 const PREVIEW_DATASETS = new Map([
-  ['human-atlas--reference--1c38bf35', 'sha256:c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee'],
-  ['human-atlas--female-reference--d72b4f6', 'sha256:1525c07d2ed46263c086d1c6b2e52eb9b8f8985746e9a8259036bd6e1d9a1ced'],
+  ['body-atlas--fitted-layers--e7c3f24', ['sha256:7b0deea250e85140beae455cd6ebf6f6a76a91e883729e5883634534c2a60c7b', 'sha256:06e4d18c410aea112cc3192b3ed80aa1f21b8224456712eb4f6797773409609d']],
+  ['human-atlas--reference--1c38bf35', ['sha256:c359f4bcd2cba90b7411d66d5e9fc04dc81294d46cd5c1e8b212c824f2e5bbee']],
+  ['human-atlas--female-reference--d72b4f6', ['sha256:1525c07d2ed46263c086d1c6b2e52eb9b8f8985746e9a8259036bd6e1d9a1ced']],
 ])
 const APPROVAL = new Set(['pending', 'approved', 'rejected'])
 const REVIEW_APPLICABILITY = new Set(['required', 'not_applicable'])
@@ -118,8 +119,8 @@ export function validateRecord(r) {
   const adoptionBlocked = get(r, 'adoption_gate.status') === 'blocked'
   const objectEvidenceUnresolved = get(r, 'license.object_level_status') === 'unresolved'
   if (r.usage_status === 'educational_preview') {
-    const pin = PREVIEW_DATASETS.get(r.record_id)
-    if (!pin || pin !== r.output_digest || pin !== get(r, 'upstream.source_digest') ||
+    const [source, output = source] = PREVIEW_DATASETS.get(r.record_id) ?? []
+    if (!source || output !== r.output_digest || source !== get(r, 'upstream.source_digest') ||
         get(r, 'subject.type') !== 'dataset' || r.medical_scope !== true || r.landing_zone !== 'content' ||
         get(r, 'license.spdx') !== 'CC-BY-4.0' || get(r, 'license.object_level_status') !== 'resolved' ||
         !adoptionBlocked || get(r, 'approval.status') !== 'pending' || get(r, 'review.status') !== 'pending') {

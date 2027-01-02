@@ -60,6 +60,7 @@ for (const f of list('records')) {
   const errors = validateRecord(record)
   if (record.usage_status === 'educational_preview') {
     for (const change of [{ usage_status: 'used' }, { record_id: 'unknown' }, { output_digest: null },
+      { upstream: { ...record.upstream, source_digest: 'sha256:' + 'a'.repeat(64) } },
       { license: { ...record.license, object_level_status: 'unresolved' } }, { review: { ...record.review, status: 'approved' } }]) {
       report(validateRecord({ ...record, ...change }).length > 0, `reject preview change ${Object.keys(change)[0]}: ${f}`)
     }

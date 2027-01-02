@@ -27,12 +27,34 @@ Male: BodyParts3D 4.0 via `1c38bf35...`, 2,234 meshes / 3,432 concepts,
 CC BY 4.0, Database Center for Life Science.
 Female: HRA united-female v1.5 via `d72b4f6...`, 888 meshes / 1,073 source
 nodes, CC BY 4.0, Kristen Browne and Heidi Schlehlein, HRA / HuBMAP.
-The female assembly has partial skeleton/muscles and eight optional pregnancy
-meshes. It is not a matched anatomical counterpart of the male reference.
+This HRA assembly has partial skeletal and muscular coverage and eight
+optional pregnancy meshes.
 The HRA assembly derives from the National Library of Medicine’s Visible Human
 Female. See the [HRA source metadata](https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.5/metadata.json).
 The Pages build includes `anatomy/ATTRIBUTION.md` and `anatomy/NOTICES.txt`.
 Web adaptations by ashemag. Qualified anatomy and clinical review remain pending.
+
+## Fitted layers in the female view
+
+[ImliStack/Body-Atlas-3D](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md),
+commit `e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51`, supplies six additional
+geometry chunks derived from BodyParts3D 4.0, © The Database Center for Life
+Science. PalDawn uses only the [CC BY 4.0 data](https://creativecommons.org/licenses/by/4.0/).
+ImliStack fitted bones to HRA landmarks, then used nearby bone transforms
+to position soft tissues. These placements are approximations derived from
+a male reference. They provide no additional female scan evidence.
+
+PalDawn prepares raw and gzip versions of the six additional chunks. The
+catalog omits 41 pieces because of overlap, pelvic floor anatomy or uncertainty
+about labels or placement. The 1,605 retained pieces form separate groups by
+direct BodyParts3D concept ID. A further 1,126 compound selections include every member of the source group. The 888 HRA meshes and 1,073 HRA concept groups
+keep their original membership.
+
+The default `models/atlas-female-fitted.json` contains 2,493 meshes and 3,491
+concepts across 16 display systems. Turning off **Fitted layers** selects
+`models/atlas-female.json`, the original HRA inventory.
+
+## Reading and integrity
 
 MedlinePlus titles and links are refreshed by `prepare-anatomy-reading.mjs`.
 No linked article text, images, treatment advice, A.D.A.M. material or ASHP

@@ -5,6 +5,11 @@ Choose **Male** or **Female** and wait for the selected reference to load.
 Use **Expand** to separate its pieces and **Reassemble** to put them back.
 Keep an internet connection for model data. No installation is required.
 
+**Female** opens with **Fitted layers** on. Turn them off to see the original
+Human Reference Atlas (HRA) model. Switch them back on to explore additional
+bones, muscles, vessels and nerves. Their shapes come from the male BodyParts3D
+reference, with positions adjusted to approximate the female anatomy.
+
 ## Start with an organ
 
 On Home, select the lungs, heart, pancreas, brain or kidneys. Choose **Drawing**,

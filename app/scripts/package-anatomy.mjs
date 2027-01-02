@@ -10,10 +10,11 @@ assert.ok(packReady(), 'Reference revisions, attribution or file hashes differ f
 const manifest = JSON.parse(text(source + '/manifest.json'))
 const notices = []
 for (const [id, pin, file] of [
-  ['reference--1c38bf35', manifest.upstream, 'models/atlas.json'],
-  ['female-reference--d72b4f6', manifest.femaleUpstream, 'models/atlas-female.json'],
+  ['human-atlas--reference--1c38bf35', manifest.upstream, 'models/atlas.json'],
+  ['body-atlas--fitted-layers--e7c3f24', manifest.fittedUpstream, 'models/atlas-female-fitted.json'],
+  ['human-atlas--female-reference--d72b4f6', manifest.femaleUpstream, 'models/atlas-female.json'],
 ]) {
-  const record = JSON.parse(text('../pipeline/provenance/records/human-atlas--' + id + '.json'))
+  const record = JSON.parse(text('../pipeline/provenance/records/' + id + '.json'))
   assert.deepEqual(validateRecord(record), [])
   assert.equal(record.usage_status, 'educational_preview')
   assert.equal(record.upstream.version_or_commit, pin)

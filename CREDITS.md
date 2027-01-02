@@ -116,6 +116,11 @@ The viewer adapts [Human Atlas](https://github.com/ashemag/human-atlas),
 - Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP,
   [*3D Reference Organ Set for Female v1.5*](https://doi.org/10.48539/HBM352.BTSQ.586)
   (2023), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [ImliStack, Body Atlas 3D](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md)
+  fitted male BodyParts3D geometry to landmarks on the HRA female assembly.
+  PalDawn uses only the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  data, filters the fitted pieces and rebuilds their concept groups separately
+  from HRA. The fitted positions are approximate.
 
 Web adaptations by ashemag. The Pages build includes the
 [adaptation history](https://udhawan97.github.io/PalDawn/anatomy/ATTRIBUTION.md)

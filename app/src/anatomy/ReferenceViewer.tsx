@@ -1,8 +1,9 @@
 import { useEffect, useLayoutEffect, useMemo, useState } from 'react'
+import { FittedLayers, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
 import { useSettings } from '../state/settings'
 import { DEFAULT_VISIBLE, type Atlas, type SystemId, type View } from './anatomy'
-import { ORGAN_ANCHORS } from './studyLinks'
+import { ORGAN_ANCHORS, studyId } from './studyLinks'
 import AnatomyScene from './scene'
 
 const femaleVisible: SystemId[] = [...DEFAULT_VISIBLE, 'integumentary']
@@ -13,6 +14,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
   onDrawing?: () => void
 }) {
   const [sex, setSex] = useState(() => new URL(location.href).searchParams.get('reference') === 'female' ? 'female' : 'male')
+  const layers = useReferenceFile(sex)
   const [atlas, setAtlas] = useState<Atlas | null>(null)
   const [attempt, setAttempt] = useState(0)
   const [progress, setProgress] = useState(0)
@@ -26,8 +28,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
   const reducedMotion = useSettings(s => s.reducedMotion)
   useEffect(() => {
     const abort = new AbortController()
-    const file = sex === 'female' ? 'atlas-female.json' : 'atlas.json'
-    fetch(`${import.meta.env.BASE_URL}anatomy/models/${file}?v=${import.meta.env.VITE_PACK_REVISION}`, { signal: abort.signal })
+    fetch(`${import.meta.env.BASE_URL}anatomy/models/${layers.file}?v=${import.meta.env.VITE_PACK_REVISION}`, { signal: abort.signal })
       .then(response => {
         if (!response.ok) throw new Error('Reference data unavailable.')
         return response.json()
@@ -35,7 +36,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
       .then(data => { if (!abort.signal.aborted) setAtlas(data) })
       .catch(() => { if (!abort.signal.aborted) setError('Could not load the 3D reference. Check your connection and retry.') })
     return () => abort.abort()
-  }, [sex, attempt])
+  }, [layers.file, attempt])
   useLayoutEffect(() => { setExplode(0); setPicked(''); setIsolated(false) }, [organ])
   const selected = useMemo(() => {
     const ids = new Set(ORGAN_ANCHORS.filter(anchor => anchor.part === organ).map(anchor => anchor.id))
@@ -74,8 +75,9 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
           setSex(id); retry()
         }}>{id === 'male' ? 'Male' : 'Female'}</button>)}
       </div>
+      {sex === 'female' && <FittedLayers enabled={layers.enabled} toggle={() => { setRotate(false); retry(); layers.toggle() }} />}
       {part && <div className="picked-part" aria-live="polite">
-        <button onClick={() => window.dispatchEvent(new CustomEvent('paldawn:open-anatomy', { detail: { conceptId: part.conceptId } }))}>Study {part.name} ↗</button>
+        <button onClick={() => window.dispatchEvent(new CustomEvent('paldawn:open-anatomy', { detail: { conceptId: studyId(part) } }))}>Study {part.name}{part.graft ? ' · fitted' : ''} ↗</button>
         <button onClick={() => { setRotate(false); setIsolated(!isolated) }}>{solo ? 'Restore view' : 'Isolate'}</button>
       </div>}
     </div>
@@ -91,7 +93,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
         <output>{Math.round(explode * 100)}%</output>
       </label>}
       {organ === 'lungs' && <small>{sex === 'male' ? 'Airways and vessels · No lung surfaces · Two unplaced fragments omitted' : 'Airways and lung segments'}</small>}
-      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : 'HRA · Browne & Schlehlein · Partial skeleton and muscles'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
+      <small>{sex === 'male' ? 'BodyParts3D · DBCLS' : layers.enabled ? 'HRA · Approximate layers fitted from a male reference' : 'Original HRA · Partial bones and muscles'} · <a href={import.meta.env.BASE_URL + 'anatomy/ATTRIBUTION.md'} target="_blank" rel="noreferrer">Credits · CC BY 4.0</a> · {solo ? '1 mesh' : organ ? selected.length + ' meshes' : (atlas?.parts.length.toLocaleString() ?? '…') + ' meshes in inventory'}</small>
     </div>
   </>
 }

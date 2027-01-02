@@ -5928,3 +5928,39 @@ html[data-contrast='high'] {
     .figure-canvas .figure-switch button { width: 74px; border-radius: 6px; }
   }
 }
+
+.figure-canvas .fitted-layers, .study-scope .fitted-layers {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 650;
+  border-radius: 7px;
+  white-space: nowrap;
+}
+.figure-canvas .fitted-layers { position: absolute; top: 10px; right: 12px; z-index: 2; }
+.fitted-layers span {
+  width: 26px;
+  padding: 3px;
+  background: #52626b;
+  border-radius: 12px;
+}
+.fitted-layers span::before {
+  display: block;
+  width: 10px;
+  height: 10px;
+  content: "";
+  background: white;
+  border-radius: 50%;
+}
+.fitted-layers[aria-pressed="true"] span { background: #98e2ce; }
+.fitted-layers[aria-pressed="true"] span::before { transform: translateX(10px); background: #104c45; }
+.anatomy-study .study-scope { display: flex; align-items: center; gap: 12px; }
+@media (max-width: 760px) {
+  .figure-canvas:has(.fitted-layers) .figure-switch { left: 8px; transform: none; }
+  .figure-canvas .fitted-layers { top: 5px; right: 8px; padding-inline: 7px; }
+  .anatomy-study .study-scope { padding: 5px 10px; gap: 8px; }
+}

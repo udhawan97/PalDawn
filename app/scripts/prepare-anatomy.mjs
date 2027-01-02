@@ -3,6 +3,7 @@ import { mkdtempSync, cpSync, mkdirSync, readFileSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { createHash } from 'node:crypto'
+import { fittedPin, prepareFitted } from './prepare-fitted.mjs'
 const femalePin = 'd72b4f6db42e41a8db84b1c19ff6d86ee7b65284'
 const pin = '1c38bf35c254a891200d3cedecfd57abebe83d8d'
 const repo = mkdtempSync(join(tmpdir(), 'paldawn-anatomy-'))
@@ -24,6 +25,7 @@ writeFileSync(join(pack, 'context.json'), JSON.stringify({ systems, structures, 
 await import('./prepare-anatomy-reading.mjs')
 const atlas = JSON.parse(readFileSync(join(pack, 'models/atlas.json')))
 const female = JSON.parse(readFileSync(join(pack, 'models/atlas-female.json')))
-const files = ['models/atlas.json', 'models/atlas-female.json', 'context.json', 'ATTRIBUTION.md', ...[...atlas.chunks, ...female.chunks].flatMap(c => [c.url, c.gzip].filter(Boolean).map(url => 'models/' + url.split('/').pop()))]
-writeFileSync(join(pack, 'manifest.json'), JSON.stringify({ upstream: pin, femaleUpstream: femalePin, review: 'pending', files: Object.fromEntries(files.map(file => [file, createHash('sha256').update(readFileSync(join(pack, file))).digest('hex')])) }, null, 2))
+const fitted = prepareFitted(pack, atlas, female)
+const files = ['models/atlas.json', 'models/atlas-female-fitted.json', 'models/atlas-female.json', 'context.json', 'ATTRIBUTION.md', ...[...atlas.chunks, ...fitted.chunks].flatMap(c => [c.url, c.gzip].filter(Boolean).map(url => 'models/' + url.split('/').pop()))]
+writeFileSync(join(pack, 'manifest.json'), JSON.stringify({ upstream: pin, femaleUpstream: femalePin, fittedUpstream: fittedPin, review: 'pending', files: Object.fromEntries(files.map(file => [file, createHash('sha256').update(readFileSync(join(pack, file))).digest('hex')])) }, null, 2))
 console.log(`Prepared ${atlas.parts.length} meshes and ${atlas.concepts.length} concepts for the educational preview at ${pack}.`)

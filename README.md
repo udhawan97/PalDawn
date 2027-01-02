@@ -77,11 +77,12 @@ medical lesson. Private notes remain on the device and are optional in export.*
 conclusions. The queue, read marks and saved structures stay in the browser
 and have separate backup and clear controls.*
 
-The male reference contains 2,234 meshes. The female assembly contains 888,
-with **partial skeleton and muscle coverage**. They are not a matched pair and
-do not cover every body part, variation, or ailment. A related reading suggestion
-does not establish disease in the selected mesh. Source attribution remains
-visible in the viewer and [Anatomy Lab guide](docs/ANATOMY-LAB.md).
+The male reference contains 2,234 meshes. The [female view](https://udhawan97.github.io/PalDawn/?reference=female)
+contains 2,493 meshes, including 1,605 additional pieces fitted from the male
+BodyParts3D model. The extra bones, muscles, vessels and nerves have approximate
+positions. Turn off **Fitted layers** to study the 888 original Human Reference
+Atlas (HRA) meshes alone. The references differ in coverage and anatomy.
+See the [Anatomy Lab guide](docs/ANATOMY-LAB.md) for sources and limitations.
 
 [Explore Anatomy Lab →](https://udhawan97.github.io/PalDawn/#body) ·
 [Research-desk details →](docs/ANATOMY-RESEARCH-DESK.md)

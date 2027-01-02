@@ -7,7 +7,7 @@ export function anatomyPreview(enabled: boolean): Plugin {
   const pack = resolve(process.cwd(), '../output/anatomy')
   const middleware: Connect.NextHandleFunction = (req, res, next) => {
     const path = new URL(req.url ?? '/', 'http://localhost').pathname
-    const match = path.match(/\/anatomy\/(models\/(atlas(?:-female)?\.json|(?:body|female)-\d+\.bin(?:\.gz)?)|context\.json|ATTRIBUTION\.md)$/)
+    const match = path.match(/\/anatomy\/(models\/(atlas(?:-female(?:-fitted)?)?\.json|(?:body|female)-\d+\.bin(?:\.gz)?)|context\.json|ATTRIBUTION\.md)$/)
     if (!enabled || !match) return next()
     const file = resolve(pack, match[1])
     if (!existsSync(file)) { res.statusCode = 404; res.end('Local anatomy pack unavailable'); return }

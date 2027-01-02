@@ -406,7 +406,7 @@ function BodyPanel() {
     <div className="body-access-panel">
       <p className="panel-kicker">3D Anatomy Lab</p>
       <h2 id="panel-title">Explore the body in 3D</h2>
-      <p>Choose between 2,234 male and 888 female reference meshes. Separate layers, isolate an organ and follow its connections to a condition.</p>
+      <p>Choose between 2,234 male and 2,493 female model meshes. Separate layers, isolate an organ and follow its connections to a condition.</p>
       <div className="body-access-options">
         <article>
           <h3>Start on this computer</h3>
@@ -422,7 +422,7 @@ function BodyPanel() {
           <a href="http://127.0.0.1:4318/PalDawn/" target="_blank" rel="noreferrer">Open local lab ↗</a>
         </article>
       </div>
-      <p className="body-access-boundary" role="note">The models cover different structures. The female skeleton and muscle layers are partial. Qualified anatomy and clinical review is pending.</p>
+      <p className="body-access-boundary" role="note">The models cover different structures. The female model includes optional approximations fitted from a male reference. Qualified anatomy and clinical review is pending.</p>
     </div>
   )
 }

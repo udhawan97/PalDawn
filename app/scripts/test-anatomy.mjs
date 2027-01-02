@@ -11,13 +11,37 @@ import { SYSTEMS } from '../src/anatomy/anatomy.ts'
 import { build } from 'vite'
 const bundled = await build({ configFile: false, logLevel: 'silent', build: { write: false, minify: false, lib: { entry: resolve('src/anatomy/studyLinks.ts'), formats: ['es'], fileName: 'study' } } })
 const code = (Array.isArray(bundled) ? bundled[0] : bundled).output.find(o => o.type === 'chunk').code
-const { relatedLessons, searchStructures, ORGAN_ANCHORS, SYSTEM_READING } = await import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'))
+const { relatedLessons, studyId, searchStructures, ORGAN_ANCHORS, SYSTEM_READING } = await import('data:text/javascript;base64,' + Buffer.from(code).toString('base64'))
 const base = resolve('../output/anatomy/models')
-for (const [file, meshCount, conceptCount] of [['atlas.json', 2234, 3432], ['atlas-female.json', 888, 1073]]) {
+for (const [file, meshCount, conceptCount] of [['atlas.json', 2234, 3432], ['atlas-female.json', 888, 1073], ['atlas-female-fitted.json', 2493, 3491]]) {
 const atlas = JSON.parse(readFileSync(resolve(base, file)))
 assert.equal(atlas.parts.length, meshCount); assert.equal(atlas.concepts.length, conceptCount)
 const ids = new Set(atlas.parts.map(p => p.id)), parts = new Map(atlas.parts.map(p => [p.id, p]))
 assert.equal(ids.size, meshCount)
+const concepts = new Map(atlas.concepts.map(c => [c.id, c]))
+assert.equal(concepts.size, conceptCount)
+for (const part of atlas.parts) assert.ok(concepts.get(studyId(part))?.elements.includes(part.id), 'Unreachable study card ' + part.id)
+if (file === 'atlas-female-fitted.json') {
+  const native = JSON.parse(readFileSync(resolve(base, 'atlas-female.json')))
+  assert.deepEqual(atlas.parts.slice(0, native.parts.length), native.parts)
+  assert.deepEqual(atlas.concepts.slice(0, native.concepts.length), native.concepts)
+  assert.deepEqual(atlas.chunks.slice(0, native.chunks.length), native.chunks)
+  const added = atlas.parts.slice(native.parts.length)
+  assert.equal(added.length, 1605)
+  assert.ok(added.every(p => p.graft === 'bp3d-male' && !['pregnancy','reproductive','urinary'].includes(p.system)))
+  assert.equal(atlas.parts.filter(p => p.system === 'muscular').length, 381)
+  assert.equal(atlas.parts.filter(p => p.system === 'skeletal').length, 344)
+  assert.equal(atlas.parts.filter(p => p.system === 'pregnancy').length, 8)
+  assert.ok(!ids.has('G_FJ2041') && !ids.has('G_FJ2044'))
+  assert.equal(relatedLessons(atlas, concepts.get('FMA34682')).length, 0)
+  const direct = new Set(added.map(p => p.conceptId))
+  const maleGroups = JSON.parse(readFileSync(resolve(base, 'atlas.json'))).concepts
+  const compound = maleGroups.filter(c => !direct.has(c.id) && c.elements.every(id => ids.has('G_' + id)))
+  assert.equal(compound.length, 1126)
+  for (const c of compound) assert.deepEqual(concepts.get(c.id).elements, c.elements.map(id => 'G_' + id))
+  assert.equal(atlas.concepts.find(c => c.name === 'rib cage').elements.length, 41)
+  assert.ok(!concepts.has('FMA7309') && !concepts.has('FMA7310'), 'Do not substitute fitted vessels for HRA lungs')
+}
 const files = atlas.chunks.map(c => { const b = readFileSync(resolve(base, c.url.split('/').pop())); assert.equal(b.length, c.bytes); return b })
 let triangles = 0
 for (const p of atlas.parts) {

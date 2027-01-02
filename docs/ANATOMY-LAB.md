@@ -21,8 +21,26 @@ Qualified anatomy and clinical reviews are pending.
 The guided male lung view shows airways and vessels. The source lacks outer
 lung surfaces. Two arterial fragments (`FJ2041` and `FJ2044`) sit below the
 chest in the source coordinates. Only this guided view omits them. Both
-remain accessible in the full lab. The female reference includes lung
-segments and has partial muscle and skeleton coverage.
+remain accessible in the full lab. The female HRA reference includes lung segments.
+
+### Compare the two sources in the female view
+
+Choose [Female](https://udhawan97.github.io/PalDawn/?reference=female). The
+**Fitted layers** toggle starts on. Turn it off to examine the original Human Reference Atlas (HRA)
+assembly, which has partial skeleton and muscle coverage. Turn it back on
+to see additional structures such as the rib cage, arms and hands. Rotate
+the model and use **Expand** to inspect the pieces separately.
+
+The fitted abdominal wall can intersect the underlying reference organs.
+In the assembled view it covers digestive, urinary and lymphatic layers.
+Separate the anatomy, select an organ, hide **Muscles**, use the **Organs**
+preset or open the cutaway to reveal them. Use **Body surface opacity** in
+the dissection controls to compare the original skin outline with the fit.
+
+The extra shapes come from the male BodyParts3D model. ImliStack fitted
+the bones to landmarks on the HRA assembly and positioned soft tissues using
+nearby bones. These approximate placements can help orient you, but cannot
+establish female-specific shapes, dimensions or differences between sexes.
 
 See the [implementation plan](plans/2027-01-01-anatomy-first.md) for remaining
 coverage and review work.
@@ -72,7 +90,8 @@ or reference packs.
 | Capability | Preview behavior |
 |---|---|
 | Male reference | All 2,234 upstream meshes; 3,432 named concepts; 15 display systems |
-| Female reference | All 888 historical upstream meshes; 1,073 source nodes; 14 available display systems including optional pregnancy reference |
+| Female HRA reference | 888 original meshes and 1,073 source concepts across 14 display systems including the optional pregnancy reference |
+| Female with fitted layers (default) | 2,493 meshes and 3,491 concepts across 16 display systems, including the optional pregnancy reference |
 | Search | Names, source concept IDs and mesh IDs; system filter; all results reachable through pagination |
 | Selection | Pointer picking, keyboard-accessible search, compound concepts and every included mesh |
 | Views | Orbit/zoom, front/back/side/three-quarter, isolated fit, reset, automatic rotation |
@@ -94,11 +113,9 @@ or reference packs.
 | Dissection | Visual clipping and body-surface opacity; exposed cuts are uncapped, not histology |
 | Home | Interactive references, organ selector, five labeled drawings, reading search and ten condition guides with 47 steps |
 
-A mesh is not necessarily a whole organ, and a named concept may contain many
-meshes. The female assembly has **partial skeleton and muscle coverage** and
-no separate meshes in some male display categories. Neither source represents
-every body part, variation, developmental stage or ailment. The models are
-not a matched male/female pair. The website states these limits.
+A mesh may represent just part of an organ. A named concept can group many
+meshes. The two references come from different sources and vary in coverage.
+Neither represents every body part, variation, developmental stage or ailment.
 
 The organ-to-lesson bridge is navigation into existing unreviewed PalDawn
 content, not proof that a disease affects every constituent mesh. It uses
@@ -120,9 +137,14 @@ destination. Switching references resolves that reference's own source ID.
 - Female assembly: Kristen Browne and Heidi Schlehlein, HRA / HuBMAP,
   *3D Reference Organ Set for Female v1.5*, CC BY 4.0. Source:
   <https://lod.humanatlas.io/ref-organ/united-female/v1.5/>.
+- [ImliStack, Body Atlas 3D](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md)
+  supplies the fitted BodyParts3D data under CC BY 4.0. PalDawn displays
+  1,605 fitted pieces and excludes 41 from the catalog because of overlap,
+  pelvic floor anatomy or uncertainty about labeling or placement.
+  See [adaptation details](../app/src/anatomy/UPSTREAM.md).
 - MedlinePlus: National Library of Medicine; only source titles and links,
   with source URL and retrieval date. No protected article/image copying. The research desk adds short, attributed educational summaries and authored study questions; both remain unreviewed.
-- Preparation writes `output/anatomy/manifest.json` with both immutable
+- Preparation writes `output/anatomy/manifest.json` with the immutable
   upstream pins and SHA-256 hashes for every prepared file.
 
 The public educational preview carries unreviewed materials. Qualified anatomy

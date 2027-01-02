@@ -23,6 +23,10 @@ and [software notices](https://udhawan97.github.io/PalDawn/anatomy/NOTICES.txt).
 - Kristen Browne and Heidi Schlehlein, *3D Reference Organ Set for Female v1.5*
   (2023), Human Reference Atlas / HuBMAP, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
   [Dataset DOI](https://doi.org/10.48539/HBM352.BTSQ.586).
+- [ImliStack, Body Atlas 3D](https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md)
+  adapted male BodyParts3D geometry for the female reference. PalDawn filters
+  and regroups this [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+  data for a separate, approximate overlay. No ImliStack code is included.
 
 [Human Atlas](app/src/anatomy/UPSTREAM.md) viewer code is MIT licensed.
 Qualified anatomy and clinical review remain pending. The lightweight build

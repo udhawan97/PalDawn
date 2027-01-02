@@ -550,8 +550,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_build_heart",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "build-heart.mjs"
     },
     {
@@ -561,8 +561,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_graphics_build_heart_root",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "root"
     },
     {
@@ -572,8 +572,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_graphics_build_heart_source",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "source"
     },
     {
@@ -583,8 +583,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_graphics_build_heart_sha",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "sha()"
     },
     {
@@ -594,8 +594,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_graphics_build_heart_spec",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "spec"
     },
     {
@@ -605,8 +605,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_graphics_build_heart_meshes",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "meshes"
     },
     {
@@ -616,8 +616,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_graphics_build_heart_output",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "output"
     },
     {
@@ -627,8 +627,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_graphics_build_heart_manifest",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 151,
+      "community_name": "build-heart.mjs",
       "norm_label": "manifest"
     },
     {
@@ -913,8 +913,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 154,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "mesh-builder.mjs"
     },
     {
@@ -924,8 +924,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_shellpoint",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 154,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "shellpoint()"
     },
     {
@@ -935,8 +935,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_gridgeometry",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 154,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "gridgeometry()"
     },
     {
@@ -946,8 +946,8 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_tubegeometry",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 154,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "tubegeometry()"
     },
     {
@@ -957,8 +957,8 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_buildmeshes",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 154,
+      "community_name": "mesh-builder.mjs",
       "norm_label": "buildmeshes()"
     },
     {
@@ -968,8 +968,8 @@
       "source_location": "L143",
       "_origin": "ast",
       "id": "app_graphics_mesh_builder_encodeglb",
-      "community": 132,
-      "community_name": "verify-heart.mjs",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "encodeglb()"
     },
     {
@@ -1804,8 +1804,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec",
-      "community": 131,
-      "community_name": "value",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "pack.spec.mjs"
     },
     {
@@ -1815,8 +1815,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_scene",
-      "community": 131,
-      "community_name": "value",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "scene()"
     },
     {
@@ -1826,8 +1826,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_button",
-      "community": 128,
-      "community_name": "review-bookmark-conflict.spec.mjs",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "button()"
     },
     {
@@ -1837,8 +1837,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_ready",
-      "community": 131,
-      "community_name": "value",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "ready()"
     },
     {
@@ -1848,8 +1848,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_canvashash",
-      "community": 131,
-      "community_name": "value",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "canvashash()"
     },
     {
@@ -1859,8 +1859,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_graphics_tests_pack_spec_installbuffercounter",
-      "community": 131,
-      "community_name": "value",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "installbuffercounter()"
     },
     {
@@ -3902,7 +3902,7 @@
       "label": "assets",
       "file_type": "code",
       "source_file": "app/scripts/package-anatomy.mjs",
-      "source_location": "L23",
+      "source_location": "L24",
       "_origin": "ast",
       "id": "app_scripts_package_anatomy_assets",
       "community": 4,
@@ -3979,7 +3979,7 @@
       "label": "repo",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L8",
+      "source_location": "L9",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_repo",
       "community": 80,
@@ -3990,7 +3990,7 @@
       "label": "pack",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L11",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_pack",
       "community": 80,
@@ -4001,7 +4001,7 @@
       "label": "femaleText",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_femaletext",
       "community": 80,
@@ -4012,7 +4012,7 @@
       "label": "text",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L19",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_text",
       "community": 80,
@@ -4023,7 +4023,7 @@
       "label": "systems",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L20",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_systems",
       "community": 80,
@@ -4034,7 +4034,7 @@
       "label": "structures",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_structures",
       "community": 80,
@@ -4045,7 +4045,7 @@
       "label": "atlas",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L25",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_atlas",
       "community": 80,
@@ -4056,7 +4056,7 @@
       "label": "female",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L26",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_female",
       "community": 80,
@@ -4064,15 +4064,81 @@
       "norm_label": "female"
     },
     {
+      "label": "fitted",
+      "file_type": "code",
+      "source_file": "app/scripts/prepare-anatomy.mjs",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "app_scripts_prepare_anatomy_fitted",
+      "community": 80,
+      "community_name": "prepare-anatomy.mjs",
+      "norm_label": "fitted"
+    },
+    {
       "label": "files",
       "file_type": "code",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L27",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "app_scripts_prepare_anatomy_files",
       "community": 80,
       "community_name": "prepare-anatomy.mjs",
       "norm_label": "files"
+    },
+    {
+      "label": "prepare-fitted.mjs",
+      "file_type": "code",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_scripts_prepare_fitted",
+      "community": 80,
+      "community_name": "prepare-anatomy.mjs",
+      "norm_label": "prepare-fitted.mjs"
+    },
+    {
+      "label": "read()",
+      "file_type": "code",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "app_scripts_prepare_fitted_read",
+      "community": 80,
+      "community_name": "prepare-anatomy.mjs",
+      "norm_label": "read()"
+    },
+    {
+      "label": "digest()",
+      "file_type": "code",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "app_scripts_prepare_fitted_digest",
+      "community": 80,
+      "community_name": "prepare-anatomy.mjs",
+      "norm_label": "digest()"
+    },
+    {
+      "label": "excluded",
+      "file_type": "code",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "app_scripts_prepare_fitted_excluded",
+      "community": 80,
+      "community_name": "prepare-anatomy.mjs",
+      "norm_label": "excluded"
+    },
+    {
+      "label": "prepareFitted()",
+      "file_type": "code",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "app_scripts_prepare_fitted_preparefitted",
+      "community": 80,
+      "community_name": "prepare-anatomy.mjs",
+      "norm_label": "preparefitted()"
     },
     {
       "label": "test-anatomy.mjs",
@@ -4082,7 +4148,7 @@
       "_origin": "ast",
       "id": "app_scripts_test_anatomy",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "test-anatomy.mjs"
     },
     {
@@ -4093,139 +4159,139 @@
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_base",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "base"
     },
     {
       "label": "context",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L70",
+      "source_location": "L94",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_context",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "context"
     },
     {
       "label": "original",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L74",
+      "source_location": "L98",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_original",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "original"
     },
     {
       "label": "compressed",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L74",
+      "source_location": "L98",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_compressed",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "compressed"
     },
     {
       "label": "male",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L86",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_male",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "male"
     },
     {
       "label": "female",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L86",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_female",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "female"
     },
     {
       "label": "allConceptIds",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L87",
+      "source_location": "L111",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_allconceptids",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "allconceptids"
     },
     {
       "label": "plan",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L124",
+      "source_location": "L148",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_plan",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "plan"
     },
     {
       "label": "noConnection",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L131",
+      "source_location": "L155",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_noconnection",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "noconnection"
     },
     {
       "label": "ligament",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L134",
+      "source_location": "L158",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_ligament",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "ligament"
     },
     {
       "label": "ligamentContext",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L136",
+      "source_location": "L160",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_ligamentcontext",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "ligamentcontext"
     },
     {
       "label": "storedStudy",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L145",
+      "source_location": "L169",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_storedstudy",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "storedstudy"
     },
     {
       "label": "restoredStudy",
       "file_type": "code",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L154",
+      "source_location": "L178",
       "_origin": "ast",
       "id": "app_scripts_test_anatomy_restoredstudy",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "restoredstudy"
     },
     {
@@ -4279,8 +4345,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 155,
+      "community_name": "test-atlas-study-safety.mjs",
       "norm_label": "test-atlas-study-safety.mjs"
     },
     {
@@ -4290,8 +4356,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_values",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 155,
+      "community_name": "test-atlas-study-safety.mjs",
       "norm_label": "values"
     },
     {
@@ -4301,8 +4367,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_storage",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "storage"
     },
     {
@@ -4312,8 +4378,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_scripts_test_atlas_study_safety_constructor",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 155,
+      "community_name": "test-atlas-study-safety.mjs",
       "norm_label": "constructor()"
     },
     {
@@ -4972,8 +5038,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_scripts_test_foundation_runtime_memorystorage_key",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": ".key()"
     },
     {
@@ -5720,8 +5786,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_app_sceneloading",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 50,
+      "community_name": "App.tsx",
       "norm_label": "sceneloading()"
     },
     {
@@ -5797,7 +5863,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "anatomystudy.tsx"
     },
@@ -5805,10 +5871,10 @@
       "label": "AnatomyScene",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_anatomyscene",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "anatomyscene"
     },
@@ -5816,21 +5882,21 @@
       "label": "initial()",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L26",
+      "source_location": "L27",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_initial",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "initial()"
     },
     {
       "label": "StudySession",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_studysession",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "studysession"
     },
@@ -5838,10 +5904,10 @@
       "label": "sessions",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L28",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_sessions",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "sessions"
     },
@@ -5849,10 +5915,10 @@
       "label": "Context",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L30",
+      "source_location": "L31",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_context",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "context"
     },
@@ -5860,12 +5926,45 @@
       "label": "AnatomyStudy()",
       "file_type": "code",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L31",
+      "source_location": "L32",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomystudy_anatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "anatomystudy()"
+    },
+    {
+      "label": "FittedLayers.tsx",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
+      "norm_label": "fittedlayers.tsx"
+    },
+    {
+      "label": "useReferenceFile()",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_usereferencefile",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
+      "norm_label": "usereferencefile()"
+    },
+    {
+      "label": "FittedLayers()",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "app_src_anatomy_fittedlayers_fittedlayers",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
+      "norm_label": "fittedlayers()"
     },
     {
       "label": "ReferenceViewer.tsx",
@@ -5874,7 +5973,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_referenceviewer",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "referenceviewer.tsx"
     },
@@ -5882,10 +5981,10 @@
       "label": "femaleVisible",
       "file_type": "code",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_anatomy_referenceviewer_femalevisible",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "femalevisible"
     },
@@ -5893,10 +5992,10 @@
       "label": "ReferenceViewer()",
       "file_type": "code",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_anatomy_referenceviewer_referenceviewer",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "referenceviewer()"
     },
@@ -5907,8 +6006,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_researchdesk",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "researchdesk.tsx"
     },
     {
@@ -5918,8 +6017,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_src_anatomy_researchdesk_props",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "props"
     },
     {
@@ -5929,8 +6028,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_anatomy_researchdesk_researchdesk",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "researchdesk()"
     },
     {
@@ -5941,7 +6040,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "agent-tools.ts"
     },
     {
@@ -5952,7 +6051,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_tool",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "tool"
     },
     {
@@ -5963,7 +6062,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_record",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "record()"
     },
     {
@@ -5974,7 +6073,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_atlastools",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "atlastools()"
     },
     {
@@ -5985,7 +6084,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_agent_tools_registeratlastools",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "registeratlastools()"
     },
     {
@@ -5995,7 +6094,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "anatomy.ts"
     },
@@ -6006,7 +6105,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_systemid",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "systemid"
     },
@@ -6017,7 +6116,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_systems",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "systems"
     },
@@ -6029,7 +6128,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_part",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "part"
     },
     {
@@ -6039,7 +6138,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_concept",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "concept"
     },
@@ -6050,7 +6149,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_atlas",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "atlas"
     },
@@ -6061,7 +6160,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_view",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "view"
     },
@@ -6072,7 +6171,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_scenestate",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "scenestate"
     },
@@ -6083,7 +6182,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "app_src_anatomy_anatomy_default_visible",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "default_visible"
     },
@@ -6095,7 +6194,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "explosion-layout.ts"
     },
     {
@@ -6106,7 +6205,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout_layoutcell",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "layoutcell"
     },
     {
@@ -6117,7 +6216,7 @@
       "_origin": "ast",
       "id": "app_src_anatomy_explosion_layout_createexplosionlayout",
       "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community_name": "test-anatomy.mjs",
       "norm_label": "createexplosionlayout()"
     },
     {
@@ -6127,8 +6226,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_model_download",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "model-download.ts"
     },
     {
@@ -6138,8 +6237,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_anatomy_model_download_decodemodelresponse",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "decodemodelresponse()"
     },
     {
@@ -6149,8 +6248,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "pointer-tap.ts"
     },
     {
@@ -6160,8 +6259,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "pointertap"
     },
     {
@@ -6171,8 +6270,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_down",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": ".down()"
     },
     {
@@ -6182,8 +6281,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_move",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": ".move()"
     },
     {
@@ -6193,8 +6292,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_up",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": ".up()"
     },
     {
@@ -6204,8 +6303,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_anatomy_pointer_tap_pointertap_cancel",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": ".cancel()"
     },
     {
@@ -6215,8 +6314,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_research",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "research.ts"
     },
     {
@@ -6226,8 +6325,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_src_anatomy_research_readingtopic",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "readingtopic"
     },
     {
@@ -6237,8 +6336,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_anatomy_research_researchtrack",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "researchtrack"
     },
     {
@@ -6248,8 +6347,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_anatomy_research_trackconcepts",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "trackconcepts()"
     },
     {
@@ -6259,8 +6358,8 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_src_anatomy_research_suggestedtracks",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "suggestedtracks()"
     },
     {
@@ -6270,8 +6369,8 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "app_src_anatomy_research_researchcontext",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "researchcontext()"
     },
     {
@@ -6281,8 +6380,8 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "app_src_anatomy_research_searchreading",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "searchreading()"
     },
     {
@@ -6292,8 +6391,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_anatomy_research_all_research_topics",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "all_research_topics"
     },
     {
@@ -6303,8 +6402,8 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_anatomy_research_all_conditions",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "all_conditions"
     },
     {
@@ -6314,8 +6413,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_anatomy_research_exportreadingplan",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 150,
+      "community_name": "ResearchDesk.tsx",
       "norm_label": "exportreadingplan()"
     },
     {
@@ -6325,8 +6424,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_scene",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "scene.tsx"
     },
     {
@@ -6336,7 +6435,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "app_src_anatomy_scene_props",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "props"
     },
@@ -6347,8 +6446,8 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_src_anatomy_scene_anatomyscene",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "anatomyscene()"
     },
     {
@@ -6358,18 +6457,29 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "studylinks.ts"
+    },
+    {
+      "label": "studyId()",
+      "file_type": "code",
+      "source_file": "app/src/anatomy/studyLinks.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "app_src_anatomy_studylinks_studyid",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
+      "norm_label": "studyid()"
     },
     {
       "label": "ORGAN_ANCHORS",
       "file_type": "code",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L5",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_organ_anchors",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "organ_anchors"
     },
@@ -6377,7 +6487,7 @@
       "label": "hasAnatomyAnchor()",
       "file_type": "code",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L19",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_hasanatomyanchor",
       "community": 57,
@@ -6388,10 +6498,10 @@
       "label": "relatedLessons()",
       "file_type": "code",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L22",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_relatedlessons",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "relatedlessons()"
     },
@@ -6399,10 +6509,10 @@
       "label": "searchStructures()",
       "file_type": "code",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L32",
+      "source_location": "L35",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_searchstructures",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "searchstructures()"
     },
@@ -6410,10 +6520,10 @@
       "label": "SYSTEM_READING",
       "file_type": "code",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L39",
+      "source_location": "L42",
       "_origin": "ast",
       "id": "app_src_anatomy_studylinks_system_reading",
-      "community": 79,
+      "community": 65,
       "community_name": "AnatomyStudy.tsx",
       "norm_label": "system_reading"
     },
@@ -6424,8 +6534,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "studystorage.ts"
     },
     {
@@ -6435,8 +6545,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomyreadingitem",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "anatomyreadingitem"
     },
     {
@@ -6446,8 +6556,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomystudydata",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "anatomystudydata"
     },
     {
@@ -6457,8 +6567,8 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomystudysession",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "anatomystudysession"
     },
     {
@@ -6468,8 +6578,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomystudycapacityerror",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "anatomystudycapacityerror()"
     },
     {
@@ -6479,8 +6589,8 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_anatomystudyimportresult",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "anatomystudyimportresult"
     },
     {
@@ -6490,8 +6600,8 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_emptyanatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "emptyanatomystudy()"
     },
     {
@@ -6501,8 +6611,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_safeid",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "safeid()"
     },
     {
@@ -6512,8 +6622,8 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_uniqueids",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "uniqueids()"
     },
     {
@@ -6523,8 +6633,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_normalizeanatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "normalizeanatomystudy()"
     },
     {
@@ -6534,8 +6644,8 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_loadanatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "loadanatomystudy()"
     },
     {
@@ -6545,8 +6655,8 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_saveanatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "saveanatomystudy()"
     },
     {
@@ -6556,8 +6666,8 @@
       "source_location": "L105",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_clearanatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "clearanatomystudy()"
     },
     {
@@ -6567,8 +6677,8 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_exportanatomystudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "exportanatomystudy()"
     },
     {
@@ -6578,8 +6688,8 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "app_src_anatomy_studystorage_parseanatomystudyimport",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "parseanatomystudyimport()"
     },
     {
@@ -6589,7 +6699,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_data_atlasdiscovery",
-      "community": 100,
+      "community": 136,
       "community_name": "BodyPartId",
       "norm_label": "atlasdiscovery.ts"
     },
@@ -6600,7 +6710,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_data_atlasdiscovery_atlassystempathway",
-      "community": 100,
+      "community": 136,
       "community_name": "BodyPartId",
       "norm_label": "atlassystempathway"
     },
@@ -6611,7 +6721,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_data_atlasdiscovery_atlassystemgroup",
-      "community": 100,
+      "community": 136,
       "community_name": "BodyPartId",
       "norm_label": "atlassystemgroup"
     },
@@ -6633,8 +6743,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "atlasevidence.ts"
     },
     {
@@ -6644,8 +6754,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlas_evidence_status",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "atlas_evidence_status"
     },
     {
@@ -6655,8 +6765,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlassourcecoverage",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "atlassourcecoverage"
     },
     {
@@ -6666,8 +6776,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlasevidenceledger",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "atlasevidenceledger"
     },
     {
@@ -6677,8 +6787,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_data_atlasevidence_atlasevidencelibraryentry",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "atlasevidencelibraryentry"
     },
     {
@@ -6711,7 +6821,7 @@
       "_origin": "ast",
       "id": "app_src_data_atlassearch",
       "community": 100,
-      "community_name": "BodyPartId",
+      "community_name": "atlasSearch.ts",
       "norm_label": "atlassearch.ts"
     },
     {
@@ -6722,7 +6832,7 @@
       "_origin": "ast",
       "id": "app_src_data_atlassearch_atlassearchresultkind",
       "community": 100,
-      "community_name": "BodyPartId",
+      "community_name": "atlasSearch.ts",
       "norm_label": "atlassearchresultkind"
     },
     {
@@ -6733,7 +6843,7 @@
       "_origin": "ast",
       "id": "app_src_data_atlassearch_atlassearchresult",
       "community": 100,
-      "community_name": "BodyPartId",
+      "community_name": "atlasSearch.ts",
       "norm_label": "atlassearchresult"
     },
     {
@@ -6744,7 +6854,7 @@
       "_origin": "ast",
       "id": "app_src_data_atlassearch_normalizesearchtext",
       "community": 100,
-      "community_name": "BodyPartId",
+      "community_name": "atlasSearch.ts",
       "norm_label": "normalizesearchtext()"
     },
     {
@@ -6755,7 +6865,7 @@
       "_origin": "ast",
       "id": "app_src_data_atlassearch_scorematch",
       "community": 100,
-      "community_name": "BodyPartId",
+      "community_name": "atlasSearch.ts",
       "norm_label": "scorematch()"
     },
     {
@@ -6766,7 +6876,7 @@
       "_origin": "ast",
       "id": "app_src_data_atlassearch_searchatlas",
       "community": 100,
-      "community_name": "BodyPartId",
+      "community_name": "atlasSearch.ts",
       "norm_label": "searchatlas()"
     },
     {
@@ -6875,8 +6985,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_data_conditionguides",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "conditionguides.ts"
     },
     {
@@ -6886,8 +6996,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_data_conditionguides_conditionguide",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "conditionguide"
     },
     {
@@ -6897,8 +7007,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_data_conditionguides_conditionguides",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "conditionguides"
     },
     {
@@ -6985,8 +7095,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "app_src_data_diseasecatalog_condition",
-      "community": 62,
-      "community_name": "CurriculumCatalog.tsx",
+      "community": 79,
+      "community_name": "test-anatomy.mjs",
       "norm_label": "condition()"
     },
     {
@@ -7282,7 +7392,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_data_diseases_bodypartid",
-      "community": 100,
+      "community": 136,
       "community_name": "BodyPartId",
       "norm_label": "bodypartid"
     },
@@ -7304,8 +7414,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseasesource",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "diseasesource"
     },
     {
@@ -7326,8 +7436,8 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "app_src_data_diseases_diseasedefinition",
-      "community": 9,
-      "community_name": "diseases.ts",
+      "community": 136,
+      "community_name": "BodyPartId",
       "norm_label": "diseasedefinition"
     },
     {
@@ -7546,8 +7656,8 @@
       "source_location": "L754",
       "_origin": "ast",
       "id": "app_src_data_diseases_body_part_labels",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 65,
+      "community_name": "AnatomyStudy.tsx",
       "norm_label": "body_part_labels"
     },
     {
@@ -7601,7 +7711,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_atlasroute_atlasroute",
-      "community": 100,
+      "community": 136,
       "community_name": "BodyPartId",
       "norm_label": "atlasroute"
     },
@@ -7656,8 +7766,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_journey",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journey.ts"
     },
     {
@@ -7667,8 +7777,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_journey_journey_narrationmode",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "narrationmode"
     },
     {
@@ -7678,8 +7788,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_journey_journey_journeystage",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journeystage"
     },
     {
@@ -7689,8 +7799,8 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_src_journey_journey_journeydefinition",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journeydefinition"
     },
     {
@@ -7700,8 +7810,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_journey_journey_journey",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "journey"
     },
     {
@@ -7711,8 +7821,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_journey_journey_clampprogress",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "clampprogress()"
     },
     {
@@ -7755,8 +7865,8 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "app_src_journey_journey_stageidfromhash",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageidfromhash()"
     },
     {
@@ -7777,8 +7887,8 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "app_src_journey_journey_transcripttext",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "transcripttext()"
     },
     {
@@ -7788,8 +7898,8 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "app_src_journey_journey_formatjourneytime",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "formatjourneytime()"
     },
     {
@@ -7810,8 +7920,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_journey_route",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "route.ts"
     },
     {
@@ -7821,8 +7931,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_journey_route_author_points",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "author_points"
     },
     {
@@ -7832,8 +7942,8 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "app_src_journey_route_authoredcurve",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "authoredcurve"
     },
     {
@@ -7854,8 +7964,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "normalizedlookupcurve"
     },
     {
@@ -7865,8 +7975,8 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve_constructor",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": ".constructor()"
     },
     {
@@ -7876,8 +7986,8 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "app_src_journey_route_normalizedlookupcurve_getpoint",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": ".getpoint()"
     },
     {
@@ -7887,8 +7997,8 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "app_src_journey_route_voyageroute",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "voyageroute"
     },
     {
@@ -7898,8 +8008,8 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "app_src_journey_route_frames",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "frames"
     },
     {
@@ -7909,8 +8019,8 @@
       "source_location": "L60",
       "_origin": "ast",
       "id": "app_src_journey_route_routeframe",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "routeframe"
     },
     {
@@ -7931,8 +8041,8 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "app_src_journey_route_routeslice",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "routeslice"
     },
     {
@@ -7942,8 +8052,8 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_src_journey_route_routeslice_constructor",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": ".constructor()"
     },
     {
@@ -7953,8 +8063,8 @@
       "source_location": "L93",
       "_origin": "ast",
       "id": "app_src_journey_route_routeslice_getpoint",
-      "community": 82,
-      "community_name": "route.ts",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": ".getpoint()"
     },
     {
@@ -8030,8 +8140,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_downloads",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "downloads.ts"
     },
     {
@@ -8052,8 +8162,8 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_src_platform_downloads_downloadtext",
-      "community": 108,
-      "community_name": "AtlasStudyDesk.tsx",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "downloadtext()"
     },
     {
@@ -8129,8 +8239,8 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "app_src_platform_localdata_learnerworkspace",
-      "community": 150,
-      "community_name": "study.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "learnerworkspace"
     },
     {
@@ -8228,8 +8338,8 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "app_src_platform_localdata_localdataimportresult",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "localdataimportresult"
     },
     {
@@ -8272,8 +8382,8 @@
       "source_location": "L119",
       "_origin": "ast",
       "id": "app_src_platform_localdata_localdatarecoverystate",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "localdatarecoverystate"
     },
     {
@@ -8305,8 +8415,8 @@
       "source_location": "L136",
       "_origin": "ast",
       "id": "app_src_platform_localdata_local_data_key_list",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "local_data_key_list"
     },
     {
@@ -8349,8 +8459,8 @@
       "source_location": "L155",
       "_origin": "ast",
       "id": "app_src_platform_localdata_local_data_keys",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "local_data_keys"
     },
     {
@@ -8415,8 +8525,8 @@
       "source_location": "L162",
       "_origin": "ast",
       "id": "app_src_platform_localdata_emptyatlasstudy",
-      "community": 3,
-      "community_name": "localData.ts",
+      "community": 139,
+      "community_name": "atlasStudy.ts",
       "norm_label": "emptyatlasstudy()"
     },
     {
@@ -8481,8 +8591,8 @@
       "source_location": "L225",
       "_origin": "ast",
       "id": "app_src_platform_localdata_reportstoragefailure",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "reportstoragefailure()"
     },
     {
@@ -8492,8 +8602,8 @@
       "source_location": "L233",
       "_origin": "ast",
       "id": "app_src_platform_localdata_reportstoragesuccess",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "reportstoragesuccess()"
     },
     {
@@ -8514,8 +8624,8 @@
       "source_location": "L248",
       "_origin": "ast",
       "id": "app_src_platform_localdata_newresettoken",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "newresettoken()"
     },
     {
@@ -8525,8 +8635,8 @@
       "source_location": "L251",
       "_origin": "ast",
       "id": "app_src_platform_localdata_releasetransactionguard",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "releasetransactionguard()"
     },
     {
@@ -8536,8 +8646,8 @@
       "source_location": "L259",
       "_origin": "ast",
       "id": "app_src_platform_localdata_resetdesiredvalues",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "resetdesiredvalues()"
     },
     {
@@ -8547,8 +8657,8 @@
       "source_location": "L267",
       "_origin": "ast",
       "id": "app_src_platform_localdata_serializependingtransaction",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "serializependingtransaction()"
     },
     {
@@ -8558,8 +8668,8 @@
       "source_location": "L272",
       "_origin": "ast",
       "id": "app_src_platform_localdata_parsependingtransaction",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "parsependingtransaction()"
     },
     {
@@ -8569,8 +8679,8 @@
       "source_location": "L291",
       "_origin": "ast",
       "id": "app_src_platform_localdata_bindvaluetogeneration",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "bindvaluetogeneration()"
     },
     {
@@ -8580,8 +8690,8 @@
       "source_location": "L301",
       "_origin": "ast",
       "id": "app_src_platform_localdata_valuegeneration",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "valuegeneration()"
     },
     {
@@ -8591,8 +8701,8 @@
       "source_location": "L312",
       "_origin": "ast",
       "id": "app_src_platform_localdata_applydesiredvalues",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "applydesiredvalues()"
     },
     {
@@ -8602,8 +8712,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_localdata_restoretransactiondesiredvalue",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "restoretransactiondesiredvalue()"
     },
     {
@@ -8613,8 +8723,8 @@
       "source_location": "L335",
       "_origin": "ast",
       "id": "app_src_platform_localdata_pendingfenceisactive",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "pendingfenceisactive()"
     },
     {
@@ -8624,8 +8734,8 @@
       "source_location": "L352",
       "_origin": "ast",
       "id": "app_src_platform_localdata_getlocaldatarecoverystate",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "getlocaldatarecoverystate()"
     },
     {
@@ -8635,8 +8745,8 @@
       "source_location": "L364",
       "_origin": "ast",
       "id": "app_src_platform_localdata_readlocalstoragevalue",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "readlocalstoragevalue()"
     },
     {
@@ -8646,8 +8756,8 @@
       "source_location": "L398",
       "_origin": "ast",
       "id": "app_src_platform_localdata_writelocalstoragevalue",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "writelocalstoragevalue()"
     },
     {
@@ -8657,8 +8767,8 @@
       "source_location": "L441",
       "_origin": "ast",
       "id": "app_src_platform_localdata_recoverinterruptedlocaldatatransaction",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "recoverinterruptedlocaldatatransaction()"
     },
     {
@@ -8690,8 +8800,8 @@
       "source_location": "L510",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savejourneysession",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "savejourneysession()"
     },
     {
@@ -8712,8 +8822,8 @@
       "source_location": "L538",
       "_origin": "ast",
       "id": "app_src_platform_localdata_savestagebookmarks",
-      "community": 84,
-      "community_name": "writeLocalStorageValue",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "savestagebookmarks()"
     },
     {
@@ -8800,8 +8910,8 @@
       "source_location": "L675",
       "_origin": "ast",
       "id": "app_src_platform_localdata_restorestoredvalue",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "restorestoredvalue()"
     },
     {
@@ -8811,8 +8921,8 @@
       "source_location": "L680",
       "_origin": "ast",
       "id": "app_src_platform_localdata_executelocaldatatransaction",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "executelocaldatatransaction()"
     },
     {
@@ -8833,8 +8943,8 @@
       "source_location": "L778",
       "_origin": "ast",
       "id": "app_src_platform_localdata_exportlocaldata",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "exportlocaldata()"
     },
     {
@@ -8855,8 +8965,8 @@
       "source_location": "L870",
       "_origin": "ast",
       "id": "app_src_platform_localdata_resetlocaldata",
-      "community": 16,
-      "community_name": "SettingsPanel",
+      "community": 3,
+      "community_name": "localData.ts",
       "norm_label": "resetlocaldata()"
     },
     {
@@ -8910,8 +9020,8 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwainstallstate",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "pwainstallstate"
     },
     {
@@ -8943,8 +9053,8 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_src_platform_pwa_pwaupdateblockeddetail",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 12,
+      "community_name": "pwa.ts",
       "norm_label": "pwaupdateblockeddetail"
     },
     {
@@ -8954,8 +9064,8 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "app_src_platform_pwa_isstandalone",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 16,
+      "community_name": "SettingsPanel",
       "norm_label": "isstandalone()"
     },
     {
@@ -9130,8 +9240,8 @@
       "source_location": "L318",
       "_origin": "ast",
       "id": "app_src_platform_pwa_getpwainstallstate",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 16,
+      "community_name": "SettingsPanel",
       "norm_label": "getpwainstallstate()"
     },
     {
@@ -9141,8 +9251,8 @@
       "source_location": "L323",
       "_origin": "ast",
       "id": "app_src_platform_pwa_requestpwainstall",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 16,
+      "community_name": "SettingsPanel",
       "norm_label": "requestpwainstall()"
     },
     {
@@ -9163,8 +9273,8 @@
       "source_location": "L360",
       "_origin": "ast",
       "id": "app_src_platform_pwa_registerpwaupdatepreparation",
-      "community": 50,
-      "community_name": "App.tsx",
+      "community": 82,
+      "community_name": "AnatomyStudy",
       "norm_label": "registerpwaupdatepreparation()"
     },
     {
@@ -9174,8 +9284,8 @@
       "source_location": "L367",
       "_origin": "ast",
       "id": "app_src_platform_pwa_checkforpwaupdate",
-      "community": 12,
-      "community_name": "pwa.ts",
+      "community": 16,
+      "community_name": "SettingsPanel",
       "norm_label": "checkforpwaupdate()"
     },
     {
@@ -9229,8 +9339,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_platform_study",
-      "community": 150,
-      "community_name": "study.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "study.ts"
     },
     {
@@ -9240,8 +9350,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_platform_study_privatenotemarkdown",
-      "community": 150,
-      "community_name": "study.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "privatenotemarkdown()"
     },
     {
@@ -9251,8 +9361,8 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_src_platform_study_studyworkspacemarkdown",
-      "community": 150,
-      "community_name": "study.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "studyworkspacemarkdown()"
     },
     {
@@ -9262,8 +9372,8 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "app_src_platform_study_atlasstudymarkdown",
-      "community": 150,
-      "community_name": "study.ts",
+      "community": 57,
+      "community_name": "DiseaseExplorer.tsx",
       "norm_label": "atlasstudymarkdown()"
     },
     {
@@ -9273,8 +9383,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_alveolistudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "alveolistudy.tsx"
     },
     {
@@ -9284,8 +9394,8 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "app_src_scene_alveolistudy_alveolistudy",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "alveolistudy()"
     },
     {
@@ -9295,8 +9405,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_flowfield",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "flowfield.tsx"
     },
     {
@@ -9306,8 +9416,8 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "app_src_scene_flowfield_instance_counts",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "instance_counts"
     },
     {
@@ -9317,8 +9427,8 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "app_src_scene_flowfield_seededrandom",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "seededrandom()"
     },
     {
@@ -9328,8 +9438,8 @@
       "source_location": "L86",
       "_origin": "ast",
       "id": "app_src_scene_flowfield_flowfield",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "flowfield()"
     },
     {
@@ -9339,8 +9449,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "scenecanvas.tsx"
     },
     {
@@ -9350,8 +9460,8 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas_scenecanvasprops",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "scenecanvasprops"
     },
     {
@@ -9361,8 +9471,8 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "app_src_scene_scenecanvas_scenecanvas",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "scenecanvas()"
     },
     {
@@ -9526,8 +9636,8 @@
       "source_location": "L370",
       "_origin": "ast",
       "id": "app_src_scene_voyagescene_voyagescene",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "voyagescene()"
     },
     {
@@ -9537,8 +9647,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_airsacs",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "airsacs.ts"
     },
     {
@@ -9548,8 +9658,8 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "app_src_scene_airsacs_createairsacs",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "createairsacs()"
     },
     {
@@ -9559,8 +9669,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_finish",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "finish.ts"
     },
     {
@@ -9570,8 +9680,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_scene_finish_tissuegrain",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "tissuegrain()"
     },
     {
@@ -9581,8 +9691,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_scene_orbitkeys",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "orbitkeys.ts"
     },
     {
@@ -9592,8 +9702,8 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "app_src_scene_orbitkeys_orbitkeys",
-      "community": 79,
-      "community_name": "AnatomyStudy.tsx",
+      "community": 84,
+      "community_name": "scene.tsx",
       "norm_label": "orbitkeys()"
     },
     {
@@ -9823,8 +9933,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_state_experience",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "experience.ts"
     },
     {
@@ -9834,8 +9944,8 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_src_state_experience_openpanel",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "openpanel"
     },
     {
@@ -9845,8 +9955,8 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_src_state_experience_experiencestate",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "experiencestate"
     },
     {
@@ -9856,8 +9966,8 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "app_src_state_experience_initialsession",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "initialsession"
     },
     {
@@ -9867,8 +9977,8 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_src_state_experience_stageentryprogress",
-      "community": 65,
-      "community_name": "journey.ts",
+      "community": 58,
+      "community_name": "FlightDeck.tsx",
       "norm_label": "stageentryprogress()"
     },
     {
@@ -9955,8 +10065,8 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "app_src_state_settings_resolvetier",
-      "community": 136,
-      "community_name": "FlowField.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "resolvetier()"
     },
     {
@@ -10109,8 +10219,8 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_src_ui_anatomyfigure",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 135,
+      "community_name": "OrganPlate.tsx",
       "norm_label": "anatomyfigure.tsx"
     },
     {
@@ -10120,8 +10230,8 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "app_src_ui_anatomyfigure_alveolistudy",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 135,
+      "community_name": "OrganPlate.tsx",
       "norm_label": "alveolistudy"
     },
     {
@@ -10527,8 +10637,8 @@
       "source_location": "L146",
       "_origin": "ast",
       "id": "app_src_ui_flightdeck_panelbutton",
-      "community": 58,
-      "community_name": "FlightDeck.tsx",
+      "community": 74,
+      "community_name": "VoyageScene.tsx",
       "norm_label": "panelbutton()"
     },
     {
@@ -10736,8 +10846,8 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "app_src_ui_organplate_plateorgans",
-      "community": 57,
-      "community_name": "DiseaseExplorer.tsx",
+      "community": 135,
+      "community_name": "OrganPlate.tsx",
       "norm_label": "plateorgans"
     },
     {
@@ -11462,8 +11572,8 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "app_tests_review_bookmark_conflict_spec_expectrecoveryactionfits",
-      "community": 128,
-      "community_name": "review-bookmark-conflict.spec.mjs",
+      "community": 153,
+      "community_name": "pack.spec.mjs",
       "norm_label": "expectrecoveryactionfits()"
     },
     {
@@ -13197,7 +13307,7 @@
       "label": "APPROVAL",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L39",
+      "source_location": "L40",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_approval",
       "community": 4,
@@ -13208,7 +13318,7 @@
       "label": "REVIEW_APPLICABILITY",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L40",
+      "source_location": "L41",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_review_applicability",
       "community": 4,
@@ -13219,7 +13329,7 @@
       "label": "CODE_ALLOW",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L42",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_code_allow",
       "community": 4,
@@ -13230,7 +13340,7 @@
       "label": "CONTENT_ALLOW",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L43",
+      "source_location": "L44",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_content_allow",
       "community": 4,
@@ -13241,7 +13351,7 @@
       "label": "nonEmpty()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L45",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_nonempty",
       "community": 4,
@@ -13252,7 +13362,7 @@
       "label": "get()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L46",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_get",
       "community": 4,
@@ -13263,7 +13373,7 @@
       "label": "validDigest()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L47",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_validdigest",
       "community": 4,
@@ -13274,7 +13384,7 @@
       "label": "validateRecord()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L53",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_validaterecord",
       "community": 4,
@@ -13285,7 +13395,7 @@
       "label": "collectFiles()",
       "file_type": "code",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L252",
+      "source_location": "L253",
       "_origin": "ast",
       "id": "pipeline_provenance_validate_collectfiles",
       "community": 4,
@@ -13403,6 +13513,28 @@
       "norm_label": "human atlas adaptation"
     },
     {
+      "label": "Fitted layers in the female view",
+      "file_type": "document",
+      "source_file": "app/src/anatomy/UPSTREAM.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "app_src_anatomy_upstream_fitted_layers_in_the_female_view",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "fitted layers in the female view"
+    },
+    {
+      "label": "Reading and integrity",
+      "file_type": "document",
+      "source_file": "app/src/anatomy/UPSTREAM.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "app_src_anatomy_upstream_reading_and_integrity",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "reading and integrity"
+    },
+    {
       "label": "README.md",
       "file_type": "document",
       "source_file": "content/graphics/heart-study/README.md",
@@ -13491,10 +13623,21 @@
       "norm_label": "explore the body"
     },
     {
+      "label": "Compare the two sources in the female view",
+      "file_type": "document",
+      "source_file": "docs/ANATOMY-LAB.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "docs_anatomy_lab_compare_the_two_sources_in_the_female_view",
+      "community": 90,
+      "community_name": "Anatomy Lab \u2014 public educational preview",
+      "norm_label": "compare the two sources in the female view"
+    },
+    {
       "label": "Start the local lab",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L30",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "docs_anatomy_lab_start_the_local_lab",
       "community": 90,
@@ -13505,7 +13648,7 @@
       "label": "Developer checks",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L50",
+      "source_location": "L68",
       "_origin": "ast",
       "id": "docs_anatomy_lab_developer_checks",
       "community": 90,
@@ -13516,7 +13659,7 @@
       "label": "Coverage and upstream parity",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L70",
+      "source_location": "L88",
       "_origin": "ast",
       "id": "docs_anatomy_lab_coverage_and_upstream_parity",
       "community": 90,
@@ -13527,7 +13670,7 @@
       "label": "Provenance and publication boundary",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L115",
+      "source_location": "L132",
       "_origin": "ast",
       "id": "docs_anatomy_lab_provenance_and_publication_boundary",
       "community": 90,
@@ -13538,7 +13681,7 @@
       "label": "Acceptance evidence",
       "file_type": "document",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L138",
+      "source_location": "L160",
       "_origin": "ast",
       "id": "docs_anatomy_lab_acceptance_evidence",
       "community": 90,
@@ -26668,7 +26811,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/package-anatomy.mjs",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_package_anatomy",
@@ -26780,7 +26923,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26791,7 +26934,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26802,7 +26945,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26813,7 +26956,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L27",
+      "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26824,7 +26967,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L11",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_anatomy",
+      "target": "app_scripts_prepare_anatomy_fitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-anatomy.mjs",
+      "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26835,7 +26989,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26846,7 +27000,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L21",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26857,7 +27011,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26868,7 +27022,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/prepare-anatomy.mjs",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_prepare_anatomy",
@@ -26876,10 +27030,102 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-anatomy.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_anatomy",
+      "target": "app_scripts_prepare_fitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-anatomy.mjs",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_anatomy",
+      "target": "app_scripts_prepare_fitted_preparefitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_prepare_fitted_digest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_prepare_fitted_excluded",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_prepare_fitted_preparefitted",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted",
+      "target": "app_scripts_prepare_fitted_read",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted_preparefitted",
+      "target": "app_scripts_prepare_fitted_read",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/scripts/prepare-fitted.mjs",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_scripts_prepare_fitted_preparefitted",
+      "target": "app_scripts_prepare_fitted_digest",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L87",
+      "source_location": "L111",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26901,7 +27147,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L74",
+      "source_location": "L98",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26912,7 +27158,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L70",
+      "source_location": "L94",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26923,7 +27169,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L86",
+      "source_location": "L110",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26934,7 +27180,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L134",
+      "source_location": "L158",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26945,7 +27191,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L136",
+      "source_location": "L160",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26956,7 +27202,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L86",
+      "source_location": "L110",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26967,7 +27213,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L131",
+      "source_location": "L155",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26978,7 +27224,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L74",
+      "source_location": "L98",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -26989,7 +27235,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L124",
+      "source_location": "L148",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27000,7 +27246,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L154",
+      "source_location": "L178",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27011,7 +27257,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L145",
+      "source_location": "L169",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27144,7 +27390,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L95",
+      "source_location": "L119",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -27156,7 +27402,7 @@
       "confidence": "INFERRED",
       "confidence_score": 0.8,
       "source_file": "app/scripts/test-anatomy.mjs",
-      "source_location": "L28",
+      "source_location": "L52",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_scripts_test_anatomy",
@@ -29420,7 +29666,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29432,7 +29678,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29539,7 +29785,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29550,7 +29796,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L31",
+      "source_location": "L32",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29561,7 +29807,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L30",
+      "source_location": "L31",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29572,7 +29818,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L26",
+      "source_location": "L27",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29583,7 +29829,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29594,7 +29840,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29606,7 +29852,43 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L11",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_fittedlayers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_usereferencefile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29618,7 +29900,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29682,6 +29964,18 @@
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
+      "target": "app_src_anatomy_studylinks_studyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy",
       "target": "app_src_anatomy_studylinks_system_reading",
       "confidence_score": 1.0
     },
@@ -29690,7 +29984,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29702,7 +29996,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29714,7 +30008,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29726,7 +30020,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29738,7 +30032,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29750,7 +30044,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29762,7 +30056,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29774,7 +30068,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29786,7 +30080,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29798,7 +30092,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29810,7 +30104,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29822,7 +30116,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29834,7 +30128,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29846,7 +30140,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29858,7 +30152,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29870,7 +30164,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29882,7 +30176,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29894,7 +30188,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29906,7 +30200,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29918,7 +30212,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29930,7 +30224,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29942,7 +30236,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy",
@@ -29954,7 +30248,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L204",
+      "source_location": "L156",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -29967,11 +30261,23 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L169",
+      "source_location": "L177",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
       "target": "app_src_anatomy_agent_tools_registeratlastools"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy_anatomystudy",
+      "target": "app_src_anatomy_fittedlayers_usereferencefile"
     },
     {
       "relation": "references",
@@ -29979,7 +30285,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L133",
+      "source_location": "L135",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -29991,7 +30297,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L201",
+      "source_location": "L210",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30003,7 +30309,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L174",
+      "source_location": "L182",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30015,7 +30321,19 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L106",
+      "source_location": "L180",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_anatomystudy_anatomystudy",
+      "target": "app_src_anatomy_studylinks_studyid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/AnatomyStudy.tsx",
+      "source_location": "L108",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30027,7 +30345,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L298",
+      "source_location": "L315",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30039,7 +30357,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L299",
+      "source_location": "L316",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30051,7 +30369,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L272",
+      "source_location": "L289",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30063,7 +30381,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L59",
+      "source_location": "L61",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30075,7 +30393,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L278",
+      "source_location": "L295",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30087,7 +30405,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L111",
+      "source_location": "L113",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30099,7 +30417,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L272",
+      "source_location": "L289",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30111,7 +30429,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L89",
+      "source_location": "L91",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
@@ -30123,18 +30441,88 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/AnatomyStudy.tsx",
-      "source_location": "L85",
+      "source_location": "L87",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_anatomystudy_anatomystudy",
       "target": "app_src_state_settings_usesettings"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_fittedlayers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/FittedLayers.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_fittedlayers",
+      "target": "app_src_anatomy_fittedlayers_usereferencefile",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L4",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer",
+      "target": "app_src_anatomy_fittedlayers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer",
+      "target": "app_src_anatomy_fittedlayers_usereferencefile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer_referenceviewer",
+      "target": "app_src_anatomy_fittedlayers_usereferencefile"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer",
+      "target": "app_src_anatomy_fittedlayers_fittedlayers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30146,7 +30534,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30158,7 +30546,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30170,7 +30558,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30182,7 +30570,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30193,7 +30581,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30204,7 +30592,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30216,7 +30604,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30228,7 +30616,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30240,7 +30628,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30252,7 +30640,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30260,11 +30648,23 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer",
+      "target": "app_src_anatomy_studylinks_studyid",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30276,7 +30676,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30288,7 +30688,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30300,7 +30700,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30312,7 +30712,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer",
@@ -30325,7 +30725,19 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/ReferenceViewer.tsx",
-      "source_location": "L26",
+      "source_location": "L80",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_referenceviewer_referenceviewer",
+      "target": "app_src_anatomy_studylinks_studyid"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "app/src/anatomy/ReferenceViewer.tsx",
+      "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_referenceviewer_referenceviewer",
@@ -31041,7 +31453,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L154",
+      "source_location": "L174",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -31088,7 +31500,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L103",
+      "source_location": "L108",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -31179,7 +31591,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L127",
+      "source_location": "L132",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -31203,7 +31615,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L128",
+      "source_location": "L133",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -31215,7 +31627,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L131",
+      "source_location": "L138",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -31227,7 +31639,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/scene.tsx",
-      "source_location": "L129",
+      "source_location": "L134",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_scene_anatomyscene",
@@ -31490,7 +31902,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L19",
+      "source_location": "L22",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks",
@@ -31501,7 +31913,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L5",
+      "source_location": "L8",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks",
@@ -31512,7 +31924,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L22",
+      "source_location": "L25",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks",
@@ -31523,7 +31935,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L32",
+      "source_location": "L35",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks",
@@ -31534,7 +31946,18 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L39",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_studylinks",
+      "target": "app_src_anatomy_studylinks_studyid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/studyLinks.ts",
+      "source_location": "L42",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks",
@@ -31607,7 +32030,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L20",
+      "source_location": "L23",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks_hasanatomyanchor",
@@ -31667,7 +32090,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "app/src/anatomy/studyLinks.ts",
-      "source_location": "L25",
+      "source_location": "L28",
       "weight": 1.0,
       "_origin": "ast",
       "source": "app_src_anatomy_studylinks_relatedlessons",
@@ -45248,7 +45671,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L39",
+      "source_location": "L40",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45259,7 +45682,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L42",
+      "source_location": "L43",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45292,7 +45715,7 @@
       "relation": "indirect_call",
       "confidence": "INFERRED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L269",
+      "source_location": "L270",
       "weight": 1.0,
       "_origin": "ast",
       "context": "argument",
@@ -45304,7 +45727,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L43",
+      "source_location": "L44",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45315,7 +45738,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L46",
+      "source_location": "L47",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45348,7 +45771,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L45",
+      "source_location": "L46",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45370,7 +45793,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L40",
+      "source_location": "L41",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45403,7 +45826,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L53",
+      "source_location": "L54",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45414,7 +45837,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L47",
+      "source_location": "L48",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate",
@@ -45438,7 +45861,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L100",
+      "source_location": "L101",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45450,7 +45873,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L83",
+      "source_location": "L84",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45462,7 +45885,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L81",
+      "source_location": "L82",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45474,7 +45897,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L244",
+      "source_location": "L245",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45486,7 +45909,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L136",
+      "source_location": "L137",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45498,7 +45921,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L191",
+      "source_location": "L192",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45510,7 +45933,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L84",
+      "source_location": "L85",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45522,7 +45945,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L121",
+      "source_location": "L122",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45534,7 +45957,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L85",
+      "source_location": "L86",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45546,7 +45969,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L86",
+      "source_location": "L87",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45558,7 +45981,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L102",
+      "source_location": "L103",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45570,7 +45993,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L103",
+      "source_location": "L104",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45581,7 +46004,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45593,7 +46016,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L73",
+      "source_location": "L74",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45605,7 +46028,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "pipeline/provenance/validate.mjs",
-      "source_location": "L75",
+      "source_location": "L76",
       "weight": 1.0,
       "_origin": "ast",
       "source": "pipeline_provenance_validate_validaterecord",
@@ -45692,12 +46115,45 @@
     {
       "relation": "references",
       "confidence": "EXTRACTED",
+      "source_file": "docs/ANATOMY-LAB.md",
+      "source_location": "L144",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "docs_anatomy_lab",
+      "target": "app_src_anatomy_upstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
       "source_file": "docs/plans/2027-01-01-anatomy-first.md",
       "source_location": "L24",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_plans_2027_01_01_anatomy_first",
       "target": "app_src_anatomy_upstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/UPSTREAM.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_upstream_human_atlas_adaptation",
+      "target": "app_src_anatomy_upstream_fitted_layers_in_the_female_view",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/src/anatomy/UPSTREAM.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "app_src_anatomy_upstream_human_atlas_adaptation",
+      "target": "app_src_anatomy_upstream_reading_and_integrity",
       "confidence_score": 1.0
     },
     {
@@ -45770,7 +46226,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L140",
+      "source_location": "L162",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -45781,7 +46237,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L27",
+      "source_location": "L45",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -45792,7 +46248,7 @@
       "relation": "references",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L141",
+      "source_location": "L163",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab",
@@ -45803,7 +46259,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L138",
+      "source_location": "L160",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -45814,7 +46270,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L70",
+      "source_location": "L88",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -45825,7 +46281,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L50",
+      "source_location": "L68",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -45847,7 +46303,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L115",
+      "source_location": "L132",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
@@ -45858,11 +46314,22 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/ANATOMY-LAB.md",
-      "source_location": "L30",
+      "source_location": "L48",
       "weight": 1.0,
       "_origin": "ast",
       "source": "docs_anatomy_lab_anatomy_lab_public_educational_preview",
       "target": "docs_anatomy_lab_start_the_local_lab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/ANATOMY-LAB.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast",
+      "source": "docs_anatomy_lab_explore_the_body",
+      "target": "docs_anatomy_lab_compare_the_two_sources_in_the_female_view",
       "confidence_score": 1.0
     },
     {
@@ -51336,5 +51803,5 @@
       "source_file": "docs/plans/2026-10-19-scheduled-phases.md"
     }
   ],
-  "built_at_commit": "31d669451d829b705b2f4c4da27d7db5595501f3"
+  "built_at_commit": "409ae9c6c75131c8c030fcf814007eb758cea58c"
 }

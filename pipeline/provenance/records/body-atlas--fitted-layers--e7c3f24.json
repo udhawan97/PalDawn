@@ -1,0 +1,55 @@
+{
+  "record_id": "body-atlas--fitted-layers--e7c3f24",
+  "subject": {
+    "name": "Supplemental BodyParts3D layers fitted to HRA female landmarks by ImliStack",
+    "type": "dataset"
+  },
+  "medical_scope": true,
+  "upstream": {
+    "repository": "https://github.com/ImliStack/Body-Atlas-3D",
+    "path": "public/models/atlas-female.json and female-{10..15}.bin.gz",
+    "version_or_commit": "e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51",
+    "source_digest": "sha256:7b0deea250e85140beae455cd6ebf6f6a76a91e883729e5883634534c2a60c7b",
+    "creator": "ImliStack, Body Atlas 3D. Geometry from BodyParts3D / DBCLS, HRA / HuBMAP, web adaptations by ashemag."
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://github.com/ImliStack/Body-Atlas-3D/blob/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/ATTRIBUTION.md",
+    "object_level_status": "resolved"
+  },
+  "lineage": "BodyParts3D male anatomy adapted to HRA v1.5 female landmarks by ImliStack, layered over the unchanged Human Atlas HRA inventory. Fitted structures are approximations.",
+  "reproduction": {
+    "tools": [
+      "git",
+      "node",
+      "curl"
+    ],
+    "commands": [
+      "node scripts/prepare-anatomy.mjs"
+    ]
+  },
+  "modifications": "Six fitted chunks retained in original gzip and decompressed form. PalDawn excludes 41 fitted parts from the display inventory and preserves original HRA groups. Fitted groups use direct links and compound groups with full source membership.",
+  "output_digest": "sha256:06e4d18c410aea112cc3192b3ed80aa1f21b8224456712eb4f6797773409609d",
+  "attribution": {
+    "required_text": "Fitted layers by ImliStack / Body Atlas 3D, adapted from BodyParts3D and HRA by way of Human Atlas, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). PalDawn filters the fitted inventory and separates the original HRA groups. The additional layers are approximations derived from a male reference.",
+    "source_pack_url": "https://github.com/ImliStack/Body-Atlas-3D/tree/e7c3f24d31997425c3a59bfab6fd5ce43bd4ac51/public/models"
+  },
+  "landing_zone": "content",
+  "usage_status": "educational_preview",
+  "approval": {
+    "status": "pending"
+  },
+  "review": {
+    "applicability": "required",
+    "status": "pending",
+    "claim_scope": "1,605 fitted meshes, 2,418 fitted groups. Educational approximation only. Pose, placement, selection and anatomy require independent review."
+  },
+  "adoption_gate": {
+    "status": "blocked",
+    "blockers": [
+      "Named qualified anatomy and clinical review pending."
+    ],
+    "validator_pass_meaning": "Owner-requested public educational preview only. Qualified clinical adoption remains blocked."
+  }
+}

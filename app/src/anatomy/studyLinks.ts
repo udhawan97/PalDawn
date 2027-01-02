@@ -1,6 +1,9 @@
 import type { Atlas, Concept, Part, SystemId } from './anatomy'
 import { DISEASES, type BodyPartId } from '../data/diseases'
 
+// HRA stores ontology codes on many meshes but indexes its study groups by node ID.
+export const studyId = (part: Part) => part.graft || part.id.startsWith('FJ') ? part.conceptId : 'HRA:' + part.id
+
 // Explicit source concepts; never inferred from similar names or treated as TA2 mappings.
 export const ORGAN_ANCHORS: { id: string; part: BodyPartId }[] = [
   { id: 'FMA7088', part: 'heart' }, { id: 'FMA50801', part: 'brain' },
