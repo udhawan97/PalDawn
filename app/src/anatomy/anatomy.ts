@@ -24,3 +24,19 @@ export interface Atlas {version:string;sex?:'male'|'female';source?:string;scope
 export type View = 'three-quarter'|'front'|'back'|'side';
 export interface SceneState {inspectorOpen?:boolean;explode:number;visible:SystemId[];selected:string[];isolate:boolean;view:View;rotate:boolean;reset:number;reducedMotion?:boolean;concealNames?:boolean;quality?:'standard'|'high';cutaway?:number;surfaceOpacity?:number;presentation?:boolean;picked?:string}
 export const DEFAULT_VISIBLE:SystemId[] = ['cardiac','sensory','skeletal','muscular','arterial','venous','nervous','respiratory','digestive','urinary','lymphatic','endocrine','reproductive','connective'];
+
+// The pinned HRA v1.5 export assigns artery labels to two venous meshes.
+// Follow their source node IDs and the matching HRA v1.10 surfaces.
+export function applyAtlasLabels(atlas: Atlas) {
+  for (const [id, name] of [
+    ['VH_F_superior_rectal_vein', 'Superior rectal vein'],
+    ['VH_F_inferior_mesenteric_vein', 'Inferior mesenteric vein'],
+  ]) {
+    const part = atlas.parts.find(p => p.id === id && p.system === 'venous')
+    if (!part) continue
+    const concept = atlas.concepts.find(c => c.id === 'HRA:' + id)
+    part.name = name
+    if (concept) concept.name = name
+  }
+  return atlas
+}

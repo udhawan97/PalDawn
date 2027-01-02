@@ -7,7 +7,7 @@ import { FramePacing } from '../src/anatomy/frame-pacing.ts'
 import { PointerTap } from '../src/anatomy/pointer-tap.ts'
 import { atlasTools } from '../src/anatomy/agent-tools.ts'
 import { decodeModelResponse } from '../src/anatomy/model-download.ts'
-import { SYSTEMS } from '../src/anatomy/anatomy.ts'
+import { applyAtlasLabels, SYSTEMS } from '../src/anatomy/anatomy.ts'
 // Node's TS loader requires explicit import extensions; bundle pure study logic with installed Vite.
 import { build } from 'vite'
 const bundled = await build({ configFile: false, logLevel: 'silent', build: { write: false, minify: false, lib: { entry: resolve('src/anatomy/studyLinks.ts'), formats: ['es'], fileName: 'study' } } })
@@ -21,6 +21,17 @@ const ids = new Set(atlas.parts.map(p => p.id)), parts = new Map(atlas.parts.map
 assert.equal(ids.size, meshCount)
 const concepts = new Map(atlas.concepts.map(c => [c.id, c]))
 assert.equal(concepts.size, conceptCount)
+if (file !== 'atlas.json') {
+  const display = applyAtlasLabels(structuredClone(atlas))
+  for (const key of ['superior_rectal', 'inferior_mesenteric']) {
+    for (const vessel of ['artery', 'vein']) {
+      const id = 'VH_F_' + key + '_' + vessel
+      const name = key.replace('_', ' ') + ' ' + vessel
+      assert.equal(display.parts.find(p => p.id === id).name.toLowerCase(), name)
+      assert.equal(display.concepts.find(c => c.id === 'HRA:' + id).name.toLowerCase(), name)
+    }
+  }
+}
 for (const part of atlas.parts) assert.ok(concepts.get(studyId(part))?.elements.includes(part.id), 'Unreachable study card ' + part.id)
 if (file === 'atlas-female-only.json') {
   const full = JSON.parse(readFileSync(resolve(base, 'atlas-female-fitted.json')))

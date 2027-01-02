@@ -940,13 +940,13 @@
     "semantic_hash": ""
   },
   "app/scripts/test-anatomy.mjs": {
-    "mtime": 1798879575.6688166,
-    "ast_hash": "8c251bac7b688ecab88f72ae033d4c8d",
+    "mtime": 1798880697.5923471,
+    "ast_hash": "2ff3679574dc3eb78c812c57053f788b",
     "semantic_hash": ""
   },
   "app/src/anatomy/AnatomyStudy.tsx": {
-    "mtime": 1798880421.756586,
-    "ast_hash": "f540563369e6aa5809cf310fee548bc8",
+    "mtime": 1798880697.5916946,
+    "ast_hash": "2b3300b202ed40bec2144cccad6f3c93",
     "semantic_hash": ""
   },
   "app/src/anatomy/agent-tools.ts": {
@@ -955,8 +955,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/anatomy.ts": {
-    "mtime": 1798879503.8701878,
-    "ast_hash": "7e1ffb0e80a066eba1f8825ec87bdbb5",
+    "mtime": 1798880814.8506615,
+    "ast_hash": "1ffad8f13909b6767e4d2d57a92e8846",
     "semantic_hash": ""
   },
   "app/src/anatomy/explosion-layout.ts": {
@@ -1000,8 +1000,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/UPSTREAM.md": {
-    "mtime": 1798879977.4885004,
-    "ast_hash": "454d5cfff75ca0749bc182ffe698024e",
+    "mtime": 1798880697.592462,
+    "ast_hash": "d6c91fff5c14af2b3b717e0bc29e59e2",
     "semantic_hash": ""
   },
   "docs/ANATOMY-LAB.md": {
@@ -1095,8 +1095,8 @@
     "semantic_hash": ""
   },
   "app/tests/anatomy-study.spec.mjs": {
-    "mtime": 1798880421.756776,
-    "ast_hash": "ee9f8eba58ec537496dcca3c714b62bf",
+    "mtime": 1798880814.8508062,
+    "ast_hash": "4a9f26c705be6e2e420416f52f10b288",
     "semantic_hash": ""
   },
   "app/playwright.anatomy.config.mjs": {
@@ -1415,8 +1415,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/ReferenceViewer.tsx": {
-    "mtime": 1798880122.4595797,
-    "ast_hash": "10a2845769b697436b116cb1d2007295",
+    "mtime": 1798880697.592152,
+    "ast_hash": "b476b372db09b12b0d1b3c3fac4948bc",
     "semantic_hash": ""
   },
   "app/src/data/conditionGuides.ts": {
@@ -1485,8 +1485,8 @@
     "semantic_hash": ""
   },
   "app/src/anatomy/FittedLayers.tsx": {
-    "mtime": 1798879503.8530679,
-    "ast_hash": "0189df826a624f7438f1c83880390220",
+    "mtime": 1798880814.85053,
+    "ast_hash": "b1ea2ee7259bf592173929b9a6ec976a",
     "semantic_hash": ""
   },
   "pipeline/provenance/records/body-atlas--fitted-layers--e7c3f24.json": {

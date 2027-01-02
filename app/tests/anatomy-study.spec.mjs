@@ -518,6 +518,8 @@ test('fitted structures have their own study cards without changing HRA membersh
     await expect(page.getByRole('complementary', { name: 'Structure study' }).getByRole('heading', { level: 2 })).toBeFocused()
     await expect(page.locator('.study-meta')).toContainText(origin)
   }
+  await sources.selectOption('female')
+  await expect(field).toHaveValue('FMA7486')
   await sources.selectOption('hra')
   await expect(page.locator('.study-count')).toContainText('888 source meshes')
   await field.fill('FMA34682')

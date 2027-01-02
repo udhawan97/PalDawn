@@ -21,7 +21,7 @@ export function useReferenceFile(sex: string) {
 
 export function FittedLayers({ mode, change }: { mode: Mode; change: (next: Mode) => void }) {
   return <select className="fitted-layers" aria-label="Female anatomy sources" value={mode}
-    onChange={event => change(event.target.value as Mode)}>
+    onChange={event => { if (event.target.value !== mode) change(event.target.value as Mode) }}>
     <option value="full">Full · includes male fits</option>
     <option value="female">Female sources only</option>
     <option value="hra">Original HRA</option>

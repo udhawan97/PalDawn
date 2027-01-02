@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useState } from 'react'
 import { FittedLayers, partSource, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
 import { useSettings } from '../state/settings'
-import { DEFAULT_VISIBLE, type Atlas, type SystemId, type View } from './anatomy'
+import { applyAtlasLabels, DEFAULT_VISIBLE, type Atlas, type SystemId, type View } from './anatomy'
 import { ORGAN_ANCHORS, studyId } from './studyLinks'
 import AnatomyScene from './scene'
 
@@ -33,7 +33,7 @@ export default function ReferenceViewer({ organ, toggleWhole, onDrawing }: {
         if (!response.ok) throw new Error('Reference data unavailable.')
         return response.json()
       })
-      .then(data => { if (!abort.signal.aborted) setAtlas(data) })
+      .then(data => { if (!abort.signal.aborted) setAtlas(applyAtlasLabels(data)) })
       .catch(() => { if (!abort.signal.aborted) setError('Could not load the 3D reference. Check your connection and retry.') })
     return () => abort.abort()
   }, [layers.file, attempt])

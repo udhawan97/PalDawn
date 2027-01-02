@@ -1,5 +1,5 @@
 import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { DEFAULT_VISIBLE, SYSTEMS, type Atlas, type Concept, type SceneState, type SystemId, type View } from './anatomy'
+import { applyAtlasLabels, DEFAULT_VISIBLE, SYSTEMS, type Atlas, type Concept, type SceneState, type SystemId, type View } from './anatomy'
 import { ORGAN_ANCHORS, studyId, relatedLessons, searchStructures, SYSTEM_READING } from './studyLinks'
 import { FittedLayers, groupSource, partSource, useReferenceFile } from './FittedLayers'
 import { BODY_PART_LABELS, type BodyPartId } from '../data/diseases'
@@ -136,7 +136,7 @@ export default function AnatomyStudy({ onClose, retainedStudy, onRetainStudy, re
       return response.json()
     })).then(([data, explanations]) => {
       if (abort.signal.aborted) return
-      setAtlas(data)
+      setAtlas(applyAtlasLabels(data))
       setContext(explanations)
       if (requestedBodyPart || requestedConcept) {
         const anchor = ORGAN_ANCHORS.find((candidate) => candidate.part === requestedBodyPart &&

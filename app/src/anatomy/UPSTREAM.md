@@ -31,6 +31,11 @@ This HRA assembly has partial skeletal and muscular coverage and eight
 optional pregnancy meshes.
 The HRA assembly derives from the National Library of Medicine’s Visible Human
 Female. See the [HRA source metadata](https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.5/metadata.json).
+In the viewer, two v1.5 vein labels follow the source node IDs and
+the corresponding [v1.10 reference](https://lod.humanatlas.io/ref-organ/united-female/v1.10)
+surfaces. `VH_F_superior_rectal_vein` and `VH_F_inferior_mesenteric_vein`
+carry artery names and codes in the unmodified upstream data. PalDawn
+uses the HRA node IDs for study links and shows the corrected vein names.
 The Pages build includes `anatomy/ATTRIBUTION.md` and `anatomy/NOTICES.txt`.
 Web adaptations by ashemag. Qualified anatomy and clinical review remain pending.
 
